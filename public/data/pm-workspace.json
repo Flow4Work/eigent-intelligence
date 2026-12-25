@@ -1,0 +1,2652 @@
+{
+  "briefing": {
+    "heading": {
+      "en": "Three ways to make agent runs easier",
+      "ko": "에이전트 작업을 더 편하게"
+    },
+    "introduction": {
+      "en": "Feedback on Eigent highlights how hard it can be to recover work, review changes in advance, and predict costs. These proposals address each of those problems.",
+      "ko": "Eigent를 쓸 때 멈춘 작업을 이어가기 어렵고, 에이전트의 변경 내용과 비용을 미리 알기 어렵다는 의견이 있었습니다. 각 불편을 줄일 개선안을 제안합니다."
+    },
+    "question": {
+      "en": "What would you like to explore next?",
+      "ko": "어떤 점이 더 궁금하신가요?"
+    },
+    "followUps": [
+      {
+        "id": "priority",
+        "question": {
+          "en": "Which improvement should come first?",
+          "ko": "어떤 개선부터 시작할까요?"
+        },
+        "answer": {
+          "en": "Start with failed-run recovery. Save results and edits after each completed step. Before a retry, check what already took effect so the user can resume without repeating the same change.",
+          "ko": "실패한 작업을 이어서 실행하는 기능부터 제안합니다. 단계마다 결과와 수정 내용을 저장하고, 재시도 전에 이미 반영된 변경을 확인하면 같은 변경을 두 번 적용하지 않고 이어갈 수 있습니다."
+        },
+        "action": {
+          "proposalId": "failure-loop",
+          "label": {
+            "en": "Refine the recovery plan",
+            "ko": "복구안 구체화하기"
+          }
+        }
+      },
+      {
+        "id": "impact",
+        "question": {
+          "en": "How would we measure the impact?",
+          "ko": "개선 효과를 어떻게 볼까요?"
+        },
+        "answer": {
+          "en": "Compare outcomes before and after the changes. Track how often a retry completes a run, how many changes go through without approval, and how often actual costs exceed the estimate.",
+          "ko": "개선 전후로 세 가지를 비교합니다. 재시도 후 작업을 끝낸 비율, 승인 없이 적용된 변경 건수, 실제 비용이 예상 범위를 넘은 비율입니다."
+        }
+      }
+    ]
+  },
+  "proposals": [
+    {
+      "id": "failure-loop",
+      "topic": {
+        "en": "Failure & fix",
+        "ko": "실패·수정"
+      },
+      "title": {
+        "en": "Pick up a run where it failed",
+        "ko": "실패한 작업, 이어서 다시 하기"
+      },
+      "problem": {
+        "en": "When a run stops at an error, users may have to redo completed steps and reapply their edits.",
+        "ko": "작업이 오류로 멈추면 완료한 단계를 다시 실행하고 수정 내용도 다시 적용해야 할 수 있습니다."
+      },
+      "feature": {
+        "en": "Save finished work and retry from the failed step after checking which changes took effect.",
+        "ko": "완료한 결과를 저장하고 변경이 반영됐는지 확인한 뒤 실패한 단계부터 다시 실행합니다."
+      },
+      "how": [
+        {
+          "en": "Save each completed step’s output and any edits the user applied.",
+          "ko": "완료한 단계마다 결과와 사용자가 적용한 수정 사항을 저장합니다."
+        },
+        {
+          "en": "Show where the run stopped, why it failed, and what to try next.",
+          "ko": "멈춘 단계와 실패 이유, 다음에 할 수 있는 조치를 안내합니다."
+        },
+        {
+          "en": "Check which changes took effect before retrying to avoid applying them twice.",
+          "ko": "같은 변경을 두 번 적용하지 않도록 재시도 전에 반영 여부를 확인합니다."
+        }
+      ],
+      "flow": {
+        "en": "See the stopped step → Choose a recovery action → Continue safely",
+        "ko": "멈춘 단계 확인 → 복구 방법 선택 → 작업 이어가기"
+      },
+      "success": {
+        "en": "Failed-run recovery rate",
+        "ko": "실패 실행 복구율"
+      },
+      "validation": {
+        "en": "Failed-run A/B · 2 weeks",
+        "ko": "실패 실행 A/B · 2주"
+      },
+      "planTask": {
+        "id": "pm-failure-loop",
+        "en": "Ship failure reason, retry and correction capture",
+        "ko": "실패 이유·재시도·수정 캡처 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 18,
+        "end": 34,
+        "stepsEn": [
+          "Define the failure taxonomy and copy for each reason.",
+          "Instrument failed runs, retry and accepted corrections."
+        ],
+        "stepsKo": [
+          "실패 분류 체계와 이유별 문구를 정의합니다.",
+          "실패 실행·재시도·채택된 수정을 계측합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Reliability 5.8 is the lowest score — adopt with conditions.",
+            "ko": "신뢰성 5.8점으로 가장 낮습니다. 조건부 도입."
+          },
+          "source": "AgentBoards · 6.2/10",
+          "url": "https://agentboards.org/agent/eigent",
+          "domain": "agentboards.org",
+          "logo": "/brands/pm/logo-agentboards-org.png"
+        },
+        {
+          "quote": {
+            "en": "A 1,000-word task burned about 800K tokens.",
+            "ko": "1,000단어 작업에 80만 토큰이 들었습니다."
+          },
+          "source": "Reddit · r/AI_Agents",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1qesmff/we_built_an_opensource_alternative_of_cowork_and/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "Multi-agent runs burn through credits quickly.",
+            "ko": "멀티에이전트 실행은 크레딧을 빨리 씁니다."
+          },
+          "source": "ReviewRamble · 3.9/5",
+          "url": "https://www.reviewramble.com/github-repos/eigent",
+          "domain": "reviewramble.com",
+          "logo": "/brands/pm/logo-reviewramble-com.png"
+        },
+        {
+          "quote": {
+            "en": "Heavy Electron + Docker runtime and rapid token burn.",
+            "ko": "Electron·Docker가 무겁고 토큰 소모가 빠릅니다."
+          },
+          "source": "FollowAgents · 85/100",
+          "url": "https://followagents.com/en/agents/eigent",
+          "domain": "followagents.com",
+          "logo": "/brands/pm/logo-followagents-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Continue a failed run",
+          "ko": "실패한 작업 이어 하기"
+        },
+        "problem": {
+          "en": "An error alone leaves users unsure where to pick up.",
+          "ko": "오류 메시지만으로는 어디서부터 이어갈지 알기 어렵습니다."
+        },
+        "opportunity": {
+          "en": "Save finished work and resume at the failed step.",
+          "ko": "완료한 결과를 남기고 실패한 단계부터 이어갑니다."
+        },
+        "detail": {
+          "en": "On Reddit, users reported having to redo finished steps after an error. With a fix that retries only the failed step, they can continue where they left off.",
+          "ko": "레딧에서 오류가 나면 완료한 단계를 다시 해야 한다는 글이 올라왔습니다. 이에 따라, 실패한 단계만 다시 실행하는 해결책을 통해 작업을 이어갈 수 있습니다."
+        }
+      },
+      "chain": [
+        {
+          "prompt": {
+            "en": "What should we build first?",
+            "ko": "어떤 복구 기능부터 만들까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Explain where the run stopped",
+                "ko": "멈춘 단계와 이유 안내"
+              },
+              "body": {
+                "en": "Show the failed step, why it stopped, and what the user can do next.",
+                "ko": "어디서 왜 멈췄는지, 다음에 무엇을 할 수 있는지 안내합니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Resume from the failed step",
+                "ko": "실패한 단계부터 이어서 실행"
+              },
+              "body": {
+                "en": "Keep completed results and edits. Check which changes took effect before retrying.",
+                "ko": "완료한 결과와 수정 내용을 보존하고, 이미 반영된 변경을 확인한 뒤 재시도합니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Reuse a fix for repeat failures",
+                "ko": "반복 오류에 해결책 다시 쓰기"
+              },
+              "body": {
+                "en": "Offer a saved fix when the same error occurs again.",
+                "ko": "같은 오류가 다시 발생하면 전에 저장한 해결책을 제안합니다."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who should try it first?",
+            "ko": "누구에게 먼저 제공할까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "New users",
+                "ko": "신규 사용자"
+              },
+              "body": {
+                "en": "Help people recover when their first run fails.",
+                "ko": "첫 실행이 실패한 사용자가 복구할 수 있도록 돕습니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Users running multi-step tasks",
+                "ko": "여러 단계로 작업하는 사용자"
+              },
+              "body": {
+                "en": "Help people keep intermediate results after a late failure.",
+                "ko": "뒤쪽 단계에서 실패해도 앞에서 만든 결과를 이어서 쓸 수 있게 합니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Team admins",
+                "ko": "팀 관리자"
+              },
+              "body": {
+                "en": "Help admins resolve repeat failures across team runs.",
+                "ko": "팀에서 반복되는 실행 오류에 대응할 수 있게 합니다."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What should we measure?",
+            "ko": "어떤 지표로 개선 효과를 볼까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Recovery rate",
+                "ko": "실패 작업 복구율"
+              },
+              "body": {
+                "en": "Share of failed runs that reach completion after a retry.",
+                "ko": "실패한 작업 중 재시도 후 완료한 비율입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Repeat failures",
+                "ko": "같은 오류의 재발률"
+              },
+              "body": {
+                "en": "Share of recovered runs where the same error returns within seven days.",
+                "ko": "복구한 작업 중 7일 안에 같은 오류가 다시 발생한 비율입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Time to recover",
+                "ko": "복구 시간"
+              },
+              "body": {
+                "en": "Time from the first failure to successful completion.",
+                "ko": "첫 실패부터 작업을 완료할 때까지 걸린 시간입니다."
+              }
+            }
+          ]
+        }
+      ],
+      "icon": "/brands/pm/icon-wrench.svg",
+      "competitors": [
+        {
+          "name": "Lindy",
+          "domain": "lindy.ai",
+          "logo": "/brands/pm/logo-lindy-ai.png"
+        },
+        {
+          "name": "goose",
+          "domain": "goose-docs.ai",
+          "logo": "/brands/pm/logo-goose-docs-ai.png"
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Recovery at the failed step",
+            "ko": "실패한 단계부터 재개"
+          },
+          "sub": {
+            "en": "whether the change took effect",
+            "ko": "변경 반영 여부"
+          },
+          "activity": {
+            "en": "Keep the finished steps, explain why it stopped, and retry only the step that failed.",
+            "ko": "끝난 단계는 남겨 두고, 실패한 이유를 알려주며, 실패한 단계만 다시 실행합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "no-external-change",
+            "name": {
+              "en": "Failed before any change",
+              "ko": "변경하기 전에 실패"
+            },
+            "activity": {
+              "en": "Fix the error, then retry this step.",
+              "ko": "입력·연결을 고치고 다시 실행합니다."
+            },
+            "icon": "retry",
+            "children": [
+              {
+                "id": "repeat-error",
+                "name": {
+                  "en": "The same error returns",
+                  "ko": "같은 오류가 반복됨"
+                },
+                "activity": {
+                  "en": "Find matching reports on GitHub.",
+                  "ko": "GitHub에서 같은 오류 신고를 봅니다."
+                },
+                "integration": "issues"
+              }
+            ]
+          },
+          {
+            "id": "external-change",
+            "name": {
+              "en": "Failed during a change",
+              "ko": "변경하는 도중 실패"
+            },
+            "activity": {
+              "en": "Check if the change took effect.",
+              "ko": "변경이 반영됐는지 확인합니다."
+            },
+            "icon": "file",
+            "children": [
+              {
+                "id": "write-exists",
+                "name": {
+                  "en": "The change took effect",
+                  "ko": "변경이 이미 반영됨"
+                },
+                "activity": {
+                  "en": "Continue with the existing result.",
+                  "ko": "기존 결과로 다음 단계로 넘어갑니다."
+                }
+              },
+              {
+                "id": "write-missing",
+                "name": {
+                  "en": "The change did not apply",
+                  "ko": "변경이 반영되지 않음"
+                },
+                "activity": {
+                  "en": "Retry only the failed change.",
+                  "ko": "실패한 변경만 다시 시도합니다."
+                }
+              },
+              {
+                "id": "write-unclear",
+                "name": {
+                  "en": "The result is unclear",
+                  "ko": "반영 여부를 알 수 없음"
+                },
+                "activity": {
+                  "en": "Wait until the user checks it.",
+                  "ko": "사용자가 확인한 뒤 재시도합니다."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A failed run keeps finished work and says why it stopped.",
+              "ko": "실패한 실행은 해 둔 결과를 남기고 왜 멈췄는지 알려줍니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Keep work, retry one step",
+              "ko": "결과는 남기고 실패 단계만 재시도"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Failure screen",
+              "ko": "실패 화면"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Reason from five failure types",
+                  "ko": "5가지 유형으로 실패 이유 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Completed outputs stay",
+                  "ko": "완료된 결과는 그대로 유지"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Retry from the failed step",
+                  "ko": "실패한 단계부터 재시도"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · suggested fixes",
+                  "ko": "나중 · 수정 제안"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Of the runs that fail, how many still finish?",
+              "ko": "실패한 실행 중 끝까지 마친 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Failed-run recovery rate",
+              "ko": "실패 실행 복구율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Failed-run recovery rate",
+              "ko": "실패 실행 복구율"
+            },
+            "cardDesc": {
+              "en": "Share of failed runs that end in a finished task.",
+              "ko": "실패한 실행 중 작업을 끝까지 마친 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Failed runs that finish after retry",
+                  "ko": "재시도 후 완료된 실패 실행"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with the error-only screen",
+                  "ko": "오류만 보여 주는 화면과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · retries per run",
+                  "ko": "가드레일 · 실행당 재시도 횟수"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on failed runs for two weeks.",
+              "ko": "실패한 실행에서 2주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Failed-run A/B · 2 weeks",
+              "ko": "실패 실행 A/B · 2주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Failed-run A/B",
+              "ko": "실패 실행 A/B"
+            },
+            "cardDesc": {
+              "en": "Two weeks, failed runs only.",
+              "ko": "2주, 실패한 실행만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Write five reason types and their copy",
+                  "ko": "5가지 이유 유형과 문구 작성"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Instrument retry and accepted fixes",
+                  "ko": "재시도·채택된 수정 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if recovery rate beats control",
+                  "ko": "복구율이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Users retry the same mistake.",
+              "ko": "같은 실수를 다시 재시도할 수 있음."
+            },
+            "fix": {
+              "en": "Show the failed input before the retry.",
+              "ko": "재시도 전에 실패한 입력을 먼저 보여줍니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Failure reasons sound technical.",
+              "ko": "실패 이유가 기술적으로 들릴 수 있음."
+            },
+            "fix": {
+              "en": "Write each reason as one plain sentence.",
+              "ko": "이유마다 쉬운 문장 한 줄로 적습니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 575,
+        "outcome": {
+          "en": "When a step fails, the user keeps completed work and can resume from the step that stopped.",
+          "ko": "실행이 멈추면 이미 완료된 결과를 보존하고, 문제가 생긴 단계부터 작업을 이어갈 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "See where the run stopped",
+              "ko": "멈춘 단계 확인하기"
+            },
+            "description": {
+              "en": "Successful steps proceed to the result. If a step fails, the failed-step screen shows where it stopped, explains why, and keeps the work already completed.",
+              "ko": "단계가 정상적으로 끝나면 결과로 이동합니다. 실패하면 멈춘 위치와 이유가 표시되며, 앞 단계에서 만든 결과는 그대로 보존됩니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Apply the fix and retry",
+              "ko": "수정하고 해당 단계 다시 실행하기"
+            },
+            "description": {
+              "en": "The user can adjust the input or settings that caused the failure. The app saves the submitted fix and reruns the affected step.",
+              "ko": "사용자는 실패 원인에 맞춰 입력이나 설정을 수정합니다. 앱은 제출한 수정 내용을 저장하고 문제가 생긴 단계만 다시 실행합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Continue from the retry",
+              "ko": "재시도 결과에 따라 이어가기"
+            },
+            "description": {
+              "en": "If the retry succeeds, the user proceeds to the result. If it fails again, they can retry the same step with completed work still available.",
+              "ko": "재시도에 성공하면 결과로 이어집니다. 다시 실패하면 이미 끝난 작업을 유지한 상태에서 같은 단계를 다시 시도할 수 있습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "run",
+            "type": "page",
+            "label": {
+              "en": "Task run",
+              "ko": "작업 실행"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Proceed through the task steps",
+              "ko": "작업을 단계별로 진행"
+            }
+          },
+          {
+            "id": "auto_fix",
+            "type": "automation",
+            "label": {
+              "en": "Save fix",
+              "ko": "수정 저장"
+            },
+            "x": 352,
+            "y": 0,
+            "w": 244,
+            "h": 66,
+            "note": {
+              "en": "Keep the fix",
+              "ko": "수정 내용 보존"
+            }
+          },
+          {
+            "id": "q_step",
+            "type": "logic",
+            "label": {
+              "en": "Step succeeded?",
+              "ko": "단계 성공?"
+            },
+            "x": 55,
+            "y": 164,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Check step result",
+              "ko": "단계 결과 확인"
+            }
+          },
+          {
+            "id": "failed",
+            "type": "page",
+            "label": {
+              "en": "Failed step",
+              "ko": "실패 단계"
+            },
+            "x": 352,
+            "y": 172,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "Reason and saved work",
+              "ko": "실패 이유와 보존된 결과"
+            }
+          },
+          {
+            "id": "res",
+            "type": "page",
+            "label": {
+              "en": "Result",
+              "ko": "결과"
+            },
+            "x": 26,
+            "y": 344,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Open the completed work",
+              "ko": "완료된 작업 결과 열기"
+            }
+          },
+          {
+            "id": "retry",
+            "type": "action",
+            "label": {
+              "en": "Retry step",
+              "ko": "재시도"
+            },
+            "x": 376,
+            "y": 357,
+            "w": 196,
+            "h": 42,
+            "note": {
+              "en": "Resume from the failed step",
+              "ko": "실패한 단계부터 실행"
+            }
+          },
+          {
+            "id": "q_retry",
+            "type": "logic",
+            "label": {
+              "en": "Retry succeeded?",
+              "ko": "재시도 성공?"
+            },
+            "x": 368,
+            "y": 491,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Check retry result",
+              "ko": "재시도 결과 확인"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "run",
+            "to": "q_step",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_step",
+            "to": "failed",
+            "fs": "r",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "q_step",
+            "to": "res",
+            "fs": "b",
+            "ts": "t",
+            "mark": "yes"
+          },
+          {
+            "from": "failed",
+            "to": "auto_fix",
+            "fs": "t",
+            "ts": "b",
+            "tone": "sync"
+          },
+          {
+            "from": "failed",
+            "to": "retry",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "retry",
+            "to": "q_retry",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_retry",
+            "to": "res",
+            "fs": "l",
+            "ts": "b",
+            "mark": "yes",
+            "via": [
+              [
+                161,
+                533
+              ]
+            ]
+          },
+          {
+            "from": "q_retry",
+            "to": "retry",
+            "fs": "r",
+            "ts": "r",
+            "tone": "fail",
+            "mark": "no",
+            "via": [
+              [
+                622,
+                533
+              ],
+              [
+                622,
+                378
+              ]
+            ]
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Recovery rate of failed runs",
+            "ko": "실패 실행 복구율"
+          },
+          "activity": {
+            "en": "Check whether a failed run finishes after a retry.",
+            "ko": "실패한 실행이 재시도로 끝까지 갔는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log failures and retries",
+              "ko": "실패·재시도 기록"
+            },
+            "activity": {
+              "en": "Record the failure type and retry result for each run.",
+              "ko": "실패 유형과 재시도 결과를 실행마다 기록합니다."
+            },
+            "integration": "sentry"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split failed runs into A and B and compare for 2 weeks.",
+              "ko": "실패 실행을 A/B로 나눠 2주 동안 복구율을 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-notion",
+            "name": {
+              "en": "Fix notes in Notion",
+              "ko": "Notion 대응 노트"
+            },
+            "activity": {
+              "en": "Keep a Notion note with the fix for each failure type.",
+              "ko": "실패 유형별 해결 방법을 Notion 노트에 모읍니다."
+            },
+            "integration": "notion"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Repeat-error Slack alert",
+              "ko": "반복 오류 Slack 알림"
+            },
+            "activity": {
+              "en": "Send a Slack alert when the same error comes back.",
+              "ko": "같은 오류가 다시 반복되면 Slack으로 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-pdf",
+            "name": {
+              "en": "PDF report → document",
+              "ko": "PDF 리포트 → 문서로 제출"
+            },
+            "activity": {
+              "en": "Make the weekly recovery report a PDF and submit it.",
+              "ko": "주간 복구 리포트를 PDF로 만들어 문서로 제출합니다."
+            },
+            "integration": "pdf"
+          },
+          {
+            "id": "track-weekly",
+            "name": {
+              "en": "Weekly automation",
+              "ko": "매주 자동 실행"
+            },
+            "activity": {
+              "en": "Recompute the recovery rate every Monday morning.",
+              "ko": "매주 월요일 아침에 복구율을 다시 집계합니다."
+            },
+            "integration": "scheduled"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trust-guardrails",
+      "topic": {
+        "en": "Permissions",
+        "ko": "권한·보안"
+      },
+      "title": {
+        "en": "Review changes before they happen",
+        "ko": "에이전트가 바꿀 내용 미리 보기"
+      },
+      "problem": {
+        "en": "Users need a chance to review a file edit or outgoing message before the agent applies it.",
+        "ko": "에이전트가 파일을 수정하거나 메시지를 보내기 전에 사용자가 내용을 확인할 수 있어야 합니다."
+      },
+      "feature": {
+        "en": "Preview a change and ask before applying it.",
+        "ko": "변경 내용을 먼저 보여주고 적용 전에 승인을 받습니다."
+      },
+      "how": [
+        {
+          "en": "Preview the exact command and path.",
+          "ko": "권한 요청 시 명령·경로를 보여줍니다."
+        },
+        {
+          "en": "Reuse approval presets per folder.",
+          "ko": "폴더별 승인 프리셋을 재사용합니다."
+        }
+      ],
+      "flow": {
+        "en": "Read-only → Request → Approve → Log",
+        "ko": "읽기 전용 → 요청 → 승인 → 기록"
+      },
+      "success": {
+        "en": "Runs started read-only",
+        "ko": "최소 권한으로 시작한 실행 비율"
+      },
+      "validation": {
+        "en": "Escalation funnel tracking",
+        "ko": "권한 요청 퍼널 추적"
+      },
+      "planTask": {
+        "id": "pm-trust-guardrails",
+        "en": "Ship permission presets and scope preview",
+        "ko": "권한 프리셋·범위 미리보기 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 16,
+        "end": 30,
+        "stepsEn": [
+          "Define the scope manifest for skills, connectors and terminal steps.",
+          "Build escalation preview and reusable approval presets."
+        ],
+        "stepsKo": [
+          "스킬·커넥터·터미널 단계의 권한 매니페스트를 정의합니다.",
+          "권한 요청 미리보기와 재사용 가능한 승인 프리셋을 만듭니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Full user rights in shell/GUI; two advisories include 1-click RCE.",
+            "ko": "셸·GUI 전체 권한 실행, 1클릭 RCE 권고 2건."
+          },
+          "source": "ReviewRamble · 3.9/5",
+          "url": "https://www.reviewramble.com/github-repos/eigent",
+          "domain": "reviewramble.com",
+          "logo": "/brands/pm/logo-reviewramble-com.png"
+        },
+        {
+          "quote": {
+            "en": "High-risk flag: no default approval for terminal access.",
+            "ko": "터미널 기본 승인이 없어 고위험으로 표시됩니다."
+          },
+          "source": "Info Agent IA · 81/100",
+          "url": "https://info-agent-ia.com/en/agents/eigent/",
+          "domain": "info-agent-ia.com",
+          "logo": "/brands/pm/logo-info-agent-ia-com.png"
+        },
+        {
+          "quote": {
+            "en": "Trust and security score: 2 out of 15.",
+            "ko": "신뢰·보안 점수가 15점 만점에 2점입니다."
+          },
+          "source": "AgentLed · 46/100",
+          "url": "https://agentled.com/agents/eigent",
+          "domain": "agentled.com",
+          "logo": "/brands/pm/logo-agentled-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Check changes before they happen",
+          "ko": "바꾸기 전에 먼저 확인하기"
+        },
+        "problem": {
+          "en": "Users need to see what the agent is about to change.",
+          "ko": "사용자가 에이전트의 변경 내용을 미리 알아야 합니다."
+        },
+        "opportunity": {
+          "en": "Start in read-only mode and ask before making changes.",
+          "ko": "읽기 전용으로 시작하고 변경 전에 승인을 받습니다."
+        },
+        "detail": {
+          "en": "Users posted that the agent can change files or messages unchecked. With a preview and approval first, they can block unwanted edits.",
+          "ko": "유저들은 에이전트가 파일·메시지를 마음대로 바꾸는 불편함을 겪고 있다고 게시했습니다. 이에 따라, 보여주고 승인받는 해결책을 통해 원치 않는 변경을 막을 수 있습니다."
+        }
+      },
+      "chain": [
+        {
+          "prompt": {
+            "en": "Which action should require approval first?",
+            "ko": "어떤 행동에 먼저 승인을 받을까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Approve terminal commands",
+                "ko": "터미널 명령 승인"
+              },
+              "body": {
+                "en": "Show the exact command before it runs.",
+                "ko": "실행 전에 정확한 명령을 보여주기"
+              }
+            },
+            {
+              "title": {
+                "en": "Approve file edits",
+                "ko": "파일 수정 승인"
+              },
+              "body": {
+                "en": "Show the path and the change before saving.",
+                "ko": "저장 전에 경로와 변경 내용을 보여주기"
+              }
+            },
+            {
+              "title": {
+                "en": "Approve sending messages",
+                "ko": "메시지 전송 승인"
+              },
+              "body": {
+                "en": "Ask before any mail or message goes out.",
+                "ko": "메일·메시지를 보내기 전에 묻기"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How should approval work?",
+            "ko": "승인은 어떻게 받을까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Approve once per folder",
+                "ko": "폴더마다 한 번 승인"
+              },
+              "body": {
+                "en": "Reuse the same answer inside that folder.",
+                "ko": "같은 폴더에서는 같은 답을 다시 쓰기"
+              }
+            },
+            {
+              "title": {
+                "en": "Approve every change",
+                "ko": "변경마다 승인"
+              },
+              "body": {
+                "en": "Ask each time something is changed.",
+                "ko": "바뀔 때마다 묻기"
+              }
+            },
+            {
+              "title": {
+                "en": "Read-only by default",
+                "ko": "기본은 읽기 전용"
+              },
+              "body": {
+                "en": "Start with no write rights at all.",
+                "ko": "처음에는 쓰기 권한 없이 시작"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What should we measure?",
+            "ko": "어떤 지표로 개선 효과를 볼까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Read-only starts",
+                "ko": "읽기 전용 시작"
+              },
+              "body": {
+                "en": "Share of runs that start without write access.",
+                "ko": "쓰기 권한 없이 시작한 실행의 비율"
+              }
+            },
+            {
+              "title": {
+                "en": "Approved changes",
+                "ko": "승인된 변경"
+              },
+              "body": {
+                "en": "Changes users approve or reject.",
+                "ko": "사용자가 승인·거부한 변경의 수"
+              }
+            },
+            {
+              "title": {
+                "en": "Blocked sends",
+                "ko": "막은 전송"
+              },
+              "body": {
+                "en": "Messages stopped before they went out.",
+                "ko": "보내기 전에 멈춘 메시지의 수"
+              }
+            }
+          ]
+        }
+      ],
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Lindy",
+          "domain": "lindy.ai",
+          "logo": "/brands/pm/logo-lindy-ai.png"
+        },
+        {
+          "name": "Simular",
+          "domain": "simular.ai",
+          "logo": "/brands/pm/logo-simular-ai.png"
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Change-only approval",
+            "ko": "변경 시에만 승인"
+          },
+          "sub": {
+            "en": "what kind of action it is",
+            "ko": "하려는 동작의 종류"
+          },
+          "activity": {
+            "en": "Start every run read-only, and ask for approval only when a step changes a file or sends a message.",
+            "ko": "모든 실행은 읽기 전용으로 시작하고, 파일을 바꾸거나 메시지를 보낼 때만 승인을 받습니다."
+          }
+        },
+        "children": [
+          {
+            "id": "read",
+            "name": {
+              "en": "Read selected files",
+              "ko": "읽기만 하는 작업"
+            },
+            "activity": {
+              "en": "Read just those files.",
+              "ko": "선택한 파일만 읽습니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "edit",
+            "name": {
+              "en": "Change a file",
+              "ko": "파일을 수정함"
+            },
+            "activity": {
+              "en": "Show the path and edit, then ask.",
+              "ko": "경로·변경 보여주고 승인받습니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "send",
+            "name": {
+              "en": "Send to someone outside",
+              "ko": "외부로 보냄"
+            },
+            "activity": {
+              "en": "Show who and what, then ask.",
+              "ko": "받는 사람·내용 보여주고 승인받습니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A run starts read-only and asks before it changes anything.",
+              "ko": "실행은 읽기 전용으로 시작하고 바꾸기 전에 먼저 묻습니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Ask before any change",
+              "ko": "변경 전에 먼저 승인"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Permission step",
+              "ko": "권한 단계"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Read-only start",
+                  "ko": "읽기 전용으로 시작"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Show the command and exact path",
+                  "ko": "명령과 정확한 경로 먼저 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Folder approval preset",
+                  "ko": "폴더별 승인 프리셋"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · team-wide policies",
+                  "ko": "나중 · 팀 단위 정책"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many runs start with read-only access?",
+              "ko": "읽기 전용으로 시작한 실행의 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Runs started read-only",
+              "ko": "읽기 전용으로 시작한 실행"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Runs started read-only",
+              "ko": "읽기 전용 시작 비율"
+            },
+            "cardDesc": {
+              "en": "Share of runs that start without write rights.",
+              "ko": "쓰기 권한 없이 시작한 실행의 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Every new run, from the first step",
+                  "ko": "모든 새 실행의 첫 단계"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with full-access runs",
+                  "ko": "전체 권한 실행과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · approvals skipped",
+                  "ko": "가드레일 · 건너뛴 승인 수"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Follow each run from read-only to request to approval.",
+              "ko": "읽기 전용 → 요청 → 승인까지 따라가며 봅니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Escalation funnel tracking",
+              "ko": "권한 요청 퍼널 추적"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Escalation funnel",
+              "ko": "권한 요청 퍼널"
+            },
+            "cardDesc": {
+              "en": "Where runs ask for more access.",
+              "ko": "실행이 권한을 더 요청하는 지점."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Scope list for skills, links and terminal",
+                  "ko": "스킬·커넥터·터미널의 권한 목록"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track request → approve → run",
+                  "ko": "요청 → 승인 → 실행 비율 측정"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if read-only share rises",
+                  "ko": "읽기 전용 비율이 오르면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Approval prompts slow down work.",
+              "ko": "승인 창이 작업을 느리게 할 수 있음."
+            },
+            "fix": {
+              "en": "Folder presets make the next run one click.",
+              "ko": "폴더 프리셋으로 다음 실행은 한 번에 통과."
+            }
+          },
+          {
+            "risk": {
+              "en": "Users approve without reading.",
+              "ko": "읽지 않고 승인할 수 있음."
+            },
+            "fix": {
+              "en": "Show the exact command in the prompt.",
+              "ko": "승인 창에 실제 명령을 그대로 보여줍니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 548,
+        "outcome": {
+          "en": "The agent starts with read-only access and asks the user before making changes that need approval.",
+          "ko": "에이전트는 읽기 전용으로 시작하며, 승인이 필요한 변경은 사용자에게 먼저 묻습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Check folder access",
+              "ko": "폴더 권한 확인하기"
+            },
+            "description": {
+              "en": "The workspace starts in read-only mode. If the target folder already has approval for the operation, the agent can proceed within that permission.",
+              "ko": "작업 공간은 읽기 전용으로 시작합니다. 대상 폴더의 작업이 이미 승인돼 있으면 에이전트는 허용된 권한 안에서 실행합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Review the requested change",
+              "ko": "요청된 변경 검토하기"
+            },
+            "description": {
+              "en": "When approval is needed, the access request shows the command and exact path so the user can check what will change before deciding.",
+              "ko": "승인이 필요하면 권한 요청 화면에 실행할 명령과 정확한 경로를 보여줍니다. 사용자는 어떤 항목이 바뀌는지 확인한 뒤 승인 여부를 결정합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Run or stop",
+              "ko": "승인에 따라 실행 또는 중단하기"
+            },
+            "description": {
+              "en": "Approval is logged, and the agent runs the approved operation and shows the result. If approval is withheld, the operation stops before making a change.",
+              "ko": "승인하면 결정이 기록되고, 에이전트가 허용된 작업을 실행해 결과를 보여줍니다. 승인하지 않으면 변경을 적용하기 전에 멈춥니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "ws",
+            "type": "page",
+            "label": {
+              "en": "Workspace",
+              "ko": "작업 공간"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "read-only start",
+              "ko": "읽기 전용 시작"
+            }
+          },
+          {
+            "id": "q_folder",
+            "type": "logic",
+            "label": {
+              "en": "Folder approved?",
+              "ko": "폴더 승인됨?"
+            },
+            "x": 55,
+            "y": 124,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Check folder access",
+              "ko": "폴더 권한 확인"
+            }
+          },
+          {
+            "id": "request",
+            "type": "page",
+            "label": {
+              "en": "Access request",
+              "ko": "권한 요청"
+            },
+            "x": 352,
+            "y": 132,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "command + exact path",
+              "ko": "명령 · 정확한 경로"
+            }
+          },
+          {
+            "id": "run",
+            "type": "page",
+            "label": {
+              "en": "Run",
+              "ko": "실행"
+            },
+            "x": 26,
+            "y": 328,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Apply the approved operation",
+              "ko": "허용된 작업만 실행"
+            }
+          },
+          {
+            "id": "approve",
+            "type": "action",
+            "label": {
+              "en": "Approve",
+              "ko": "승인"
+            },
+            "x": 376,
+            "y": 235,
+            "w": 196,
+            "h": 42,
+            "note": {
+              "en": "Review the command and path",
+              "ko": "명령과 경로를 확인해 승인"
+            }
+          },
+          {
+            "id": "res",
+            "type": "page",
+            "label": {
+              "en": "Result",
+              "ko": "결과"
+            },
+            "x": 26,
+            "y": 480,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Show what changed",
+              "ko": "변경된 내용 확인"
+            }
+          },
+          {
+            "id": "q_approved",
+            "type": "logic",
+            "label": {
+              "en": "Approved?",
+              "ko": "승인됨?"
+            },
+            "x": 368,
+            "y": 320,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Use the decision",
+              "ko": "승인 여부 적용"
+            }
+          },
+          {
+            "id": "stopped",
+            "type": "page",
+            "label": {
+              "en": "Stopped",
+              "ko": "중단됨"
+            },
+            "x": 352,
+            "y": 480,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "nothing changed",
+              "ko": "변경 없음"
+            }
+          },
+          {
+            "id": "auto_log",
+            "type": "automation",
+            "label": {
+              "en": "Audit log",
+              "ko": "기록 저장"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66,
+            "note": {
+              "en": "Save the decision",
+              "ko": "승인 결정 저장"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "ws",
+            "to": "q_folder",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_folder",
+            "to": "request",
+            "fs": "r",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "q_folder",
+            "to": "run",
+            "fs": "b",
+            "ts": "t",
+            "mark": "yes"
+          },
+          {
+            "from": "run",
+            "to": "res",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "request",
+            "to": "approve",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "approve",
+            "to": "q_approved",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_approved",
+            "to": "run",
+            "fs": "l",
+            "ts": "r",
+            "mark": "yes"
+          },
+          {
+            "from": "q_approved",
+            "to": "stopped",
+            "fs": "b",
+            "ts": "t",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "approve",
+            "to": "auto_log",
+            "fs": "r",
+            "ts": "r",
+            "tone": "sync",
+            "via": [
+              [
+                646,
+                256
+              ],
+              [
+                646,
+                34
+              ]
+            ]
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Share of runs started read-only",
+            "ko": "읽기 전용으로 시작한 실행 비율"
+          },
+          "activity": {
+            "en": "See the share of runs that start without write access.",
+            "ko": "쓰기 권한 없이 시작한 실행의 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log approvals",
+              "ko": "승인 기록"
+            },
+            "activity": {
+              "en": "Record read-only starts, requests and approvals.",
+              "ko": "읽기 전용 시작과 권한 요청·승인을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-funnel",
+            "name": {
+              "en": "Permission funnel",
+              "ko": "권한 요청 퍼널"
+            },
+            "activity": {
+              "en": "See request → approve → run rates step by step.",
+              "ko": "요청 → 승인 → 실행 비율을 단계별로 봅니다."
+            },
+            "icon": "funnel"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Approval requests in Slack",
+              "ko": "Slack 승인 요청"
+            },
+            "activity": {
+              "en": "Send each approval request and result to Slack.",
+              "ko": "승인 요청과 결과를 Slack으로 보냅니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-pdf",
+            "name": {
+              "en": "PDF report → document",
+              "ko": "PDF 리포트 → 문서로 제출"
+            },
+            "activity": {
+              "en": "Make the weekly permission report a PDF and submit it.",
+              "ko": "주간 권한 리포트를 PDF로 만들어 문서로 제출합니다."
+            },
+            "integration": "pdf"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Monthly summary email",
+              "ko": "월간 요약 메일"
+            },
+            "activity": {
+              "en": "Email the monthly permission summary to the owner.",
+              "ko": "월간 권한 요약을 담당자에게 Gmail로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-weekly",
+            "name": {
+              "en": "Weekly automation",
+              "ko": "매주 자동 실행"
+            },
+            "activity": {
+              "en": "Build the report every Monday morning.",
+              "ko": "매주 월요일 아침에 리포트를 자동으로 만듭니다."
+            },
+            "integration": "scheduled"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cost-clarity",
+      "topic": {
+        "en": "Cost",
+        "ko": "비용"
+      },
+      "title": {
+        "en": "See the cost before a run starts",
+        "ko": "실행 전에 예상 비용 미리 보기"
+      },
+      "problem": {
+        "en": "When credit totals only appear at the end, users cannot tell whether a run will fit their budget.",
+        "ko": "사용한 크레딧을 실행 후에만 볼 수 있으면 예산 안에서 작업을 마칠 수 있을지 미리 알기 어렵습니다."
+      },
+      "feature": {
+        "en": "Show the credit range and pause before hitting the cap.",
+        "ko": "예상 크레딧을 보여주고 설정한 상한을 넘기기 전에 멈춥니다."
+      },
+      "how": [
+        {
+          "en": "Estimate a range from recent runs.",
+          "ko": "최근 실행으로 예상 범위를 계산합니다."
+        },
+        {
+          "en": "Pause at the cap and ask to continue.",
+          "ko": "상한에 닿으면 계속할지 묻습니다."
+        }
+      ],
+      "flow": {
+        "en": "See estimate → Set cap → Run → Receipt",
+        "ko": "예상 확인 → 상한 설정 → 실행 → 영수증"
+      },
+      "success": {
+        "en": "Runs with a user cap",
+        "ko": "상한 설정 실행 비율"
+      },
+      "validation": {
+        "en": "Limit-hit A/B · 3 weeks",
+        "ko": "한도 도달 계정 A/B · 3주"
+      },
+      "planTask": {
+        "id": "pm-cost-clarity",
+        "en": "Ship per-task cost estimate and budget cap",
+        "ko": "작업별 비용 예상·예산 상한 출시",
+        "kind": "building",
+        "phase": 2,
+        "start": 24,
+        "end": 38,
+        "stepsEn": [
+          "Define the estimate range from recent runs and pricing data.",
+          "Add the cap prompt and receipt to the run flow."
+        ],
+        "stepsKo": [
+          "최근 실행과 요금 데이터로 예상 범위 정의를 만듭니다.",
+          "실행 흐름에 상한 확인과 영수증을 추가합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "All 500 free credits were used across six tasks.",
+            "ko": "무료 크레딧 500이 여섯 작업에 다 소진됩니다."
+          },
+          "source": "AgentProtocol · 4.0/5",
+          "url": "https://agentaya.com/ai-review/eigent-ai",
+          "domain": "agentaya.com",
+          "logo": "/brands/pm/logo-agentaya-com.png"
+        },
+        {
+          "quote": {
+            "en": "About 800K tokens for one 1,000-word task.",
+            "ko": "문서 작업 하나에 약 80만 토큰이 들었습니다."
+          },
+          "source": "Reddit · r/AI_Agents",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1qesmff/we_built_an_opensource_alternative_of_cowork_and/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "No monthly free credits; Teams plan is coming soon.",
+            "ko": "매월 무료 크레딧이 없고 Teams는 출시 예정입니다."
+          },
+          "source": "ToolGPA · 2.4/4",
+          "url": "https://toolgpa.com/tools/eigent",
+          "domain": "toolgpa.com",
+          "logo": "/brands/pm/logo-toolgpa-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "See the cost before a run",
+          "ko": "실행 전에 예상 비용 보기"
+        },
+        "problem": {
+          "en": "A cost shown after the run is too late to set a budget.",
+          "ko": "실행이 끝난 뒤에야 비용을 알면 지출을 관리하기 어렵습니다."
+        },
+        "opportunity": {
+          "en": "Show an estimate before the run and let users set a cap.",
+          "ko": "실행 전에 예상 비용을 보여주고 사용자가 상한을 설정하게 합니다."
+        },
+        "detail": {
+          "en": "Competitors have flagged late cost visibility as a recent gap. With an estimate and a cap before the run, they can stay on budget.",
+          "ko": "경쟁사는 비용이 실행 뒤에야 보이는 점을 최근 문제점으로 잡고 개선하고 있습니다. 이에 따라, 실행 전에 예상 비용과 상한을 보여주는 해결책을 통해 예산 안에서 실행할 수 있습니다."
+        }
+      },
+      "chain": [
+        {
+          "prompt": {
+            "en": "When should users see the cost?",
+            "ko": "비용을 언제 보여줄까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Show cost before the run",
+                "ko": "실행 전 비용 보여주기"
+              },
+              "body": {
+                "en": "Show a credit range before it starts.",
+                "ko": "시작 전에 예상 크레딧 범위를 보여주기"
+              }
+            },
+            {
+              "title": {
+                "en": "Show cost at each step",
+                "ko": "단계마다 비용 보여주기"
+              },
+              "body": {
+                "en": "Show what each step spent.",
+                "ko": "단계별로 쓴 크레딧을 보여주기"
+              }
+            },
+            {
+              "title": {
+                "en": "Show a receipt at the end",
+                "ko": "끝나면 영수증 보여주기"
+              },
+              "body": {
+                "en": "Show the final cost when it ends.",
+                "ko": "끝나면 최종 비용을 보여주기"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What happens at the cap?",
+            "ko": "상한에 닿으면 어떻게 할까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Pause and ask",
+                "ko": "멈추고 물어보기"
+              },
+              "body": {
+                "en": "Stop and let the user continue.",
+                "ko": "멈춘 뒤 계속할지 묻기"
+              }
+            },
+            {
+              "title": {
+                "en": "Stop automatically",
+                "ko": "자동으로 중단"
+              },
+              "body": {
+                "en": "End the run when the cap is reached.",
+                "ko": "상한에 닿으면 실행을 끝내기"
+              }
+            },
+            {
+              "title": {
+                "en": "Use what is left",
+                "ko": "남은 만큼만 쓰기"
+              },
+              "body": {
+                "en": "Finish with the credits still left.",
+                "ko": "남은 크레딧 안에서만 마무리"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What should we measure?",
+            "ko": "어떤 지표로 개선 효과를 볼까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Runs with a cap",
+                "ko": "상한을 켠 실행"
+              },
+              "body": {
+                "en": "Share of runs that set a spending cap.",
+                "ko": "지출 상한을 설정한 실행의 비율"
+              }
+            },
+            {
+              "title": {
+                "en": "Fewer surprise costs",
+                "ko": "예상 밖 비용 감소"
+              },
+              "body": {
+                "en": "Runs that went over the shown estimate.",
+                "ko": "예상 범위를 넘어선 실행의 수"
+              }
+            },
+            {
+              "title": {
+                "en": "Capped runs finished",
+                "ko": "상한 내 완료"
+              },
+              "body": {
+                "en": "Runs that hit the cap and still finished.",
+                "ko": "상한에 닿고도 작업을 마친 실행의 수"
+              }
+            }
+          ]
+        }
+      ],
+      "icon": "/brands/pm/icon-card.svg",
+      "competitors": [
+        {
+          "name": "WorkBuddy",
+          "domain": "workbuddy.ai",
+          "logo": "/brands/pm/logo-workbuddy-ai.png"
+        },
+        {
+          "name": "Skywork",
+          "domain": "skywork.ai",
+          "logo": "/brands/pm/logo-skywork-ai.png"
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Budget cap before each run",
+            "ko": "실행 전 예산 상한"
+          },
+          "activity": {
+            "en": "Show an expected credit range before the run, and pause before the next charge passes the cap the user set.",
+            "ko": "실행 전에 예상 크레딧 범위를 보여주고, 다음 비용이 사용자가 정한 상한을 넘기기 전에 멈춥니다."
+          },
+          "sub": {
+            "en": "the remaining budget",
+            "ko": "남은 예산"
+          }
+        },
+        "children": [
+          {
+            "id": "in-budget",
+            "name": {
+              "en": "Next step fits the budget",
+              "ko": "다음 작업이 예산 안에 듦"
+            },
+            "activity": {
+              "en": "Continue and report actual usage.",
+              "ko": "계속 실행 후 실제 사용량을 알립니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "over-budget",
+            "name": {
+              "en": "Next step is over the cap",
+              "ko": "다음 작업이 상한을 넘김"
+            },
+            "activity": {
+              "en": "Pause before the next charge.",
+              "ko": "다음 비용이 들기 전에 멈춥니다."
+            },
+            "icon": "wallet",
+            "children": [
+              {
+                "id": "export-partial",
+                "name": {
+                  "en": "Current result is enough",
+                  "ko": "지금 결과면 충분함"
+                },
+                "activity": {
+                  "en": "Save the completed parts.",
+                  "ko": "완성된 부분만 저장합니다."
+                }
+              },
+              {
+                "id": "raise-cap",
+                "name": {
+                  "en": "More work is needed",
+                  "ko": "작업을 더 해야 함"
+                },
+                "activity": {
+                  "en": "Set a new cap and resume.",
+                  "ko": "상한을 다시 정해 이어서 실행합니다."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "See the likely credit range before the run starts.",
+              "ko": "실행 전에 예상 크레딧 범위를 먼저 봅니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Estimate, cap, receipt",
+              "ko": "예상 · 상한 · 영수증"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Cost step",
+              "ko": "비용 단계"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Credit range from recent runs",
+                  "ko": "최근 실행으로 예상 범위 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Per-task spending cap",
+                  "ko": "작업별 지출 상한"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Line-by-line receipt",
+                  "ko": "항목별 영수증"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · team budget pool",
+                  "ko": "나중 · 팀 예산 풀"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many runs carry a cap the user set?",
+              "ko": "사용자가 상한을 정한 실행의 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Runs with a user cap",
+              "ko": "상한을 정한 실행"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Runs with a user cap",
+              "ko": "상한 설정 실행 비율"
+            },
+            "cardDesc": {
+              "en": "Share of runs that start with a cap.",
+              "ko": "상한을 정하고 시작한 실행의 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Runs that start with a cap",
+                  "ko": "상한을 정하고 시작한 실행"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with no-cap runs",
+                  "ko": "상한 없는 실행과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · runs paused at the cap",
+                  "ko": "가드레일 · 상한에서 멈춘 실행"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on accounts that hit the limit, for three weeks.",
+              "ko": "한도에 닿은 계정에서 3주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Limit-hit A/B · 3 weeks",
+              "ko": "한도 도달 계정 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Limit-hit A/B",
+              "ko": "한도 도달 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, accounts that hit the limit.",
+              "ko": "3주, 한도에 닿은 계정만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Define the range from recent runs",
+                  "ko": "최근 실행으로 예상 범위 정의"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Add cap prompt and receipt to the run flow",
+                  "ko": "실행 흐름에 상한 확인·영수증 추가"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if capped runs rise",
+                  "ko": "상한 설정 비율이 오르면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Estimates can be off.",
+              "ko": "예상이 틀릴 수 있음."
+            },
+            "fix": {
+              "en": "Show a range, not a single number.",
+              "ko": "숫자 하나가 아니라 범위로 보여줍니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "A cap can feel like a block.",
+              "ko": "상한이 막는 것처럼 느껴질 수 있음."
+            },
+            "fix": {
+              "en": "Pause and ask; never stop silently.",
+              "ko": "멈추기 전에 계속할지 묻습니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 638,
+        "outcome": {
+          "en": "The user can see the expected credit cost before running a task and decide what happens when it reaches their limit.",
+          "ko": "사용자는 실행 전에 예상 크레딧을 확인하고, 설정한 지출 상한에 닿으면 작업을 계속할지 직접 결정합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Review the estimate and set a cap",
+              "ko": "예상 비용 확인하고 상한 정하기"
+            },
+            "description": {
+              "en": "After the task is configured, the app shows an estimated credit range based on recent runs. The user sets a spending cap for this task before starting.",
+              "ko": "작업을 설정하면 최근 실행을 바탕으로 예상 크레딧 범위가 표시됩니다. 사용자는 실행 전에 이 작업에 사용할 최대 크레딧을 정합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Decide at the spending limit",
+              "ko": "상한에 닿으면 계속할지 결정하기"
+            },
+            "description": {
+              "en": "The run proceeds while it is within the cap. At the limit, the app pauses and asks whether to continue. If the user declines, the run ends there.",
+              "ko": "상한 안에서는 작업이 이어집니다. 상한에 닿으면 앱이 일시 중지하고 계속할지 묻습니다. 사용자가 중단을 선택하면 그 지점에서 실행을 끝냅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Read the receipt",
+              "ko": "영수증에서 실제 사용량 확인하기"
+            },
+            "description": {
+              "en": "After a run finishes or stops at the limit, the receipt shows the credits used, broken down by item.",
+              "ko": "정상 완료하거나 상한에서 중단하면 영수증이 표시됩니다. 사용자는 항목별로 실제 사용한 크레딧을 확인할 수 있습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "task",
+            "type": "page",
+            "label": {
+              "en": "Task setup",
+              "ko": "작업 설정"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Select the task to run",
+              "ko": "실행할 작업 선택"
+            }
+          },
+          {
+            "id": "estimate",
+            "type": "page",
+            "label": {
+              "en": "Cost estimate",
+              "ko": "비용 예상"
+            },
+            "x": 26,
+            "y": 92,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "range from recent runs",
+              "ko": "최근 실행 기준 범위"
+            }
+          },
+          {
+            "id": "cap",
+            "type": "action",
+            "label": {
+              "en": "Set cap",
+              "ko": "상한 설정"
+            },
+            "x": 61,
+            "y": 184,
+            "w": 200,
+            "h": 42,
+            "note": {
+              "en": "Set the maximum credit spend",
+              "ko": "최대 사용 크레딧 지정"
+            }
+          },
+          {
+            "id": "running",
+            "type": "page",
+            "label": {
+              "en": "Running",
+              "ko": "실행 중"
+            },
+            "x": 26,
+            "y": 250,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Use credits within the cap",
+              "ko": "정해진 상한 안에서 실행"
+            }
+          },
+          {
+            "id": "q_cap",
+            "type": "logic",
+            "label": {
+              "en": "Within cap?",
+              "ko": "상한 이내?"
+            },
+            "x": 55,
+            "y": 342,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Check credits used",
+              "ko": "크레딧 사용량 확인"
+            }
+          },
+          {
+            "id": "pause",
+            "type": "page",
+            "label": {
+              "en": "Pause & ask",
+              "ko": "멈추고 확인"
+            },
+            "x": 352,
+            "y": 350,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "asks before going on",
+              "ko": "계속할지 먼저 물음"
+            }
+          },
+          {
+            "id": "q_cont",
+            "type": "logic",
+            "label": {
+              "en": "Continue?",
+              "ko": "계속할까?"
+            },
+            "x": 368,
+            "y": 442,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Wait for user choice",
+              "ko": "사용자 선택 확인"
+            }
+          },
+          {
+            "id": "receipt",
+            "type": "page",
+            "label": {
+              "en": "Receipt",
+              "ko": "영수증"
+            },
+            "x": 352,
+            "y": 570,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "Show actual credits by item",
+              "ko": "항목별 실제 크레딧 표시"
+            }
+          },
+          {
+            "id": "auto_meter",
+            "type": "automation",
+            "label": {
+              "en": "Track credits",
+              "ko": "크레딧 집계"
+            },
+            "x": 26,
+            "y": 571,
+            "w": 270,
+            "h": 66,
+            "note": {
+              "en": "Record credits used",
+              "ko": "실제로 사용한 크레딧 기록"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "task",
+            "to": "estimate",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "estimate",
+            "to": "cap",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "cap",
+            "to": "running",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "running",
+            "to": "q_cap",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_cap",
+            "to": "pause",
+            "fs": "r",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "q_cap",
+            "to": "receipt",
+            "fs": "b",
+            "ts": "l",
+            "mark": "yes",
+            "via": [
+              [
+                161,
+                536
+              ],
+              [
+                318,
+                536
+              ],
+              [
+                318,
+                604
+              ]
+            ]
+          },
+          {
+            "from": "pause",
+            "to": "q_cont",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_cont",
+            "to": "running",
+            "fs": "r",
+            "ts": "r",
+            "mark": "yes",
+            "via": [
+              [
+                632,
+                484
+              ],
+              [
+                632,
+                284
+              ]
+            ]
+          },
+          {
+            "from": "q_cont",
+            "to": "receipt",
+            "fs": "b",
+            "ts": "t",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "auto_meter",
+            "to": "receipt",
+            "fs": "r",
+            "ts": "b",
+            "tone": "sync",
+            "via": [
+              [
+                296,
+                604
+              ],
+              [
+                296,
+                646
+              ],
+              [
+                474,
+                646
+              ]
+            ]
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Runs started with a cap",
+            "ko": "상한 설정 실행 비율"
+          },
+          "activity": {
+            "en": "See the share of runs that start with a spending cap.",
+            "ko": "상한을 정하고 시작한 실행의 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log estimate and actual",
+              "ko": "예상·실제 기록"
+            },
+            "activity": {
+              "en": "Record the estimate and the actual credits for each run.",
+              "ko": "예상 크레딧과 실제 사용량을 실행마다 기록합니다."
+            },
+            "integration": "grafana"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split accounts that hit the cap and compare for 3 weeks.",
+              "ko": "한도에 닿은 계정을 A/B로 나눠 3주 동안 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Cap-reached Slack alert",
+              "ko": "상한 도달 Slack 알림"
+            },
+            "activity": {
+              "en": "Send a Slack alert when a run stops at its cap.",
+              "ko": "상한에 닿아 멈추면 Slack으로 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-pdf",
+            "name": {
+              "en": "PDF report → document",
+              "ko": "PDF 리포트 → 문서로 제출"
+            },
+            "activity": {
+              "en": "Make the monthly cost report a PDF and submit it.",
+              "ko": "월간 비용 리포트를 PDF로 만들어 문서로 제출합니다."
+            },
+            "integration": "pdf"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly cost review",
+              "ko": "월간 비용 리뷰 일정"
+            },
+            "activity": {
+              "en": "Book the monthly review on Google Calendar.",
+              "ko": "월간 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          },
+          {
+            "id": "track-monthly",
+            "name": {
+              "en": "Monthly automation",
+              "ko": "매월 자동 실행"
+            },
+            "activity": {
+              "en": "Build the report on the first of each month.",
+              "ko": "매월 1일에 리포트를 자동으로 만듭니다."
+            },
+            "integration": "scheduled"
+          }
+        ]
+      }
+    }
+  ]
+}

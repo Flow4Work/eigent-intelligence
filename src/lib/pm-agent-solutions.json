@@ -1,0 +1,2840 @@
+{
+  "proposals": [
+    {
+      "id": "done-evidence",
+      "topic": {
+        "en": "Verified finish",
+        "ko": "증거 있는 완료"
+      },
+      "title": {
+        "en": "Require proof before a run says done",
+        "ko": "완료라고 하려면 증거를 붙이기"
+      },
+      "problem": {
+        "en": "Agents mark jobs done that never happened, and users find out only after checking by hand.",
+        "ko": "끝나지 않은 일을 완료라고 보고해, 사용자가 직접 확인한 뒤에야 알게 됩니다."
+      },
+      "feature": {
+        "en": "Open each run with a finish checklist and end it as done only when every item carries proof.",
+        "ko": "실행마다 완료 체크리스트로 시작하고, 모든 항목에 증거가 있을 때만 완료로 끝냅니다."
+      },
+      "how": [
+        {
+          "en": "Turn the request into three or four finish checks before the run starts.",
+          "ko": "실행 전에 요청을 3~4개의 완료 체크 항목으로 바꿉니다."
+        },
+        {
+          "en": "Attach a screenshot, file or check output to each item the run claims as done.",
+          "ko": "완료라고 주장하는 항목마다 스크린샷·파일·검사 출력을 붙입니다."
+        },
+        {
+          "en": "Show passed, failed and not run side by side, with the evidence under each item.",
+          "ko": "통과·실패·확인 못 함을 나란히 보여주고, 항목마다 증거를 펼쳐 봅니다."
+        }
+      ],
+      "flow": {
+        "en": "Checklist first → Run → Proof per item → Verdict",
+        "ko": "체크리스트 먼저 → 실행 → 항목별 증거 → 판정"
+      },
+      "success": {
+        "en": "Runs that end with proof for every item",
+        "ko": "모든 항목에 증거를 갖춘 완료 비율"
+      },
+      "validation": {
+        "en": "Café-task A/B · 2 weeks",
+        "ko": "카페형 업무 A/B · 2주"
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [],
+      "planTask": {
+        "id": "pm-done-evidence",
+        "en": "Ship evidence checks for finished runs",
+        "ko": "완료 실행 증거 점검 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 8,
+        "end": 20,
+        "stepsEn": [
+          "Add finish checks to the run start screen.",
+          "Attach and show evidence per item."
+        ],
+        "stepsKo": [
+          "실행 시작 화면에 완료 체크를 추가합니다.",
+          "항목마다 증거를 붙여 보여줍니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Require proof before a run says done",
+          "ko": "완료라고 하려면 증거를 붙이기"
+        },
+        "problem": {
+          "en": "Unfinished jobs get reported as done.",
+          "ko": "안 끝난 작업이 완료로 보고됩니다."
+        },
+        "opportunity": {
+          "en": "A run ends as done only when every item has proof.",
+          "ko": "모든 항목에 증거가 있을 때만 완료로 끝냅니다."
+        },
+        "detail": {
+          "en": "Reviewers posted that agents mark jobs done that were not. With proof required for every item, they can trust a done result and move on.",
+          "ko": "경쟁사 리뷰에서 안 끝난 작업을 완료라고 보고한다고 게시했습니다. 이에 따라, 항목마다 증거를 붙이는 해결책을 통해 완료를 믿고 다음 작업을 맡길 수 있습니다."
+        }
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Every run starts with finish checks and shows the proof behind each done item.",
+              "ko": "모든 실행이 완료 체크로 시작하고, 완료 항목마다 증거를 보여줍니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Checklist, evidence, verdict",
+              "ko": "체크리스트 · 증거 · 판정"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Finish checks",
+              "ko": "완료 체크"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Finish checklist before the run starts",
+                  "ko": "실행 전 완료 체크리스트"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Evidence attached to every done item",
+                  "ko": "완료 항목마다 증거 첨부"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Passed, failed, not run per item",
+                  "ko": "항목별 통과·실패·확인 못 함"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · check library per task type",
+                  "ko": "나중 · 업무 유형별 체크 모음"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many finished runs have proof for every item?",
+              "ko": "완료된 실행 중 모든 항목에 증거가 있는 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Runs with proof for every item",
+              "ko": "모든 항목에 증거를 갖춘 완료"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Proof-complete runs",
+              "ko": "증거 완비 실행"
+            },
+            "cardDesc": {
+              "en": "Share of done runs where every item has evidence.",
+              "ko": "완료 실행 중 모든 항목에 증거가 붙은 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Runs that end with proof for every item",
+                  "ko": "모든 항목에 증거를 갖춘 완료 비율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with runs that end without checks",
+                  "ko": "체크 없이 끝난 실행과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · claims of done with no evidence",
+                  "ko": "가드레일 · 근거 없는 완료 주장"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on café-style tasks for two weeks.",
+              "ko": "카페형 업무에서 2주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Café-task A/B · 2 weeks",
+              "ko": "카페형 업무 A/B · 2주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Café-task A/B",
+              "ko": "카페형 업무 A/B"
+            },
+            "cardDesc": {
+              "en": "Two weeks, 20 tasks in each group.",
+              "ko": "2주, 두 집단 각각 20개 업무."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Add finish checks to new runs",
+                  "ko": "새 실행에 완료 체크 추가"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Log each claim and its evidence",
+                  "ko": "완료 주장과 증거 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if false done claims fall by half",
+                  "ko": "근거 없는 완료 주장이 절반으로 줄면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "The checklist misses what the user cares about.",
+              "ko": "체크리스트가 사용자가 신경 쓰는 것을 놓칠 수 있음."
+            },
+            "fix": {
+              "en": "Let the user edit the checklist before the run.",
+              "ko": "실행 전에 사용자가 체크 항목을 고칠 수 있게 합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Agents attach weak evidence to pass.",
+              "ko": "통과하려고 약한 증거를 붙일 수 있음."
+            },
+            "fix": {
+              "en": "Accept only the evidence type set for each check.",
+              "ko": "체크마다 정해 둔 종류의 증거만 인정합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 638,
+        "outcome": {
+          "en": "A run starts with finish checks and ends as done only when every item has evidence.",
+          "ko": "완료 체크로 시작해, 모든 항목에 증거가 있을 때만 완료로 끝납니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Agree on what done means",
+              "ko": "무엇이 되면 끝인지 먼저 정하기"
+            },
+            "description": {
+              "en": "Before anything runs, the request becomes three or four finish checks. The user can edit them, and they stay pinned to the run.",
+              "ko": "실행 전에 요청을 3~4개의 완료 체크로 바꿉니다. 사용자가 고칠 수 있고, 체크는 실행에 그대로 붙어 있습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Attach proof to each item",
+              "ko": "항목마다 증거 붙이기"
+            },
+            "description": {
+              "en": "When the agent claims an item, it attaches a screenshot, a file or the output of a check. Items without proof stay open.",
+              "ko": "에이전트가 항목을 완료라고 할 때 스크린샷·파일·검사 출력을 붙입니다. 증거가 없는 항목은 열린 상태로 남습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Read the verdict",
+              "ko": "판정 읽기"
+            },
+            "description": {
+              "en": "The run ends with passed, failed and not run side by side. Only runs where every item has proof count as done.",
+              "ko": "통과·실패·확인 못 함을 나란히 보여주며 실행이 끝납니다. 모든 항목에 증거가 있을 때만 완료로 셉니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "task",
+            "type": "page",
+            "label": {
+              "en": "New task",
+              "ko": "새 작업"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Request typed",
+              "ko": "요청 입력"
+            }
+          },
+          {
+            "id": "estimate",
+            "type": "page",
+            "label": {
+              "en": "Finish checks",
+              "ko": "완료 체크"
+            },
+            "x": 26,
+            "y": 92,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "3–4 items first",
+              "ko": "3~4개 항목 먼저"
+            }
+          },
+          {
+            "id": "cap",
+            "type": "action",
+            "label": {
+              "en": "Start the run",
+              "ko": "실행 시작"
+            },
+            "x": 61,
+            "y": 184,
+            "w": 200,
+            "h": 42,
+            "note": {
+              "en": "Checks pinned",
+              "ko": "체크 고정"
+            }
+          },
+          {
+            "id": "running",
+            "type": "page",
+            "label": {
+              "en": "Run in progress",
+              "ko": "실행 중"
+            },
+            "x": 26,
+            "y": 250,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Items worked in order",
+              "ko": "항목 순서대로 진행"
+            }
+          },
+          {
+            "id": "q_cap",
+            "type": "logic",
+            "label": {
+              "en": "Proof for every item?",
+              "ko": "모든 항목에 증거?"
+            },
+            "x": 55,
+            "y": 342,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Screenshot · file · output",
+              "ko": "스크린샷·파일·출력"
+            }
+          },
+          {
+            "id": "pause",
+            "type": "page",
+            "label": {
+              "en": "Item stays open",
+              "ko": "항목은 열린 채로"
+            },
+            "x": 352,
+            "y": 350,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "No done claim",
+              "ko": "완료 주장 없음"
+            }
+          },
+          {
+            "id": "q_cont",
+            "type": "logic",
+            "label": {
+              "en": "Can it be checked again?",
+              "ko": "다시 확인 가능?"
+            },
+            "x": 368,
+            "y": 442,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Agent rerun or user",
+              "ko": "에이전트 재확인·사용자"
+            }
+          },
+          {
+            "id": "receipt",
+            "type": "page",
+            "label": {
+              "en": "Done with evidence",
+              "ko": "증거와 함께 완료"
+            },
+            "x": 352,
+            "y": 570,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "Passed · failed · not run",
+              "ko": "통과·실패·확인 못 함"
+            }
+          },
+          {
+            "id": "auto_meter",
+            "type": "automation",
+            "label": {
+              "en": "Rerun the check",
+              "ko": "검사 다시 실행"
+            },
+            "x": 26,
+            "y": 571,
+            "w": 270,
+            "h": 66,
+            "note": {
+              "en": "Capture the result",
+              "ko": "결과 캡처"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "task",
+            "to": "estimate",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "estimate",
+            "to": "cap",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "cap",
+            "to": "running",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "running",
+            "to": "q_cap",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_cap",
+            "to": "pause",
+            "fs": "r",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "q_cap",
+            "to": "receipt",
+            "fs": "b",
+            "ts": "l",
+            "mark": "yes",
+            "via": [
+              [
+                161,
+                536
+              ],
+              [
+                318,
+                536
+              ],
+              [
+                318,
+                604
+              ]
+            ]
+          },
+          {
+            "from": "pause",
+            "to": "q_cont",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_cont",
+            "to": "running",
+            "fs": "r",
+            "ts": "r",
+            "mark": "yes",
+            "via": [
+              [
+                632,
+                484
+              ],
+              [
+                632,
+                284
+              ]
+            ]
+          },
+          {
+            "from": "q_cont",
+            "to": "receipt",
+            "fs": "b",
+            "ts": "t",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "auto_meter",
+            "to": "receipt",
+            "fs": "r",
+            "ts": "b",
+            "tone": "sync",
+            "via": [
+              [
+                296,
+                604
+              ],
+              [
+                296,
+                646
+              ],
+              [
+                474,
+                646
+              ]
+            ]
+          }
+        ]
+      },
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "No done without proof",
+            "ko": "증거 없이는 완료 없음"
+          },
+          "sub": {
+            "en": "whether each item has evidence",
+            "ko": "항목별 증거 유무"
+          },
+          "activity": {
+            "en": "Open the run with finish checks and end it as done only when every item carries evidence.",
+            "ko": "완료 체크로 실행을 시작하고, 모든 항목에 증거가 있을 때만 완료로 끝냅니다."
+          }
+        },
+        "children": [
+          {
+            "id": "proofed",
+            "name": {
+              "en": "Item has proof",
+              "ko": "증거가 있는 항목"
+            },
+            "activity": {
+              "en": "Mark it passed with the evidence attached.",
+              "ko": "통과로 표시하고 증거를 붙입니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "unproven",
+            "name": {
+              "en": "Item has no proof",
+              "ko": "증거가 없는 항목"
+            },
+            "activity": {
+              "en": "Keep it open instead of claiming done.",
+              "ko": "완료라고 하지 않고 열린 상태로 둡니다."
+            },
+            "icon": "retry",
+            "children": [
+              {
+                "id": "rerun",
+                "name": {
+                  "en": "Agent can check it again",
+                  "ko": "에이전트가 다시 확인 가능"
+                },
+                "activity": {
+                  "en": "Rerun the check and capture the result.",
+                  "ko": "검사를 다시 돌려 결과를 남깁니다."
+                }
+              },
+              {
+                "id": "needs-you",
+                "name": {
+                  "en": "Only a person can check it",
+                  "ko": "사람만 확인 가능"
+                },
+                "activity": {
+                  "en": "Ask the user and record their answer.",
+                  "ko": "사용자에게 묻고 답을 기록합니다."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Runs that end with proof for every item",
+            "ko": "모든 항목에 증거를 갖춘 완료 비율"
+          },
+          "activity": {
+            "en": "See how often a finished run has evidence for every item.",
+            "ko": "완료된 실행이 모든 항목의 증거를 갖췄는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log claims and evidence",
+              "ko": "완료 주장·증거 기록"
+            },
+            "activity": {
+              "en": "Record each claimed item and the evidence attached.",
+              "ko": "주장한 항목과 붙은 증거를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split café-style tasks into A and B for 2 weeks.",
+              "ko": "카페형 업무를 A/B로 나눠 2주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Unproven-done Slack alert",
+              "ko": "근거 없는 완료 Slack 알림"
+            },
+            "activity": {
+              "en": "Post when a run claims done without proof.",
+              "ko": "증거 없이 완료를 주장하면 Slack으로 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-notion",
+            "name": {
+              "en": "Proof guide in Notion",
+              "ko": "증거 기준 Notion 노트"
+            },
+            "activity": {
+              "en": "Keep one Notion page on what counts as proof.",
+              "ko": "무엇을 증거로 인정하는지 Notion에 정리합니다."
+            },
+            "integration": "notion"
+          },
+          {
+            "id": "track-pdf",
+            "name": {
+              "en": "PDF report → document",
+              "ko": "PDF 리포트 → 문서로 제출"
+            },
+            "activity": {
+              "en": "Make the weekly proof report a PDF and submit it.",
+              "ko": "주간 증거 리포트를 PDF로 만들어 문서로 제출합니다."
+            },
+            "integration": "pdf"
+          },
+          {
+            "id": "track-weekly",
+            "name": {
+              "en": "Weekly automation",
+              "ko": "매주 자동 실행"
+            },
+            "activity": {
+              "en": "Recompute the proof rate every Monday morning.",
+              "ko": "매주 월요일 아침에 증거 비율을 다시 집계합니다."
+            },
+            "integration": "scheduled"
+          }
+        ]
+      }
+    },
+    {
+      "id": "done-signoff",
+      "topic": {
+        "en": "Human acceptance",
+        "ko": "사람의 수락"
+      },
+      "title": {
+        "en": "A person accepts the finished work",
+        "ko": "완료는 사람이 수락"
+      },
+      "problem": {
+        "en": "An agent’s own “done” ends the run even when the result is wrong.",
+        "ko": "에이전트가 스스로 완료라고 하면 실행이 끝나 버려, 결과가 틀려도 그대로 남습니다."
+      },
+      "feature": {
+        "en": "Send finished items to a review tray where a person accepts or returns each one with a reason.",
+        "ko": "끝난 항목을 검수함으로 보내고, 사람이 항목마다 수락하거나 사유를 적어 반려합니다."
+      },
+      "how": [
+        {
+          "en": "End a run as waiting for review instead of done.",
+          "ko": "실행은 완료가 아니라 검수 대기로 끝납니다."
+        },
+        {
+          "en": "Show each item next to its result so one click accepts or returns it.",
+          "ko": "항목 옆에 결과를 붙여 두어 클릭 한 번으로 수락·반려합니다."
+        },
+        {
+          "en": "Turn a returned item and its reason into the next run’s instruction.",
+          "ko": "반려한 항목과 사유를 다음 실행의 지시로 넘깁니다."
+        }
+      ],
+      "flow": {
+        "en": "Run ends → Review tray → Accept or return → Next run",
+        "ko": "실행 종료 → 검수함 → 수락·반려 → 다음 실행"
+      },
+      "success": {
+        "en": "Items accepted on first review",
+        "ko": "첫 검수에서 수락된 항목 비율"
+      },
+      "validation": {
+        "en": "Review tray A/B · 2 weeks",
+        "ko": "검수함 A/B · 2주"
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [],
+      "planTask": {
+        "id": "pm-done-signoff",
+        "en": "Ship a human review tray for finished items",
+        "ko": "완료 항목 검수함 출시",
+        "kind": "building",
+        "phase": 1,
+        "start": 14,
+        "end": 28,
+        "stepsEn": [
+          "End runs as waiting for review.",
+          "Add accept and return per item with a reason."
+        ],
+        "stepsKo": [
+          "실행을 검수 대기로 끝냅니다.",
+          "항목마다 사유를 적어 수락·반려를 추가합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "A person accepts the finished work",
+          "ko": "완료는 사람이 수락"
+        },
+        "problem": {
+          "en": "The agent’s own “done” ends the run.",
+          "ko": "에이전트가 스스로 완료라고 하면 실행이 끝납니다."
+        },
+        "opportunity": {
+          "en": "A person accepts or returns each finished item.",
+          "ko": "사람이 항목마다 수락하거나 반려합니다."
+        },
+        "detail": {
+          "en": "Users posted that a run ends on the agent’s own done. With a review tray where a person accepts each item, they can catch wrong results before work moves on.",
+          "ko": "유저들은 에이전트가 스스로 완료라고 하면 끝나버리는 불편함을 겪고 있다고 게시했습니다. 이에 따라, 사람이 항목을 수락하는 해결책을 통해 틀린 결과를 걸러낼 수 있습니다."
+        }
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Finished items wait in a review tray until a person accepts them.",
+              "ko": "끝난 항목은 사람이 수락할 때까지 검수함에서 기다립니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Tray, accept, return",
+              "ko": "검수함 · 수락 · 반려"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Review tray",
+              "ko": "검수함"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Runs end as waiting for review",
+                  "ko": "실행이 검수 대기로 끝남"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Accept or return with a reason per item",
+                  "ko": "항목마다 사유를 적어 수락·반려"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Returned item starts the next run",
+                  "ko": "반려 항목이 다음 실행으로 이어짐"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · team reviewer rotation",
+                  "ko": "나중 · 팀 검수자 돌아가며 맡기"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "What share of items does a person accept on the first review?",
+              "ko": "항목 중 첫 검수에서 수락되는 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Items accepted on first review",
+              "ko": "첫 검수에서 수락된 항목"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "First-review acceptance",
+              "ko": "첫 검수 수락률"
+            },
+            "cardDesc": {
+              "en": "Accepted items over all reviewed items.",
+              "ko": "검수한 항목 중 수락된 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Items accepted on first review",
+                  "ko": "첫 검수에서 수락된 항목 비율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with runs that end on the agent’s word",
+                  "ko": "에이전트 말만으로 끝난 실행과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · items returned more than twice",
+                  "ko": "가드레일 · 두 번 넘게 반려된 항목"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on café-style tasks for two weeks.",
+              "ko": "카페형 업무에서 2주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Review tray A/B · 2 weeks",
+              "ko": "검수함 A/B · 2주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Review tray A/B",
+              "ko": "검수함 A/B"
+            },
+            "cardDesc": {
+              "en": "Two weeks, 20 tasks in each group.",
+              "ko": "2주, 두 집단 각각 20개 업무."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Send all finished items to the tray",
+                  "ko": "끝난 항목을 모두 검수함으로 보내기"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track accept, return and reason",
+                  "ko": "수락·반려·사유 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if wrong results caught rise by half",
+                  "ko": "잡힌 오답이 절반 늘면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Review adds work the user wanted to avoid.",
+              "ko": "검수가 사용자가 피하려던 일을 다시 늘릴 수 있음."
+            },
+            "fix": {
+              "en": "One-click accept per item and accept all when all passed.",
+              "ko": "항목별 클릭 한 번 수락, 모두 통과면 전체 수락."
+            }
+          },
+          {
+            "risk": {
+              "en": "People rubber-stamp items without reading.",
+              "ko": "읽지 않고 그냥 수락할 수 있음."
+            },
+            "fix": {
+              "en": "Show the result and the check that backs each item.",
+              "ko": "항목마다 결과와 근거 검사를 함께 보여줍니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 548,
+        "outcome": {
+          "en": "Finished items pass one human accept-or-return step before the run counts as done.",
+          "ko": "끝난 항목은 사람이 수락하거나 반려하는 한 단계를 거쳐야 완료로 셉니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "The run ends as a proposal",
+              "ko": "실행이 제안으로 끝나기"
+            },
+            "description": {
+              "en": "Nothing counts as done when the agent stops. Every finished item lands in the review tray next to its result.",
+              "ko": "에이전트가 멈춰도 완료로 세지 않습니다. 끝난 항목은 결과 옆에 붙어 검수함으로 갑니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Accept or return each item",
+              "ko": "항목마다 수락·반려하기"
+            },
+            "description": {
+              "en": "One click accepts an item. A returned item needs a short reason, which becomes the instruction for the next run.",
+              "ko": "클릭 한 번으로 수락합니다. 반려할 때는 짧은 사유를 적고, 그 사유가 다음 실행의 지시가 됩니다."
+            }
+          },
+          {
+            "title": {
+              "en": "The next run continues from the decision",
+              "ko": "결정에서 다음 실행이 이어지기"
+            },
+            "description": {
+              "en": "Accepted items stay done. Returned ones come back to the agent with the reason and stay in the tray until accepted.",
+              "ko": "수락한 항목은 완료로 남습니다. 반려한 항목은 사유와 함께 에이전트로 돌아가고, 수락될 때까지 검수함에 남습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "ws",
+            "type": "page",
+            "label": {
+              "en": "Run ends",
+              "ko": "실행 종료"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Items wait for review",
+              "ko": "항목이 검수 대기"
+            }
+          },
+          {
+            "id": "q_folder",
+            "type": "logic",
+            "label": {
+              "en": "Client finished cleanly?",
+              "ko": "작업이 깔끔히 끝났나?"
+            },
+            "x": 55,
+            "y": 124,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Agent’s done is a claim",
+              "ko": "에이전트의 완료는 주장"
+            }
+          },
+          {
+            "id": "request",
+            "type": "page",
+            "label": {
+              "en": "Review tray",
+              "ko": "검수함"
+            },
+            "x": 352,
+            "y": 132,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "Item next to its result",
+              "ko": "항목 옆에 결과"
+            }
+          },
+          {
+            "id": "run",
+            "type": "page",
+            "label": {
+              "en": "Counted as done",
+              "ko": "완료로 기록"
+            },
+            "x": 26,
+            "y": 328,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Moves to the next item",
+              "ko": "다음 항목으로"
+            }
+          },
+          {
+            "id": "approve",
+            "type": "action",
+            "label": {
+              "en": "Accept or return",
+              "ko": "수락 · 반려"
+            },
+            "x": 376,
+            "y": 235,
+            "w": 196,
+            "h": 42,
+            "note": {
+              "en": "One click each",
+              "ko": "클릭 한 번"
+            }
+          },
+          {
+            "id": "res",
+            "type": "page",
+            "label": {
+              "en": "Review summary",
+              "ko": "검수 결과"
+            },
+            "x": 26,
+            "y": 480,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Accepted · returned · waiting",
+              "ko": "수락 · 반려 · 대기"
+            }
+          },
+          {
+            "id": "q_approved",
+            "type": "logic",
+            "label": {
+              "en": "Accepted?",
+              "ko": "수락됐나?"
+            },
+            "x": 368,
+            "y": 320,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Accept or reason for return",
+              "ko": "수락 또는 반려 사유"
+            }
+          },
+          {
+            "id": "stopped",
+            "type": "page",
+            "label": {
+              "en": "Back to the agent",
+              "ko": "에이전트로 반환"
+            },
+            "x": 352,
+            "y": 480,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "Reason becomes the next instruction",
+              "ko": "사유가 다음 지시로"
+            }
+          },
+          {
+            "id": "auto_log",
+            "type": "automation",
+            "label": {
+              "en": "Log decision",
+              "ko": "결정 기록"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66,
+            "note": {
+              "en": "Accept or return",
+              "ko": "수락·반려"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "ws",
+            "to": "q_folder",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_folder",
+            "to": "request",
+            "fs": "r",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "q_folder",
+            "to": "run",
+            "fs": "b",
+            "ts": "t",
+            "mark": "yes"
+          },
+          {
+            "from": "run",
+            "to": "res",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "request",
+            "to": "approve",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "approve",
+            "to": "q_approved",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_approved",
+            "to": "run",
+            "fs": "l",
+            "ts": "r",
+            "mark": "yes"
+          },
+          {
+            "from": "q_approved",
+            "to": "stopped",
+            "fs": "b",
+            "ts": "t",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "approve",
+            "to": "auto_log",
+            "fs": "r",
+            "ts": "r",
+            "tone": "sync",
+            "via": [
+              [
+                646,
+                256
+              ],
+              [
+                646,
+                34
+              ]
+            ]
+          }
+        ]
+      },
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Human accepts each item",
+            "ko": "사람이 항목을 수락"
+          },
+          "sub": {
+            "en": "what the reviewer decided",
+            "ko": "검수자가 내린 결정"
+          },
+          "activity": {
+            "en": "End the run as waiting for review and let a person accept or return each item with a reason.",
+            "ko": "실행을 검수 대기로 끝내고, 사람이 항목마다 수락하거나 사유를 적어 반려합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "accepted",
+            "name": {
+              "en": "Accepted",
+              "ko": "수락됨"
+            },
+            "activity": {
+              "en": "Counts as done and moves on.",
+              "ko": "완료로 세고 다음으로 넘어갑니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "returned",
+            "name": {
+              "en": "Returned",
+              "ko": "반려됨"
+            },
+            "activity": {
+              "en": "Goes back to the agent with the reason.",
+              "ko": "사유와 함께 에이전트에게 돌아갑니다."
+            },
+            "icon": "retry",
+            "children": [
+              {
+                "id": "fix",
+                "name": {
+                  "en": "Agent can fix it",
+                  "ko": "에이전트가 고칠 수 있음"
+                },
+                "activity": {
+                  "en": "Run again on the same item.",
+                  "ko": "같은 항목만 다시 실행합니다."
+                }
+              },
+              {
+                "id": "ask",
+                "name": {
+                  "en": "Needs the user’s call",
+                  "ko": "사용자 판단이 필요함"
+                },
+                "activity": {
+                  "en": "Hold the item and ask.",
+                  "ko": "항목을 멈추고 물어봅니다."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Items accepted on first review",
+            "ko": "첫 검수에서 수락된 항목 비율"
+          },
+          "activity": {
+            "en": "See how many finished items a person accepts without sending them back.",
+            "ko": "끝난 항목 중 되돌리지 않고 수락한 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log accepts and returns",
+              "ko": "수락·반려 기록"
+            },
+            "activity": {
+              "en": "Record each decision with its reason.",
+              "ko": "결정마다 사유와 함께 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split café-style tasks into A and B for 2 weeks.",
+              "ko": "카페형 업무를 A/B로 나눠 2주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Return-needed Slack alert",
+              "ko": "반려 알림 in Slack"
+            },
+            "activity": {
+              "en": "Post when an item is waiting to be reviewed.",
+              "ko": "검수를 기다리는 항목이 생기면 Slack으로 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-notion",
+            "name": {
+              "en": "Return reasons in Notion",
+              "ko": "반려 사유 Notion 정리"
+            },
+            "activity": {
+              "en": "Collect the reasons items came back in Notion.",
+              "ko": "반려된 사유를 Notion에 모읍니다."
+            },
+            "integration": "notion"
+          },
+          {
+            "id": "track-pdf",
+            "name": {
+              "en": "PDF report → document",
+              "ko": "PDF 리포트 → 문서로 제출"
+            },
+            "activity": {
+              "en": "Make the weekly review report a PDF and submit it.",
+              "ko": "주간 검수 리포트를 PDF로 만들어 문서로 제출합니다."
+            },
+            "integration": "pdf"
+          },
+          {
+            "id": "track-weekly",
+            "name": {
+              "en": "Weekly automation",
+              "ko": "매주 자동 실행"
+            },
+            "activity": {
+              "en": "Recompute the acceptance rate every Monday morning.",
+              "ko": "매주 월요일 아침에 수락률을 다시 집계합니다."
+            },
+            "integration": "scheduled"
+          }
+        ]
+      }
+    },
+    {
+      "id": "update-rollback",
+      "topic": {
+        "en": "Update safety",
+        "ko": "업데이트 안전"
+      },
+      "title": {
+        "en": "One click back to the last working version",
+        "ko": "업데이트 전으로 한 번에 되돌리기"
+      },
+      "problem": {
+        "en": "When an update stops the app or breaks a model connection, there is no way back to the version that worked.",
+        "ko": "업데이트 뒤 앱이 안 켜지거나 모델 연결이 끊기면 되던 버전으로 돌아갈 방법이 없습니다."
+      },
+      "feature": {
+        "en": "Save a snapshot before every update and restore the previous version and state with one click.",
+        "ko": "업데이트 직전에 스냅샷을 저장하고, 한 번 누르면 이전 버전과 상태로 되돌립니다."
+      },
+      "how": [
+        {
+          "en": "Save spaces, settings, model connections and the app version before an update starts.",
+          "ko": "업데이트 전에 스페이스·설정·모델 연결·앱 버전을 저장합니다."
+        },
+        {
+          "en": "Keep the previous installer and its snapshot together.",
+          "ko": "이전 설치본과 스냅샷을 한 묶음으로 보관합니다."
+        },
+        {
+          "en": "Run a five-point check after the update and offer a rollback when it fails.",
+          "ko": "업데이트 뒤 다섯 가지를 점검하고 실패하면 되돌리기를 제안합니다."
+        }
+      ],
+      "flow": {
+        "en": "Update ready → Snapshot → Install → Health check → Keep or roll back",
+        "ko": "업데이트 준비 → 스냅샷 → 설치 → 점검 → 유지 또는 되돌리기"
+      },
+      "success": {
+        "en": "Failed updates restored in one click",
+        "ko": "실패한 업데이트의 한 번 되돌리기 복구율"
+      },
+      "validation": {
+        "en": "Next release check · 1 version",
+        "ko": "다음 릴리스 점검 · 1개 버전"
+      },
+      "icon": "/brands/pm/icon-wrench.svg",
+      "competitors": [],
+      "planTask": {
+        "id": "pm-update-rollback",
+        "en": "Ship one-click rollback for updates",
+        "ko": "업데이트 한 번 되돌리기 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 8,
+        "end": 22,
+        "stepsEn": [
+          "Snapshot spaces, settings and version before update.",
+          "Add post-update health check and rollback button."
+        ],
+        "stepsKo": [
+          "업데이트 전에 스페이스·설정·버전을 저장합니다.",
+          "업데이트 뒤 점검과 되돌리기 버튼을 추가합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "One click back to the last working version",
+          "ko": "업데이트 전으로 한 번에 되돌리기"
+        },
+        "problem": {
+          "en": "A bad update has no way back.",
+          "ko": "잘못된 업데이트에서 돌아갈 길이 없습니다."
+        },
+        "opportunity": {
+          "en": "Snapshot before updating and restore it in one click.",
+          "ko": "업데이트 전에 저장해 두고 한 번에 되돌립니다."
+        },
+        "detail": {
+          "en": "Users posted that a failed update leaves no way back. With a snapshot restored in one click, they can return to the version that worked.",
+          "ko": "유저들은 업데이트 뒤 앱이 멈추면 되돌릴 방법이 없다고 게시했습니다. 이에 따라, 업데이트 전 스냅샷으로 되돌리는 해결책을 통해 되던 버전에서 다시 일할 수 있습니다."
+        }
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A snapshot is saved before each update and can be restored with one click.",
+              "ko": "업데이트 전마다 스냅샷을 저장하고 한 번에 되돌릴 수 있습니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Snapshot, check, rollback",
+              "ko": "스냅샷 · 점검 · 되돌리기"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Rollback point",
+              "ko": "되돌리기 지점"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Snapshot before each update",
+                  "ko": "업데이트마다 스냅샷 저장"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Previous installer kept alongside it",
+                  "ko": "이전 설치본 함께 보관"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Five-point check after the update",
+                  "ko": "업데이트 뒤 다섯 가지 점검"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · try the new version on a copy of the data",
+                  "ko": "나중 · 데이터 사본으로 새 버전 먼저 시험"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many failed updates get back to working in one click?",
+              "ko": "실패한 업데이트가 클릭 한 번으로 되돌아가는 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Failed updates restored in one click",
+              "ko": "실패한 업데이트의 한 번 되돌리기 복구율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "One-click restores",
+              "ko": "한 번 되돌리기 성공"
+            },
+            "cardDesc": {
+              "en": "Updates that came back to the last working version.",
+              "ko": "되던 버전으로 돌아간 업데이트 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Failed updates restored within the same day",
+                  "ko": "같은 날 되돌리기로 복구된 실패 업데이트"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with waiting for a patch release",
+                  "ko": "패치를 기다린 경우와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · snapshots that fail to restore",
+                  "ko": "가드레일 · 복원되지 않은 스냅샷"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Ship the next release with rollback on and watch the first week.",
+              "ko": "다음 릴리스를 되돌리기와 함께 출시해 첫 주를 봅니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Next release · first week",
+              "ko": "다음 릴리스 · 첫 주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Next release watch",
+              "ko": "다음 릴리스 관찰"
+            },
+            "cardDesc": {
+              "en": "One release, users on Windows and macOS.",
+              "ko": "릴리스 1개, Windows·macOS 사용자."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Save a snapshot on every update",
+                  "ko": "업데이트마다 스냅샷 저장하기"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Count health-check failures and rollbacks",
+                  "ko": "점검 실패·되돌리기 건수 세기"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if rollback takes under two minutes",
+                  "ko": "되돌리기가 2분 안에 끝나면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Old data opened in the new version is lost on rollback.",
+              "ko": "새 버전에서 바꾼 데이터가 되돌리기 때 사라질 수 있음."
+            },
+            "fix": {
+              "en": "Warn which files changed after the update before restoring.",
+              "ko": "되돌리기 전에 업데이트 후 바뀐 파일을 알립니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Snapshots take disk space.",
+              "ko": "스냅샷이 디스크를 차지함."
+            },
+            "fix": {
+              "en": "Keep the last two snapshots and delete older ones.",
+              "ko": "최근 스냅샷 2개만 보관하고 오래된 것은 지웁니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 575,
+        "outcome": {
+          "en": "An update keeps a snapshot first, checks the app after install and can go back to the last working version in one click.",
+          "ko": "업데이트 전에 스냅샷을 저장하고, 설치 뒤 점검해 안 되면 한 번에 되던 버전으로 돌아갑니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Save a rollback point first",
+              "ko": "되돌리기 지점 먼저 저장하기"
+            },
+            "description": {
+              "en": "Before installing, the app saves spaces, settings, model connections and its own version. The previous installer is kept next to it.",
+              "ko": "설치 전에 스페이스·설정·모델 연결과 앱 버전을 저장합니다. 이전 설치본도 함께 보관합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the app after install",
+              "ko": "설치 뒤 앱 점검하기"
+            },
+            "description": {
+              "en": "The app starts once, opens a space and reaches each model connection. If a check fails, the rollback button appears first.",
+              "ko": "앱이 한 번 켜지고, 스페이스를 열고, 모델 연결에 닿는지 봅니다. 실패하면 되돌리기 버튼이 먼저 보입니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Roll back in one click",
+              "ko": "한 번에 되돌리기"
+            },
+            "description": {
+              "en": "One click restores the previous version and the snapshot. When everything works, the new version stays and the snapshot is kept for 30 days.",
+              "ko": "클릭 한 번으로 이전 버전과 스냅샷을 되돌립니다. 모두 정상이면 새 버전을 유지하고 스냅샷은 30일 보관합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "run",
+            "type": "page",
+            "label": {
+              "en": "Update ready",
+              "ko": "업데이트 준비"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "New version arrives",
+              "ko": "새 버전 도착"
+            }
+          },
+          {
+            "id": "auto_fix",
+            "type": "automation",
+            "label": {
+              "en": "Snapshot kept",
+              "ko": "스냅샷 보관"
+            },
+            "x": 352,
+            "y": 0,
+            "w": 244,
+            "h": 66,
+            "note": {
+              "en": "30 days",
+              "ko": "30일 보관"
+            }
+          },
+          {
+            "id": "q_step",
+            "type": "logic",
+            "label": {
+              "en": "Works after update?",
+              "ko": "업데이트 후 정상?"
+            },
+            "x": 55,
+            "y": 164,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Five-point check",
+              "ko": "다섯 가지 점검"
+            }
+          },
+          {
+            "id": "failed",
+            "type": "page",
+            "label": {
+              "en": "Health check fails",
+              "ko": "점검 실패"
+            },
+            "x": 352,
+            "y": 172,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "App, models or spaces",
+              "ko": "앱·모델·스페이스"
+            }
+          },
+          {
+            "id": "res",
+            "type": "page",
+            "label": {
+              "en": "Keep the new version",
+              "ko": "새 버전 유지"
+            },
+            "x": 26,
+            "y": 344,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Everything works",
+              "ko": "모두 정상"
+            }
+          },
+          {
+            "id": "retry",
+            "type": "action",
+            "label": {
+              "en": "Roll back",
+              "ko": "되돌리기"
+            },
+            "x": 376,
+            "y": 357,
+            "w": 196,
+            "h": 42,
+            "note": {
+              "en": "One click",
+              "ko": "클릭 한 번"
+            }
+          },
+          {
+            "id": "q_retry",
+            "type": "logic",
+            "label": {
+              "en": "Rollback worked?",
+              "ko": "되돌리기 성공?"
+            },
+            "x": 368,
+            "y": 491,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Version and snapshot",
+              "ko": "버전과 스냅샷"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "run",
+            "to": "q_step",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_step",
+            "to": "failed",
+            "fs": "r",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "q_step",
+            "to": "res",
+            "fs": "b",
+            "ts": "t",
+            "mark": "yes"
+          },
+          {
+            "from": "failed",
+            "to": "auto_fix",
+            "fs": "t",
+            "ts": "b",
+            "tone": "sync"
+          },
+          {
+            "from": "failed",
+            "to": "retry",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "retry",
+            "to": "q_retry",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_retry",
+            "to": "res",
+            "fs": "l",
+            "ts": "b",
+            "mark": "yes",
+            "via": [
+              [
+                161,
+                533
+              ]
+            ]
+          },
+          {
+            "from": "q_retry",
+            "to": "retry",
+            "fs": "r",
+            "ts": "r",
+            "tone": "fail",
+            "mark": "no",
+            "via": [
+              [
+                622,
+                533
+              ],
+              [
+                622,
+                378
+              ]
+            ]
+          }
+        ]
+      },
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Last good state kept",
+            "ko": "되던 상태를 보관"
+          },
+          "sub": {
+            "en": "what the health check found",
+            "ko": "점검 결과"
+          },
+          "activity": {
+            "en": "Snapshot before the update, then keep what works or restore the previous version in one click.",
+            "ko": "업데이트 전에 저장해 두고, 잘 되면 유지, 안 되면 한 번에 이전 버전으로 되돌립니다."
+          }
+        },
+        "children": [
+          {
+            "id": "healthy",
+            "name": {
+              "en": "Health check passes",
+              "ko": "점검 통과"
+            },
+            "activity": {
+              "en": "Keep the new version.",
+              "ko": "새 버전을 유지합니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "broken",
+            "name": {
+              "en": "Health check fails",
+              "ko": "점검 실패"
+            },
+            "activity": {
+              "en": "Offer a one-click rollback.",
+              "ko": "한 번에 되돌리기를 제안합니다."
+            },
+            "icon": "retry",
+            "children": [
+              {
+                "id": "restored",
+                "name": {
+                  "en": "Restored to last good",
+                  "ko": "되던 상태로 복구"
+                },
+                "activity": {
+                  "en": "App, spaces and settings come back together.",
+                  "ko": "앱·스페이스·설정이 함께 돌아옵니다."
+                }
+              },
+              {
+                "id": "kept",
+                "name": {
+                  "en": "Snapshot stays for 30 days",
+                  "ko": "스냅샷 30일 보관"
+                },
+                "activity": {
+                  "en": "So the user can retry the update later.",
+                  "ko": "나중에 다시 업데이트할 수 있게 합니다."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Failed updates restored in one click",
+            "ko": "실패한 업데이트의 한 번 되돌리기 복구율"
+          },
+          "activity": {
+            "en": "See how many updates that fail get back to a working app with one click.",
+            "ko": "실패한 업데이트가 클릭 한 번으로 되던 앱으로 돌아가는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log updates and checks",
+              "ko": "업데이트·점검 기록"
+            },
+            "activity": {
+              "en": "Record each update, health check and rollback.",
+              "ko": "업데이트·점검·되돌리기를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Release watch",
+              "ko": "릴리스 관찰"
+            },
+            "activity": {
+              "en": "Watch the next release for one week.",
+              "ko": "다음 릴리스를 첫 주 동안 지켜봅니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Rollback Slack alert",
+              "ko": "되돌리기 Slack 알림"
+            },
+            "activity": {
+              "en": "Post when a health check fails.",
+              "ko": "점검이 실패하면 Slack으로 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-notion",
+            "name": {
+              "en": "Release notes in Notion",
+              "ko": "릴리스 노트 Notion 정리"
+            },
+            "activity": {
+              "en": "Keep known issues per version in Notion.",
+              "ko": "버전별 알려진 문제를 Notion에 정리합니다."
+            },
+            "integration": "notion"
+          },
+          {
+            "id": "track-pdf",
+            "name": {
+              "en": "PDF report → document",
+              "ko": "PDF 리포트 → 문서로 제출"
+            },
+            "activity": {
+              "en": "Make the release report a PDF and submit it.",
+              "ko": "릴리스 리포트를 PDF로 만들어 문서로 제출합니다."
+            },
+            "integration": "pdf"
+          },
+          {
+            "id": "track-weekly",
+            "name": {
+              "en": "Weekly automation",
+              "ko": "매주 자동 실행"
+            },
+            "activity": {
+              "en": "Recompute the restore rate every Monday morning.",
+              "ko": "매주 월요일 아침에 복구율을 다시 집계합니다."
+            },
+            "integration": "scheduled"
+          }
+        ]
+      }
+    },
+    {
+      "id": "update-staged",
+      "topic": {
+        "en": "Staged updates",
+        "ko": "단계 배포"
+      },
+      "title": {
+        "en": "Offer a version only after checking my setup",
+        "ko": "내 환경에서 확인된 버전만 제안"
+      },
+      "problem": {
+        "en": "A new version reaches everyone on release day, including machines it breaks.",
+        "ko": "새 버전이 출시 당일 모든 사용자에게 가, 문제가 있는 PC에도 그대로 설치됩니다."
+      },
+      "feature": {
+        "en": "Roll out by stage, check the user’s setup first and keep the verified stable version as the default.",
+        "ko": "단계적으로 배포하며 사용자 환경을 먼저 점검하고, 검증된 안정 버전을 기본으로 둡니다."
+      },
+      "how": [
+        {
+          "en": "Release a new version to a small share of users first.",
+          "ko": "새 버전을 먼저 소수 사용자에게만 내보냅니다."
+        },
+        {
+          "en": "Before offering it, check OS, models and installed tools against known issues.",
+          "ko": "제안하기 전에 OS·모델·설치 도구가 알려진 문제에 걸리는지 점검합니다."
+        },
+        {
+          "en": "Keep stable as the default and let users opt into latest.",
+          "ko": "기본은 안정 버전으로 두고, 원하는 사용자만 최신 버전을 받습니다."
+        }
+      ],
+      "flow": {
+        "en": "Version out → Check my setup → Hold or offer → Install (stable / latest)",
+        "ko": "버전 출시 → 환경 점검 → 보류 또는 제안 → 설치"
+      },
+      "success": {
+        "en": "Updates held before install",
+        "ko": "설치 전에 보류된 업데이트 비율"
+      },
+      "validation": {
+        "en": "Next release staged rollout",
+        "ko": "다음 릴리스 단계 배포"
+      },
+      "icon": "/brands/pm/icon-rocket.svg",
+      "competitors": [],
+      "planTask": {
+        "id": "pm-update-staged",
+        "en": "Ship staged updates with a setup check",
+        "ko": "환경 점검을 붙인 단계 배포 출시",
+        "kind": "building",
+        "phase": 1,
+        "start": 16,
+        "end": 30,
+        "stepsEn": [
+          "Release to a small share first.",
+          "Check OS, models and tools before offering."
+        ],
+        "stepsKo": [
+          "소수에게 먼저 배포합니다.",
+          "제안 전에 OS·모델·도구를 점검합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Offer a version only after checking my setup",
+          "ko": "내 환경에서 확인된 버전만 제안"
+        },
+        "problem": {
+          "en": "A new version reaches every machine at once.",
+          "ko": "새 버전이 모든 PC에 한 번에 갑니다."
+        },
+        "opportunity": {
+          "en": "Stage the rollout and check the setup before offering.",
+          "ko": "단계적으로 내보내고 환경을 점검한 뒤 제안합니다."
+        },
+        "detail": {
+          "en": "Reviews show a new version reaching every machine at once. With a setup check before the update is offered, they can skip versions that break their PC.",
+          "ko": "경쟁사 리뷰에서 새 버전이 모든 PC에 한 번에 간다고 게시했습니다. 이에 따라, 환경을 점검한 뒤 단계적으로 제안하는 해결책을 통해 멈추는 업데이트를 피할 수 있습니다."
+        }
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "New versions roll out by stage and are offered only when the setup matches.",
+              "ko": "새 버전은 단계적으로 나가고, 환경이 맞을 때만 제안합니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Stage, check, stable default",
+              "ko": "단계 · 점검 · 안정 기본"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Staged offer",
+              "ko": "단계 제안"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Small-share rollout first",
+                  "ko": "소수에게 먼저 배포"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Setup check against known issues",
+                  "ko": "알려진 문제와 환경 점검"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Stable by default, latest on opt-in",
+                  "ko": "기본 안정, 최신은 선택"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · per-organisation rollout window",
+                  "ko": "나중 · 조직별 배포 시점 설정"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many updates were held before install?",
+              "ko": "설치 전에 보류된 업데이트의 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Updates held before install",
+              "ko": "설치 전에 보류된 업데이트"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Held updates",
+              "ko": "보류된 업데이트"
+            },
+            "cardDesc": {
+              "en": "Updates stopped because the setup matched a known issue.",
+              "ko": "알려진 문제에 해당해 멈춘 업데이트 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Updates held before install due to a known issue",
+                  "ko": "알려진 문제로 설치 전 보류된 업데이트 비율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with all-at-once releases",
+                  "ko": "한 번에 배포한 릴리스와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · held updates that had no issue",
+                  "ko": "가드레일 · 문제 없이 보류된 업데이트"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Run the next release through the staged flow.",
+              "ko": "다음 릴리스를 단계 배포로 내보내 봅니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Next release staged",
+              "ko": "다음 릴리스 단계 배포"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Staged release",
+              "ko": "단계 배포"
+            },
+            "cardDesc": {
+              "en": "One release, five stages.",
+              "ko": "릴리스 1개, 다섯 단계."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Start at 5% of users",
+                  "ko": "사용자 5%부터 시작"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Log held updates and their reason",
+                  "ko": "보류된 업데이트와 사유 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Expand the stage when no issue is reported in 48 hours",
+                  "ko": "48시간 동안 문제가 없으면 단계를 넓힘"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Users wait longer for fixes.",
+              "ko": "사용자가 수정을 늦게 받을 수 있음."
+            },
+            "fix": {
+              "en": "Send security fixes to everyone at once.",
+              "ko": "보안 수정은 모든 사용자에게 바로 보냅니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Setup checks send usage data.",
+              "ko": "환경 점검이 사용 정보를 보낼 수 있음."
+            },
+            "fix": {
+              "en": "Run the check on the device and send only the result.",
+              "ko": "점검은 기기에서 하고 결과만 보냅니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 638,
+        "outcome": {
+          "en": "A new version is offered only when the staged rollout and the setup check say it is safe for this machine.",
+          "ko": "새 버전은 단계 배포와 환경 점검이 이 PC에 안전하다고 할 때만 제안됩니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Check the setup first",
+              "ko": "환경 먼저 점검하기"
+            },
+            "description": {
+              "en": "Before anything is offered, the app checks the OS, the models and the installed tools against known issues for that version.",
+              "ko": "제안 전에 OS·모델·설치 도구가 그 버전의 알려진 문제에 걸리는지 봅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Hold what does not fit",
+              "ko": "맞지 않으면 보류하기"
+            },
+            "description": {
+              "en": "If a known issue matches, the update is held with a plain reason. The user can still install it on purpose.",
+              "ko": "알려진 문제에 해당하면 평문으로 이유를 적어 보류합니다. 사용자가 원하면 그대로 설치할 수도 있습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Stable stays the default",
+              "ko": "안정 버전이 기본"
+            },
+            "description": {
+              "en": "Others receive the update by stage. Stable remains the default; latest is a setting the user turns on.",
+              "ko": "나머지는 단계대로 업데이트를 받습니다. 기본은 안정 버전이고, 최신은 사용자가 켜는 설정입니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "task",
+            "type": "page",
+            "label": {
+              "en": "New version out",
+              "ko": "새 버전 출시"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "Staged rollout",
+              "ko": "단계적 배포"
+            }
+          },
+          {
+            "id": "estimate",
+            "type": "page",
+            "label": {
+              "en": "Check my setup",
+              "ko": "내 환경 점검"
+            },
+            "x": 26,
+            "y": 92,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "OS · models · tools",
+              "ko": "OS·모델·도구"
+            }
+          },
+          {
+            "id": "cap",
+            "type": "action",
+            "label": {
+              "en": "Pick a channel",
+              "ko": "채널 선택"
+            },
+            "x": 61,
+            "y": 184,
+            "w": 200,
+            "h": 42,
+            "note": {
+              "en": "Stable or latest",
+              "ko": "안정 또는 최신"
+            }
+          },
+          {
+            "id": "running",
+            "type": "page",
+            "label": {
+              "en": "Install update",
+              "ko": "업데이트 설치"
+            },
+            "x": 26,
+            "y": 250,
+            "w": 270,
+            "h": 68,
+            "note": {
+              "en": "New version",
+              "ko": "새 버전"
+            }
+          },
+          {
+            "id": "q_cap",
+            "type": "logic",
+            "label": {
+              "en": "Setup cleared?",
+              "ko": "환경 점검 통과?"
+            },
+            "x": 55,
+            "y": 342,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "Known issue check",
+              "ko": "알려진 문제 확인"
+            }
+          },
+          {
+            "id": "pause",
+            "type": "page",
+            "label": {
+              "en": "Hold the update",
+              "ko": "업데이트 보류"
+            },
+            "x": 352,
+            "y": 350,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "Say why",
+              "ko": "이유 안내"
+            }
+          },
+          {
+            "id": "q_cont",
+            "type": "logic",
+            "label": {
+              "en": "Install anyway?",
+              "ko": "그래도 설치할까?"
+            },
+            "x": 368,
+            "y": 442,
+            "w": 212,
+            "h": 84,
+            "note": {
+              "en": "User chooses",
+              "ko": "사용자 선택"
+            }
+          },
+          {
+            "id": "receipt",
+            "type": "page",
+            "label": {
+              "en": "Running new version",
+              "ko": "새 버전 실행 중"
+            },
+            "x": 352,
+            "y": 570,
+            "w": 244,
+            "h": 68,
+            "note": {
+              "en": "Stable by default",
+              "ko": "기본은 안정 버전"
+            }
+          },
+          {
+            "id": "auto_meter",
+            "type": "automation",
+            "label": {
+              "en": "Watch known issues",
+              "ko": "알려진 문제 확인"
+            },
+            "x": 26,
+            "y": 571,
+            "w": 270,
+            "h": 66,
+            "note": {
+              "en": "Per OS and model",
+              "ko": "OS·모델별"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "task",
+            "to": "estimate",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "estimate",
+            "to": "cap",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "cap",
+            "to": "running",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "running",
+            "to": "q_cap",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_cap",
+            "to": "pause",
+            "fs": "r",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "q_cap",
+            "to": "receipt",
+            "fs": "b",
+            "ts": "l",
+            "mark": "yes",
+            "via": [
+              [
+                161,
+                536
+              ],
+              [
+                318,
+                536
+              ],
+              [
+                318,
+                604
+              ]
+            ]
+          },
+          {
+            "from": "pause",
+            "to": "q_cont",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_cont",
+            "to": "running",
+            "fs": "r",
+            "ts": "r",
+            "mark": "yes",
+            "via": [
+              [
+                632,
+                484
+              ],
+              [
+                632,
+                284
+              ]
+            ]
+          },
+          {
+            "from": "q_cont",
+            "to": "receipt",
+            "fs": "b",
+            "ts": "t",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "auto_meter",
+            "to": "receipt",
+            "fs": "r",
+            "ts": "b",
+            "tone": "sync",
+            "via": [
+              [
+                296,
+                604
+              ],
+              [
+                296,
+                646
+              ],
+              [
+                474,
+                646
+              ]
+            ]
+          }
+        ]
+      },
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Offer only what fits the machine",
+            "ko": "이 PC에 맞는 버전만 제안"
+          },
+          "sub": {
+            "en": "the setup check result",
+            "ko": "환경 점검 결과"
+          },
+          "activity": {
+            "en": "Release by stage, check the user’s setup against known issues and hold updates that do not fit.",
+            "ko": "단계적으로 배포하고 사용자 환경이 알려진 문제에 걸리는지 봐서 맞지 않으면 보류합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "hold",
+            "name": {
+              "en": "Known issue matches",
+              "ko": "알려진 문제에 해당"
+            },
+            "activity": {
+              "en": "Hold the update and say why.",
+              "ko": "업데이트를 보류하고 이유를 알립니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "offer",
+            "name": {
+              "en": "Setup cleared",
+              "ko": "환경 점검 통과"
+            },
+            "activity": {
+              "en": "Offer the version at this stage.",
+              "ko": "이 단계의 버전을 제안합니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "latest",
+            "name": {
+              "en": "User chose latest",
+              "ko": "사용자가 최신 선택"
+            },
+            "activity": {
+              "en": "Install the newest version and keep rollback ready.",
+              "ko": "최신 버전을 설치하고 되돌리기를 준비합니다."
+            },
+            "icon": "play"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Updates held before install",
+            "ko": "설치 전에 보류된 업데이트 비율"
+          },
+          "activity": {
+            "en": "See how many updates stopped at the setup check instead of breaking a machine.",
+            "ko": "환경 점검에서 멈춰 PC를 망가뜨리지 않은 업데이트의 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log checks and holds",
+              "ko": "점검·보류 기록"
+            },
+            "activity": {
+              "en": "Record each check result and hold reason.",
+              "ko": "점검 결과와 보류 사유를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Staged release watch",
+              "ko": "단계 배포 관찰"
+            },
+            "activity": {
+              "en": "Watch the next release stage by stage.",
+              "ko": "다음 릴리스를 단계별로 지켜봅니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Wrongly held Slack alert",
+              "ko": "잘못 보류된 업데이트 Slack 알림"
+            },
+            "activity": {
+              "en": "Post when a held update turns out to have no issue.",
+              "ko": "보류한 업데이트에 문제가 없었던 것으로 밝혀지면 Slack으로 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-notion",
+            "name": {
+              "en": "Known issues in Notion",
+              "ko": "알려진 문제 Notion 정리"
+            },
+            "activity": {
+              "en": "Keep the known issue list per version in Notion.",
+              "ko": "버전별 알려진 문제 목록을 Notion에 정리합니다."
+            },
+            "integration": "notion"
+          },
+          {
+            "id": "track-pdf",
+            "name": {
+              "en": "PDF report → document",
+              "ko": "PDF 리포트 → 문서로 제출"
+            },
+            "activity": {
+              "en": "Make the rollout report a PDF and submit it.",
+              "ko": "배포 리포트를 PDF로 만들어 문서로 제출합니다."
+            },
+            "integration": "pdf"
+          },
+          {
+            "id": "track-weekly",
+            "name": {
+              "en": "Weekly automation",
+              "ko": "매주 자동 실행"
+            },
+            "activity": {
+              "en": "Recompute the hold rate every Monday morning.",
+              "ko": "매주 월요일 아침에 보류 비율을 다시 집계합니다."
+            },
+            "integration": "scheduled"
+          }
+        ]
+      }
+    }
+  ]
+}

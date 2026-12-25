@@ -1,0 +1,632 @@
+{
+  "checkedAt": "2026-12-23",
+  "contentPages": [
+    [
+      "Home — Eigent: the open-source AI workspace",
+      "홈 — 오픈소스 AI 워크스페이스 Eigent",
+      "https://www.eigent.ai"
+    ],
+    [
+      "Product — Spaces & Sessions, Skills & Connectors, Automations, Remote Control",
+      "제품 — Space·세션, 스킬·커넥터, 자동화, 원격 제어",
+      "https://www.eigent.ai/product"
+    ],
+    [
+      "Pricing — Free, Plus $19.99, Pro $99.99, Teams (coming soon), Enterprise",
+      "요금제 — Free, Plus, Pro, Teams(출시 예정), Enterprise",
+      "https://www.eigent.ai/pricing"
+    ],
+    [
+      "Enterprise — monitoring, governance, control, spend",
+      "엔터프라이즈 — 모니터링·거버넌스·통제·비용 추적",
+      "https://www.eigent.ai/enterprise"
+    ],
+    [
+      "Environments / Env-Lab — RL environments and benchmarks",
+      "환경(Env-Lab) — RL 학습 환경과 벤치마크",
+      "https://www.eigent.ai/environments"
+    ],
+    [
+      "Skills — skill catalog",
+      "스킬 카탈로그",
+      "https://www.eigent.ai/skills"
+    ],
+    [
+      "Plugins Hub — MCP plugins (GitHub, Playwright, Slack)",
+      "플러그인 허브 — MCP 플러그인(GitHub·Playwright·Slack)",
+      "https://www.eigent.ai/plugins"
+    ],
+    [
+      "Use cases — real work, start to finish",
+      "활용 사례 — 실제 업무 예시",
+      "https://www.eigent.ai/use-cases"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "WorkBuddy",
+      "price": "Free $0 (100 credits/mo); Pro $8/mo billed annually ($20 monthly); Pro+ $20 annual ($50); Ultra $80 annual ($200)",
+      "free": [
+        "Desktop and web AI agent for everyday office work from China: describe a task and it plans, uses tools and delivers research, files, slides or a website; free 100 credits a month with paid tiers from about $8 a month (annual billing).",
+        "중국발 데스크톱·웹 오피스 AI 에이전트. 업무를 말하면 계획을 세워 도구를 쓰고 리서치·파일·슬라이드·웹사이트까지 만들어 준다. 무료 100 크레딧/월, 유료는 연 결제 기준 월 약 $8부터."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://workbuddy.ai/pricing/",
+      "note": [
+        "Desktop and web AI agent for everyday office work from China: describe a task and it plans, uses tools and delivers research, files, slides or a website; free 100 credits a month with paid tiers from about $8 a month (annual billing).",
+        "중국발 데스크톱·웹 오피스 AI 에이전트. 업무를 말하면 계획을 세워 도구를 쓰고 리서치·파일·슬라이드·웹사이트까지 만들어 준다. 무료 100 크레딧/월, 유료는 연 결제 기준 월 약 $8부터."
+      ]
+    },
+    {
+      "name": "Skywork",
+      "price": "Free (120 login credits/day); Basic $19.99–$24.99/mo (10,000 credits); Plus $49.99/mo (28,000 credits); Ultra (150,000 credits, price shown in app)",
+      "free": [
+        "Kunlun Tech's desktop AI agent for macOS and Windows (runs locally): give it a goal and a lead agent spawns parallel subagents that plan and finish office, coding and design work, returning editable PPT, XLS, DOC, web, image and code files; web and mobile apps and an always-on SkyClaw cloud agent.",
+        "쿤룬테크의 데스크톱 AI 에이전트(macOS·Windows, 로컬 실행). 목표를 주면 책임 에이전트가 병렬 서브에이전트를 만들어 업무·코딩·디자인 작업을 끝까지 진행하고 편집 가능한 PPT·XLS·DOC·웹·이미지·코드 파일로 돌려준다. 웹·모바일 앱과 상시 대기형 SkyClaw 클라우드 에이전트도 운영한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://skywork.ai/desktop",
+      "note": [
+        "Kunlun Tech's desktop AI agent for macOS and Windows (runs locally): give it a goal and a lead agent spawns parallel subagents that plan and finish office, coding and design work, returning editable PPT, XLS, DOC, web, image and code files; web and mobile apps and an always-on SkyClaw cloud agent.",
+        "쿤룬테크의 데스크톱 AI 에이전트(macOS·Windows, 로컬 실행). 목표를 주면 책임 에이전트가 병렬 서브에이전트를 만들어 업무·코딩·디자인 작업을 끝까지 진행하고 편집 가능한 PPT·XLS·DOC·웹·이미지·코드 파일로 돌려준다. 웹·모바일 앱과 상시 대기형 SkyClaw 클라우드 에이전트도 운영한다."
+      ]
+    },
+    {
+      "name": "LobeHub",
+      "price": "Free $0 (one-time trial credits, about 50 agent tasks); Plus $20/mo ($216/yr); Pro $100/mo ($1,080/yr); Max $200/mo ($2,160/yr); Enterprise custom",
+      "free": [
+        "Agent workspace whose 'super-agents' join Slack, Discord and Telegram team chats, take on work by themselves and run tasks in parallel; web and Windows desktop apps, cloud machines or your own computer, any model with your own keys, public source repo with 86.9K GitHub stars under its own community license.",
+        "'슈퍼 에이전트'가 Slack·Discord·Telegram 팀 채팅에 들어와 스스로 일을 찾아 병렬로 처리하는 에이전트 워크스페이스. 웹·Windows 데스크톱 앱, 클라우드 머신 또는 자기 컴퓨터에서 돌고 자기 키로 아무 모델이나 쓸 수 있다. GitHub 스타 8.69만의 공개 소스 저장소(자체 커뮤니티 라이선스)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://lobehub.com/pricing",
+      "note": [
+        "Agent workspace whose 'super-agents' join Slack, Discord and Telegram team chats, take on work by themselves and run tasks in parallel; web and Windows desktop apps, cloud machines or your own computer, any model with your own keys, public source repo with 86.9K GitHub stars under its own community license.",
+        "'슈퍼 에이전트'가 Slack·Discord·Telegram 팀 채팅에 들어와 스스로 일을 찾아 병렬로 처리하는 에이전트 워크스페이스. 웹·Windows 데스크톱 앱, 클라우드 머신 또는 자기 컴퓨터에서 돌고 자기 키로 아무 모델이나 쓸 수 있다. GitHub 스타 8.69만의 공개 소스 저장소(자체 커뮤니티 라이선스)."
+      ]
+    },
+    {
+      "name": "Simular",
+      "price": "Sai from $50/mo (50,000 credits for AI usage and computer time; up to 5 cloud computers) or $500/mo unlimited; Agent S open source (free)",
+      "free": [
+        "Simular's Sai is a computer-use agent that operates desktop apps, browsers, files and terminals by clicking and typing like a person, on your own Mac or Windows machine or on a cloud computer; the Agent S framework behind it is open source (Apache-2.0).",
+        "Simular의 Sai는 사람처럼 클릭하고 입력하며 데스크톱 앱·브라우저·파일·터미널을 다루는 컴퓨터 사용 에이전트. 자기 Mac·Windows에서 돌리거나 클라우드 컴퓨터에서 돌릴 수 있고, 기반이 되는 Agent S 프레임워크는 오픈소스(Apache-2.0)다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://simular.ai/pricing",
+      "note": [
+        "Simular's Sai is a computer-use agent that operates desktop apps, browsers, files and terminals by clicking and typing like a person, on your own Mac or Windows machine or on a cloud computer; the Agent S framework behind it is open source (Apache-2.0).",
+        "Simular의 Sai는 사람처럼 클릭하고 입력하며 데스크톱 앱·브라우저·파일·터미널을 다루는 컴퓨터 사용 에이전트. 자기 Mac·Windows에서 돌리거나 클라우드 컴퓨터에서 돌릴 수 있고, 기반이 되는 Agent S 프레임워크는 오픈소스(Apache-2.0)다."
+      ]
+    },
+    {
+      "name": "AnythingLLM",
+      "price": "Desktop app free (MIT, open source); hosted workspace Basic $50/mo; Pro $99/mo; Enterprise custom",
+      "free": [
+        "MIT-licensed desktop AI app from Mintplex Labs that runs entirely on your computer with local models and no API key: document chat, built-in agents with tools (web browsing, file system, SQL, Gmail/Calendar/Outlook), scheduled jobs and a local meeting assistant, plus a self-hosted multi-user workspace for teams.",
+        "Mintplex Labs의 MIT 라이선스 데스크톱 AI 앱. 로컬 모델로 내 컴퓨터에서만 돌고 API 키가 필요 없다. 문서 채팅, 도구를 쓰는 내장 에이전트(웹 브라우징·파일 시스템·SQL·Gmail/캘린더/Outlook), 예약 작업, 로컬 회의 어시스턴트를 갖췄고 팀용 셀프호스팅 다중 사용자 워크스페이스도 있다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://anythingllm.com/pricing",
+      "note": [
+        "MIT-licensed desktop AI app from Mintplex Labs that runs entirely on your computer with local models and no API key: document chat, built-in agents with tools (web browsing, file system, SQL, Gmail/Calendar/Outlook), scheduled jobs and a local meeting assistant, plus a self-hosted multi-user workspace for teams.",
+        "Mintplex Labs의 MIT 라이선스 데스크톱 AI 앱. 로컬 모델로 내 컴퓨터에서만 돌고 API 키가 필요 없다. 문서 채팅, 도구를 쓰는 내장 에이전트(웹 브라우징·파일 시스템·SQL·Gmail/캘린더/Outlook), 예약 작업, 로컬 회의 어시스턴트를 갖췄고 팀용 셀프호스팅 다중 사용자 워크스페이스도 있다."
+      ]
+    },
+    {
+      "name": "Lindy",
+      "price": "Free $0 ($50 credits, 7-day); Team $49.99/mo (5,000 credits); Enterprise custom",
+      "free": [
+        "AI employee that works inside email, calendar, meetings and Slack/Teams: 3,000+ integrations, model choice per task, approvals before outside actions, computer use on higher plans.",
+        "이메일·캘린더·회의·Slack/Teams 안에서 일하는 AI 직원. 3,000개 이상 연동, 작업별 모델 선택, 외부로 나가는 행동 전 승인, 상위 플랜은 컴퓨터 사용까지 지원."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.lindy.ai/pricing",
+      "note": [
+        "AI employee that works inside email, calendar, meetings and Slack/Teams: 3,000+ integrations, model choice per task, approvals before outside actions, computer use on higher plans.",
+        "이메일·캘린더·회의·Slack/Teams 안에서 일하는 AI 직원. 3,000개 이상 연동, 작업별 모델 선택, 외부로 나가는 행동 전 승인, 상위 플랜은 컴퓨터 사용까지 지원."
+      ]
+    },
+    {
+      "name": "Flowith",
+      "price": "Free tier; Go $9.99/mo (9,000 credits); Pro $25/mo; Ultimate $60/mo; Infinite from $260/mo",
+      "free": [
+        "Agentic workspace on an infinite canvas: multi-threaded AI agents plan and execute research, writing, slides and media tasks, and cards can hand work to Claude Code or Codex on a cloud Mac.",
+        "무한 캔버스 위의 에이전틱 워크스페이스. 멀티스레드 AI 에이전트가 리서치·글쓰기·슬라이드·미디어 작업을 계획해 실행하고, 카드에서 클라우드 Mac의 Claude Code·Codex로 작업을 넘길 수도 있다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://flowith.com/pricing",
+      "note": [
+        "Agentic workspace on an infinite canvas: multi-threaded AI agents plan and execute research, writing, slides and media tasks, and cards can hand work to Claude Code or Codex on a cloud Mac.",
+        "무한 캔버스 위의 에이전틱 워크스페이스. 멀티스레드 AI 에이전트가 리서치·글쓰기·슬라이드·미디어 작업을 계획해 실행하고, 카드에서 클라우드 Mac의 Claude Code·Codex로 작업을 넘길 수도 있다."
+      ]
+    },
+    {
+      "name": "goose",
+      "price": "Open source (free); bring your own provider",
+      "free": [
+        "Open-source (Apache-2.0) local AI agent from Block, now under the Linux Foundation's Agentic AI Foundation: desktop app, CLI and API, 85+ model providers, 70+ MCP extensions, local models built in.",
+        "Block이 만들고 지금은 Linux Foundation의 Agentic AI Foundation이 관리하는 오픈소스(Apache-2.0) 로컬 AI 에이전트. 데스크톱 앱·CLI·API, 85개 이상 모델 공급자, 70개 이상 MCP 확장, 로컬 모델 내장."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://goose-docs.ai/",
+      "note": [
+        "Open-source (Apache-2.0) local AI agent from Block, now under the Linux Foundation's Agentic AI Foundation: desktop app, CLI and API, 85+ model providers, 70+ MCP extensions, local models built in.",
+        "Block이 만들고 지금은 Linux Foundation의 Agentic AI Foundation이 관리하는 오픈소스(Apache-2.0) 로컬 AI 에이전트. 데스크톱 앱·CLI·API, 85개 이상 모델 공급자, 70개 이상 MCP 확장, 로컬 모델 내장."
+      ]
+    },
+    {
+      "name": "OpenWork",
+      "price": "Free $0 up to 5 users (MIT desktop); Team $10/user/mo; Enterprise $25/user/mo; Cloud Computer add-on $50/member/mo",
+      "free": [
+        "MIT-licensed desktop app built on OpenCode and the closest like-for-like swap for Eigent: own keys, local files, 50+ model providers, MCP, plus a paid team plan that already exists.",
+        "OpenCode 기반 MIT 라이선스 데스크톱 앱으로 Eigent와 가장 비슷한 동종 대안. 자기 키로 50개 이상 모델·로컬 파일·MCP를 쓰고, 유료 팀 플랜도 이미 운영 중."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://openworklabs.com/pricing",
+      "note": [
+        "MIT-licensed desktop app built on OpenCode and the closest like-for-like swap for Eigent: own keys, local files, 50+ model providers, MCP, plus a paid team plan that already exists.",
+        "OpenCode 기반 MIT 라이선스 데스크톱 앱으로 Eigent와 가장 비슷한 동종 대안. 자기 키로 50개 이상 모델·로컬 파일·MCP를 쓰고, 유료 팀 플랜도 이미 운영 중."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Eigent – Open Source, Local-First Multi-Agent Workforce",
+        "Eigent – Open Source, Local-First Multi-Agent Workforce"
+      ],
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1mdbm5t/eigent_open_source_localfirst_multiagent_workforce/",
+      "note": [
+        "Launch thread where commenters pushed back on mandatory sign-up to download and on whether the licence is truly open source.",
+        "다운로드를 위해 가입이 필수인 점과 라이선스가 정말 오픈소스인지에 대해 댓글로 반박이 나온 출시 스레드."
+      ]
+    },
+    {
+      "title": [
+        "Eigent: The Open-Source Answer to Claude Cowork",
+        "Eigent: The Open-Source Answer to Claude Cowork"
+      ],
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1qfky4k/eigent_the_opensource_answer_to_claude_cowork/",
+      "note": [
+        "A commenter reports the app fails with \"Dependency installation timed out after 5 minutes\" on every task; another questions the name.",
+        "모든 작업에서 \"의존성 설치 5분 타임아웃\" 오류가 난다는 댓글과 이름을 지적하는 댓글이 달린 글."
+      ]
+    },
+    {
+      "title": [
+        "We built an open-source alternative of Cowork and was #1 on GitHub Trending",
+        "We built an open-source alternative of Cowork and was #1 on GitHub Trending"
+      ],
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1qesmff/we_built_an_opensource_alternative_of_cowork_and/",
+      "note": [
+        "Comments note the agent agrees with everything in logs, and one user says a 1,000-word document task burned about 800,000 tokens with a DeepSeek key.",
+        "로그상 에이전트가 무조건 동의한다는 지적과, DeepSeek 키로 1,000단어 문서 작업에 약 80만 토큰이 들었다는 댓글이 달린 글."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/eigent-ai",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/eigent_ai",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/eigent-ai/eigent",
+      "kind": [
+        "Official repository (Apache-2.0, 16.1K stars)",
+        "공식 저장소(Apache-2.0, 스타 1.61만)"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@EigentAI",
+      "kind": [
+        "Official channel",
+        "공식 채널"
+      ]
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/y4YFNx5f6Q",
+      "kind": [
+        "Community server",
+        "커뮤니티 서버"
+      ]
+    },
+    {
+      "name": "G2",
+      "url": "https://www.g2.com/sellers/eigent",
+      "kind": [
+        "Review profile — 0 reviews, category AI Agent Builders, HQ London GB, founded 2024",
+        "리뷰 프로필 — 리뷰 0건, 카테고리 AI Agent Builders, 런던 소재"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Guided checklist to first finished task",
+        "첫 작업 완료까지 체크리스트 안내"
+      ],
+      "body": [
+        "Eigent asks a new user to bring files, tools and a chosen model before any value appears. Nothing on the first screen walks them to one finished task, so the hardest part of the product is also the first thing they must do alone.",
+        "Eigent는 첫 화면에서 파일과 도구, 모델을 먼저 고르게 합니다. 첫 작업 하나를 끝까지 안내하는 장치가 없어, 제품에서 가장 어려운 일을 신규 사용자가 혼자 처음부터 해야 합니다."
+      ],
+      "hypothesis": [
+        "A five-step checklist that ends in one finished template task lifts the install to first-completed-task rate.",
+        "첫 작업 하나를 끝내는 5단계 체크리스트가 설치 대비 첫 작업 완료율을 높인다."
+      ],
+      "test": [
+        "A/B on new installs for two weeks or 400 installs per arm: checklist versus current empty state.",
+        "신규 설치 기준 2주 또는 그룹당 400설치까지 A/B: 체크리스트 대 현재 빈 화면."
+      ],
+      "kpi": [
+        "Install to first completed task within 24h",
+        "24시간 내 설치 대비 첫 작업 완료율"
+      ],
+      "guardrail": [
+        "Day-7 task creation rate does not fall",
+        "7일차 작업 생성률이 떨어지지 않음"
+      ],
+      "evidence": {
+        "audit": [
+          "onboarding",
+          "activation"
+        ],
+        "reviewTopics": [
+          "onboarding",
+          "first-run"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "eigent ai download",
+          "open source ai agent desktop",
+          "claude cowork alternative open source"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Show the failure reason with a retry",
+        "실패 이유를 보여 주고 재시도 제공"
+      ],
+      "body": [
+        "The posting treats failure cases and human corrections as the core of the data flywheel. Today a failed run ends the attempt, so the failure signal is lost to the user and to the product.",
+        "공고는 실패 사례와 사람의 수정을 데이터 플라이휠의 핵심으로 봅니다. 지금은 실행이 실패하면 시도가 끝나 버려, 실패 신호가 사용자에게도 제품에게도 남지 않습니다."
+      ],
+      "hypothesis": [
+        "Showing the failing step plus a one-click retry recovers more failed tasks than asking the user to start over.",
+        "실패한 단계를 보여 주고 원클릭 재시도를 제공하면, 처음부터 다시 시키는 것보다 실패한 작업을 더 많이 회복한다."
+      ],
+      "test": [
+        "A/B on failed runs for two weeks or 300 failed runs per arm: failure hint and retry versus plain error.",
+        "실패 실행 기준 2주 또는 그룹당 실패 300건까지 A/B: 실패 안내와 재시도 대 단순 오류."
+      ],
+      "kpi": [
+        "Failed-run recovery rate",
+        "실패 실행 회복률"
+      ],
+      "guardrail": [
+        "Median steps per task does not rise",
+        "작업당 중앙값 실행 단계 수가 늘지 않음"
+      ],
+      "evidence": {
+        "audit": [
+          "errors",
+          "reliability"
+        ],
+        "reviewTopics": [
+          "failure",
+          "errors"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "eigent ai vs claude cowork",
+          "open source ai agent for pc",
+          "claude cowork alternative free"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Use case pages for comparison searches",
+        "비교 검색을 겨냥한 사용 사례 페이지"
+      ],
+      "body": [
+        "Search suggestions around Eigent are dominated by comparisons and download intent, yet the public site leads with a desktop download and an overview rather than pages for the tasks people search for.",
+        "Eigent 관련 검색 제안은 비교와 다운로드 의도가 대부분인데, 공개 사이트는 사람들이 검색하는 작업 단위 페이지 대신 다운로드와 개요를 먼저 보여 줍니다."
+      ],
+      "hypothesis": [
+        "Task-specific pages that answer a comparison query convert visits to downloads better than the homepage.",
+        "비교 질문에 답하는 작업별 페이지가 홈페이지보다 방문을 다운로드로 더 잘 전환한다."
+      ],
+      "test": [
+        "Ship three pages and compare organic landing to download rate against the homepage cohort over four weeks.",
+        "페이지 3개를 게시하고 4주간 유기 유입 방문의 다운로드 전환율을 홈페이지 유입과 비교."
+      ],
+      "kpi": [
+        "Landing to download rate on use case pages",
+        "사용 사례 페이지의 방문 대비 다운로드율"
+      ],
+      "guardrail": [
+        "Page bounce rate stays below the site median",
+        "페이지 이탈률이 사이트 중앙값 이하 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "seo",
+          "content"
+        ],
+        "reviewTopics": [
+          "alternatives",
+          "comparison"
+        ],
+        "pages": [
+          0,
+          1,
+          2
+        ],
+        "keywords": [
+          "claude cowork alternative open source",
+          "eigent ai vs claude cowork",
+          "eigent ai alternative"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Ask for a correction when a task fails",
+        "실패한 작업에서 수정 요청하기"
+      ],
+      "body": [
+        "Human corrections are named in the posting as flywheel input, but nothing in the product currently asks the user to fix a wrong step after a failed run.",
+        "공고는 사람의 수정을 플라이휠 입력으로 꼽지만, 지금 제품에는 실패한 실행 뒤에 틀린 단계를 고쳐 달라는 요청이 없습니다."
+      ],
+      "hypothesis": [
+        "A one-question correction prompt on failed tasks raises the share of failed runs that produce usable human correction data.",
+        "실패한 작업에 수정 요청 한 줄을 붙이면, 실패 실행 중 학습에 쓸 수정 데이터가 나오는 비율이 높아진다."
+      ],
+      "test": [
+        "A/B on failed runs for two weeks: inline correction editor versus no prompt.",
+        "실패 실행에서 2주간 A/B: 인라인 수정 편집기 대 요청 없음."
+      ],
+      "kpi": [
+        "Share of failed tasks with a human correction",
+        "사람 수정이 붙은 실패 작업 비율"
+      ],
+      "guardrail": [
+        "Task completion time does not increase",
+        "작업 완료 시간이 늘지 않음"
+      ],
+      "evidence": {
+        "audit": [
+          "feedback",
+          "annotation"
+        ],
+        "reviewTopics": [
+          "feedback",
+          "corrections"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "eigent ai review",
+          "eigent ai reddit",
+          "eigent ai github"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Plan prompt at the task limit",
+        "작업 한도에서 요금제 안내"
+      ],
+      "body": [
+        "Eigent is free and open source with paid plans. A usage limit is the clearest moment a heavy user sees the paid tier, but the plan message is not tested against a usage-based one.",
+        "Eigent는 무료 오픈소스이면서 유료 요금제가 있습니다. 사용 한도는 헤비 유저가 유료 요금제를 보는 가장 분명한 순간이지만, 이 안내 문구는 사용량 기준 문구와 비교된 적이 없습니다."
+      ],
+      "hypothesis": [
+        "A usage-based plan prompt shown at the limit converts better than the current message.",
+        "한도 시점에 사용량 기준으로 바꾼 요금제 안내가 현재 문구보다 전환이 높다."
+      ],
+      "test": [
+        "A/B on accounts hitting the task limit for three weeks or 200 limit hits per arm.",
+        "작업 한도에 닿은 계정에서 3주 또는 그룹당 한도 도달 200건까지 A/B."
+      ],
+      "kpi": [
+        "Upgrade rate after a limit hit",
+        "한도 도달 후 업그레이드율"
+      ],
+      "guardrail": [
+        "Support requests about billing do not increase",
+        "결제 관련 문의가 늘지 않음"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing",
+          "paywall"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "limits"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "eigent ai alternative",
+          "claude cowork alternative free",
+          "eigent ai valuation"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "eigent|eigent ai|camel.?ai"
+    },
+    {
+      "id": "alternatives",
+      "name": [
+        "Competitor alternatives",
+        "경쟁 대안"
+      ],
+      "color": "#8a6d3b",
+      "match": "claude cowork|openai|chatgpt|gemini|manus|genspark|alternative"
+    },
+    {
+      "id": "oss-desktop",
+      "name": [
+        "Open source desktop agent",
+        "오픈소스 데스크톱 에이전트"
+      ],
+      "color": "#5b6f9e",
+      "match": "open.?source|github|self.?host|local.?first|desktop agent|agent for pc"
+    },
+    {
+      "id": "use-cases",
+      "name": [
+        "Use cases and workflows",
+        "사용 사례와 워크플로"
+      ],
+      "color": "#9a5b7a",
+      "match": "use case|workflow|multi.?agent|automation|task|productivity"
+    },
+    {
+      "id": "eval-data",
+      "name": [
+        "Evaluation and training data",
+        "평가와 학습 데이터"
+      ],
+      "color": "#4f7f74",
+      "match": "eval|benchmark|rlhf|rlaif|reinforcement|training data|annotation"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing and download",
+        "가격과 다운로드"
+      ],
+      "color": "#b0673f",
+      "match": "pricing|price|free|download|windows|mac|linux|plan"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#7a7a7a",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "alternatives",
+    "oss-desktop",
+    "use-cases",
+    "eval-data",
+    "pricing",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Credits, plans and billing",
+      "크레딧·요금제·결제"
+    ],
+    "support": [
+      "Support responsiveness",
+      "고객지원 응답"
+    ],
+    "reliability": [
+      "Install, speed and task reliability",
+      "설치·속도·작업 안정성"
+    ],
+    "onboarding": [
+      "Setup and first-run friction",
+      "설치와 첫 실행 장벽"
+    ],
+    "value": [
+      "Value for money",
+      "가격 대비 가치"
+    ],
+    "trust": [
+      "Open-source, security and account trust",
+      "오픈소스·보안·계정 신뢰"
+    ],
+    "eligibility": [
+      "Sign-up, licence and access limits",
+      "가입·라이선스·이용 자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

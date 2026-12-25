@@ -1,0 +1,85 @@
+{
+  "brand": "Eigent",
+  "feedback": {
+    "repo": "eigent-ai/eigent",
+    "query": "\"task fails\"",
+    "logo": "/brand/strategy/github.svg",
+    "label": {
+      "en": "Open Eigent bug reports",
+      "ko": "Eigent 공개 오류 신고 보기"
+    },
+    "title": {
+      "en": "Eigent bug reports",
+      "ko": "Eigent 공개 오류 신고"
+    },
+    "linkLabel": "GitHub Issues"
+  },
+  "integrations": {
+    "models": {
+      "logo": "/brand/eigent-mark.svg",
+      "href": "https://www.eigent.ai/docs/models",
+      "en": "Eigent model guide",
+      "ko": "Eigent 모델 설정 도움말"
+    },
+    "pdf": {
+      "logo": "/brand/strategy/docs.svg",
+      "href": "https://www.eigent.ai/docs/workforce",
+      "en": "Eigent document tools",
+      "ko": "Eigent 문서 도구 안내"
+    },
+    "slack": {
+      "logo": "/brand/strategy/slack.png",
+      "href": "https://www.eigent.ai/docs/mcp",
+      "en": "Eigent Slack connector",
+      "ko": "Eigent Slack 커넥터 안내"
+    },
+    "notion": {
+      "logo": "/brand/strategy/notion.svg",
+      "href": "https://www.eigent.ai/docs/mcp",
+      "en": "Eigent Notion connector",
+      "ko": "Eigent Notion 커넥터 안내"
+    },
+    "gmail": {
+      "logo": "/brand/strategy/gmail.png",
+      "href": "https://www.eigent.ai/docs/mcp",
+      "en": "Eigent Gmail connector",
+      "ko": "Eigent Gmail 커넥터 안내"
+    },
+    "calendar": {
+      "logo": "/brand/strategy/googlecalendar.svg",
+      "href": "https://www.eigent.ai/docs/mcp",
+      "en": "Eigent Google Calendar connector",
+      "ko": "Eigent Google Calendar 커넥터 안내"
+    },
+    "scheduled": {
+      "logo": "/brand/strategy/scheduled.svg",
+      "href": "https://www.eigent.ai/docs/scheduled",
+      "en": "Eigent scheduled automation",
+      "ko": "Eigent 예약 자동화 안내"
+    },
+    "googleanalytics": {
+      "logo": "/brand/strategy/analytics.svg",
+      "href": "https://analytics.google.com/",
+      "en": "Google Analytics",
+      "ko": "Google Analytics"
+    },
+    "posthog": {
+      "logo": "/brand/strategy/posthog.svg",
+      "href": "https://posthog.com/",
+      "en": "PostHog",
+      "ko": "PostHog"
+    },
+    "sentry": {
+      "logo": "/brand/strategy/sentry.svg",
+      "href": "https://sentry.io/",
+      "en": "Sentry",
+      "ko": "Sentry"
+    },
+    "grafana": {
+      "logo": "/brand/strategy/grafana.svg",
+      "href": "https://grafana.com/",
+      "en": "Grafana",
+      "ko": "Grafana"
+    }
+  }
+}

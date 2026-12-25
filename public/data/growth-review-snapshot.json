@@ -1,0 +1,487 @@
+{
+  "checkedAt": "2026-12-25",
+  "ratings": [
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Softpedia",
+      "rating": 4.5,
+      "reviewCount": 1,
+      "url": "https://www.softpedia.com/get/Artificial-Intelligence-Generative-AI/Eigent.shtml",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentProtocol (AgentAya)",
+      "rating": 4,
+      "reviewCount": 1,
+      "url": "https://agentaya.com/ai-review/eigent-ai",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "FollowAgents",
+      "rating": 4.3,
+      "reviewCount": 1,
+      "url": "https://followagents.com/en/agents/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "ReviewRamble",
+      "rating": 3.9,
+      "reviewCount": 1,
+      "url": "https://www.reviewramble.com/github-repos/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Info Agent IA",
+      "rating": 4.05,
+      "reviewCount": 1,
+      "url": "https://info-agent-ia.com/en/agents/eigent/",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AI之家 (aiho.net)",
+      "rating": 3.8,
+      "reviewCount": 1,
+      "url": "https://aiho.net/agent/desktop/eigent.html",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AOYII",
+      "rating": 3.8,
+      "reviewCount": 1,
+      "url": "https://aoyii.com/tool/eigent/",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentBoards",
+      "rating": 3.1,
+      "reviewCount": 1,
+      "url": "https://agentboards.org/agent/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "ToolGPA",
+      "rating": 3,
+      "reviewCount": 1,
+      "url": "https://toolgpa.com/tools/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentLed",
+      "rating": 2.3,
+      "reviewCount": 1,
+      "url": "https://agentled.com/agents/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/products/eigent/reviews",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/products/eigent-open-source-cowork-on-desktop",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "SaaSHub",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.saashub.com/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Slashdot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://slashdot.org/software/p/Eigent-AI",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "SourceForge",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://sourceforge.net/software/product/Eigent-AI/",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AlternativeTo",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://alternativeto.net/software/eigent/about",
+      "collectedAt": "2026-12-23"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "softpedia-eigent-2026-11-18",
+      "topic": "value",
+      "url": "https://www.softpedia.com/get/Artificial-Intelligence-Generative-AI/Eigent.shtml",
+      "rating": 5,
+      "titleI18n": [
+        "Eigent review: a workforce of AI agents that share one project",
+        "Eigent 리뷰: 한 프로젝트를 나눠 맡는 AI 에이전트 워크포스"
+      ],
+      "summary": [
+        "Softpedia's Alexandra Sava tested Eigent and rated it 4.5/5, presenting a desktop app that builds a team of specialized AI agents and coordinates them to work together on different parts of the same project at once.",
+        "Softpedia의 Alexandra Sava가 직접 테스트하고 4.5/5점을 줬다. 전문화된 AI 에이전트 팀을 만들어 한 프로젝트의 여러 부분을 동시에 처리하게 하는 데스크톱 앱이라고 소개했다."
+      ]
+    },
+    {
+      "id": "reviewramble-eigent-2026-11-14",
+      "topic": "trust",
+      "url": "https://www.reviewramble.com/github-repos/eigent",
+      "rating": 4,
+      "titleI18n": [
+        "Most ambitious open Cowork clone, but it runs with full user rights",
+        "가장 야심찬 오픈 Cowork 클론, 하지만 사용자 권한 그대로 실행된다"
+      ],
+      "summary": [
+        "3.9/5 — parallel specialist agents and the local deployment are praised, but shell and GUI control run with the user's full rights, two advisories include a 1-click RCE, and multi-agent runs burn through credits.",
+        "3.9/5 — 병렬 전문 에이전트와 로컬 배포는 호평. 다만 셸·GUI 제어가 사용자 권한 그대로 실행되고 1클릭 RCE를 포함한 보안 권고 두 건이 있으며 멀티에이전트 실행은 크레딧을 빨리 소모한다고 지적."
+      ]
+    },
+    {
+      "id": "agentprotocol-eigent-2026-08-27",
+      "topic": "value",
+      "url": "https://agentaya.com/ai-review/eigent-ai",
+      "rating": 4,
+      "titleI18n": [
+        "Strong planning on 56 mixed documents, but slow execution",
+        "56개 혼합 문서 계획은 탄탄, 실행은 느림"
+      ],
+      "summary": [
+        "4.0/5 — features 5.0, integrations 4.0, support 4.0, value 4.0, ease of use 3.0. In a hands-on test, 56 mixed-format documents were planned well, but execution was slow and used up all 500 free credits across six tasks.",
+        "4.0/5 — 기능 5.0, 연동 4.0, 지원 4.0, 가성비 4.0, 사용성 3.0. 56개 혼합 문서 실전 테스트에서 계획은 좋았지만 실행이 느렸고 여섯 개 태스크에 무료 크레딧 500을 다 썼다."
+      ]
+    },
+    {
+      "id": "followagents-eigent-2026-12-07",
+      "topic": "other",
+      "url": "https://followagents.com/en/agents/eigent",
+      "rating": 4,
+      "titleI18n": [
+        "FARS source review: 85/100, Good",
+        "FARS 소스 리뷰: 85/100, Good"
+      ],
+      "summary": [
+        "FollowAgents' source review scores Eigent 85/100 (4.3/5, Good): Apache-2.0 licence with 16k stars and transparent React Flow orchestration, against a heavy Electron plus Docker runtime and rapid token burn.",
+        "FollowAgents 소스 리뷰는 Eigent에 85/100(4.3/5, Good). Apache-2.0에 스타 1.6만, React Flow 오케스트레이션은 투명하지만 Electron+Docker 런타임이 무겁고 토큰 소모가 빠르다고 평가."
+      ]
+    },
+    {
+      "id": "toolgpa-eigent-2026-10-10",
+      "topic": "value",
+      "url": "https://toolgpa.com/tools/eigent",
+      "rating": 3,
+      "titleI18n": [
+        "2.4 GPA: value for money is a B, features and ease of use a C",
+        "2.4 GPA: 가성비는 B, 기능·사용성은 C"
+      ],
+      "summary": [
+        "2.4 GPA out of 4.0 (Fair): value for money B, free plan and trial B, features C, ease of use C, platforms and integrations C. Desktop only, no monthly free credits, and the Teams plan is still coming soon.",
+        "4.0 만점에 2.4 GPA(Fair). 가성비 B, 무료 플랜·체험 B, 기능 C, 사용성 C, 플랫폼·연동 C. 데스크톱 전용이고 매달 주는 무료 크레딧이 없으며 Teams 플랜은 아직 출시 예정이다."
+      ]
+    },
+    {
+      "id": "agentboards-eigent-2026-09-04",
+      "topic": "reliability",
+      "url": "https://agentboards.org/agent/eigent",
+      "rating": 3,
+      "titleI18n": [
+        "AI panel: 6.2/10, adopt with conditions",
+        "AI 패널: 6.2/10, 조건부 도입 권고"
+      ],
+      "summary": [
+        "Six-reviewer AI panel scored Eigent 6.2/10 (±2.8) and ruled 'Adopt with conditions' — usefulness 6.3, cost 6.5, longevity 6.0, reliability 5.8, adoption 5.8.",
+        "리뷰어 6명의 AI 패널이 6.2/10(±2.8), '조건부 도입' 판정. 유용성 6.3, 비용 6.5, 지속성 6.0, 안정성 5.8, 도입 5.8."
+      ]
+    },
+    {
+      "id": "aiho-eigent-2026-12-01",
+      "topic": "value",
+      "url": "https://aiho.net/agent/desktop/eigent.html",
+      "rating": 4,
+      "titleI18n": [
+        "The most complete open-source answer to Cowork",
+        "Cowork에 가장 완성도 높은 오픈소스 대안"
+      ],
+      "summary": [
+        "3.8/5 — capability 4, ease of use 3, value 5, Chinese support 3, stability 4. The most complete open-source answer to Claude Cowork, at the cost of Electron desktop setup complexity.",
+        "3.8/5 — 역량 4, 사용성 3, 가성비 5, 중국어 지원 3, 안정성 4. Claude Cowork에 가장 완성도 높은 오픈소스 대안이지만 Electron 데스크톱 설정이 복잡하다."
+      ]
+    },
+    {
+      "id": "aoyii-eigent-2026-11-10",
+      "topic": "other",
+      "url": "https://aoyii.com/tool/eigent/",
+      "rating": 4,
+      "titleI18n": [
+        "Editorial 3.8/5 for a local-first multi-agent workforce",
+        "로컬 퍼스트 멀티에이전트 워크포스, 편집부 3.8/5"
+      ],
+      "summary": [
+        "Editorial score 3.8/5: turns instructions into research briefs, files and scheduled automations with any cloud or local model; the page still lists zero user reviews.",
+        "편집부 점수 3.8/5. 클라우드든 로컬이든 원하는 모델로 지시를 리서치 브리프·파일·예약 자동화로 바꿔 주며, 사용자 리뷰는 아직 0건."
+      ]
+    },
+    {
+      "id": "agentled-eigent-2026-11-12",
+      "topic": "trust",
+      "url": "https://agentled.com/agents/eigent",
+      "rating": 2,
+      "titleI18n": [
+        "46/100: strong on pricing, weak on proof",
+        "46/100: 가격은 강점, 실적 증명은 약점"
+      ],
+      "summary": [
+        "Ranks Eigent #90 of 309 agents with 46/100: pricing and free access 10/10, openness 8.5/10, but 0/25 for proof and adoption (no named customers) and 2/15 for trust and security.",
+        "309개 에이전트 중 90위, 46/100. 가격·무료 접근 10/10, 개방성 8.5/10이나 도입 실적 0/25(공개 고객 사례 없음), 신뢰·보안 2/15."
+      ]
+    },
+    {
+      "id": "infoagentia-eigent-2026-12-17",
+      "topic": "trust",
+      "url": "https://info-agent-ia.com/en/agents/eigent/",
+      "rating": 4,
+      "titleI18n": [
+        "81/100 on public data, flagged high risk",
+        "공개 데이터 점수 81/100, 고위험 등급"
+      ],
+      "summary": [
+        "81/100 from public data only — activity 30/30, framework 25/30, adoption 26/40 — ranking #7 of 43 multi-agent projects, with a high-risk flag because terminal access has no established default approval.",
+        "공개 데이터만으로 81/100 — 활동성 30/30, 프레임워크 25/30, 도입 26/40. 멀티에이전트 43개 중 7위이며 터미널 접근의 기본 승인 절차가 확인되지 않아 고위험 표시."
+      ]
+    },
+    {
+      "id": "xda-swapped-2026-08-09",
+      "topic": "value",
+      "url": "https://www.xda-developers.com/swapped-claude-code-codex-antigravity-for-open-source-local-alternative-eigent",
+      "rating": 4,
+      "titleI18n": [
+        "I swapped Claude Code, Codex and Antigravity for Eigent",
+        "Claude Code·Codex·Antigravity를 Eigent로 바꿔 써 봤다"
+      ],
+      "summary": [
+        "The reviewer automated an Obsidian vault audit and a DVD price report with Skills, calling Eigent 'the first tool I've used that treats local, open and model-agnostic as the starting point'. A first prompt aimed outside the task sandbox was refused; creating a Space fixed it.",
+        "Skills로 Obsidian 보관함 감사, DVD 가격 조사 리포트를 자동화했다. 로컬·오픈·모델 무관을 시작점으로 삼은 첫 도구라고 평가. 작업 폴더 밖을 가리킨 첫 프롬프트는 거부됐고 Space를 만들면 해결됐다."
+      ]
+    },
+    {
+      "id": "xda-fullylocal-2026-08-25",
+      "topic": "value",
+      "url": "https://www.xda-developers.com/built-fully-local-agentic-setup-with-one-open-source-app-it-never-touches-the-cloud/",
+      "rating": 4,
+      "titleI18n": [
+        "A fully local agentic setup that never touches the cloud",
+        "클라우드를 거치지 않는 완전 로컬 에이전트 세팅"
+      ],
+      "summary": [
+        "Paired Eigent with a local Qwen 3.5 9B on an 8GB-VRAM machine: a workforce running in parallel on the GPU, a scheduler that wakes it up, and Postgres keeping the receipts — used on folders the reviewer wouldn't let a cloud agent near.",
+        "8GB VRAM 기계에서 로컬 Qwen 3.5 9B와 함께 사용. GPU에서 병렬로 도는 워크포스, 스케줄러, Postgres 기록까지 갖췄고, 클라우드 에이전트를 못 들이는 폴더에 쓸 수 있다고 평가."
+      ]
+    },
+    {
+      "id": "magica-alternatives-2026-11-30",
+      "topic": "eligibility",
+      "url": "https://magica.com/blog/eigent-alternatives",
+      "rating": 2,
+      "titleI18n": [
+        "Alternatives roundup: sign-ups paused and reviews still thin",
+        "대안 비교 글: 신규 가입 중단, 리뷰는 여전히 드묾"
+      ],
+      "summary": [
+        "A Magica roundup notes Eigent's homepage pauses new sign-ups and points to GitHub, real-world reviews are thin, and users report slow multi-agent runs on local models.",
+        "Magica 비교 글에 따르면 Eigent 홈페이지는 신규 가입을 잠시 중단하고 GitHub를 안내하며, 실제 사용 후기는 드물고 로컬 모델에서는 멀티에이전트 실행이 느리다는 사용자 보고가 있다."
+      ]
+    },
+    {
+      "id": "gh-eigent-2080",
+      "topic": "pricing",
+      "url": "https://github.com/eigent-ai/eigent/issues/2080",
+      "rating": 1,
+      "titleI18n": [
+        "Every task fails as 'out of credits' while the dashboard shows 1,359 credits",
+        "대시보드엔 1,359크레딧이 남았는데 모든 작업이 '크레딧 소진'으로 실패"
+      ],
+      "summary": [
+        "GitHub bug report (no star rating; coded 1 by sentiment): on Eigent Desktop 1.0.6 for Windows every task stops with 'You're out of Eigent credits' although the dashboard shows 859 trial plus 500 spendable credits, the in-app Refresh hangs on 'Refreshing…', and the reporter asks for a refund of 141 credits taken by a failed run (budget_exceeded).",
+        "GitHub 버그 리포트(별점 없음, 감정 기준 1점): Windows용 Eigent Desktop 1.0.6에서 대시보드에 체험 크레딧 859개와 사용 가능 크레딧 500개가 남아 있는데도 모든 작업이 '크레딧 소진(budget_exceeded)'으로 멈춘다는 신고. 앱 안 새로고침이 'Refreshing…'에서 멈추고, 실패한 실행에 빠진 141크레딧의 환불을 요청한다."
+      ]
+    },
+    {
+      "id": "gh-eigent-2163",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/2163",
+      "rating": 2,
+      "titleI18n": [
+        "Old Spaces return after a local reset and refuse to delete",
+        "로컬 초기화 후에도 옛 스페이스가 되살아나 삭제가 안 됨"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on Eigent Desktop 1.0.7 (macOS Apple Silicon) old Spaces come back after signing in following a local-state reset, deleting them shows 'Failed to delete Space', and selecting a new local folder gives 'Eigent can't reach that folder on this device'.",
+        "GitHub 버그 리포트(감정 기준 2점): macOS(Apple Silicon) Eigent Desktop 1.0.7에서 로컬 상태를 초기화하고 로그인하면 옛 스페이스가 돌아오고, 삭제하면 'Failed to delete Space'가 뜨며, 새 로컬 폴더를 고르면 'Eigent can't reach that folder on this device'가 나온다는 신고."
+      ]
+    },
+    {
+      "id": "gh-eigent-1911",
+      "topic": "trust",
+      "url": "https://github.com/eigent-ai/eigent/issues/1911",
+      "rating": 2,
+      "titleI18n": [
+        "Ask-me-first permission prompt never shows the command it will run",
+        "'먼저 물어보기' 권한 창이 실행할 명령을 보여주지 않음"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): with permission mode set to 'Ask me first', the prompt only says the agent wants to execute a command and offers no preview of that command, which the reporter calls dangerous and against the point of manual verification; there is also no way to leave a rejection reason.",
+        "GitHub 버그 리포트(감정 기준 2점): 권한 모드를 'Ask me first'로 두어도 에이전트가 명령을 실행하려 한다는 안내만 뜨고 실제 명령은 미리 보여주지 않아 수동 검증의 의미가 없다고 지적한다. 거절 사유를 남기는 기능도 없다."
+      ]
+    },
+    {
+      "id": "gh-eigent-1741",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/1741",
+      "rating": 2,
+      "titleI18n": [
+        "Parallel search subtasks all fail with KeyError: search_google",
+        "병렬 검색 서브태스크가 모두 KeyError: search_google로 실패"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): when the coordinator splits a task into parallel subtasks that each call Google Search, every search subtask fails with KeyError: 'search_google' (100% reproducible, also with a Brave Search MCP worker), so the final compile step has nothing to work from.",
+        "GitHub 버그 리포트(감정 기준 2점): 코디네이터가 작업을 병렬 검색 서브태스크로 쪼개면 모든 검색 서브태스크가 KeyError: 'search_google'로 실패(100% 재현, Brave Search MCP 워커에서도 같음)해 마지막 정리 단계가 빈손으로 남는다는 신고."
+      ]
+    },
+    {
+      "id": "gh-eigent-2164",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/2164",
+      "rating": 1,
+      "titleI18n": [
+        "Task stuck on processing for hours, then logs show 0 minutes worked",
+        "작업이 몇 시간째 처리 중에서 멈추고, 다시 열면 작업 시간 0분"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 1): on Windows Eigent 1.0.7 a task stays on 'processing' for hours, and reopening the app shows 0 minutes worked.",
+        "GitHub 버그 리포트(감정 기준 1점): Windows Eigent 1.0.7에서 작업이 몇 시간째 '처리 중' 상태로 멈추고, 앱을 다시 열면 작업 시간이 0분으로 표시된다는 신고."
+      ]
+    },
+    {
+      "id": "gh-eigent-2073",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/2073",
+      "rating": 2,
+      "titleI18n": [
+        "Stop and start buttons do not work on Windows",
+        "Windows에서 중지·시작 버튼이 동작하지 않음"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on Windows (Eigent 1.0.5) stop and start do not work, so it is hard to stop a task or an ongoing prompt.",
+        "GitHub 버그 리포트(감정 기준 2점): Windows(Eigent 1.0.5)에서 중지·시작이 동작하지 않아 진행 중인 작업이나 프롬프트를 멈추기 어렵다는 신고."
+      ]
+    },
+    {
+      "id": "gh-eigent-1725",
+      "topic": "onboarding",
+      "url": "https://github.com/eigent-ai/eigent/issues/1725",
+      "rating": 2,
+      "titleI18n": [
+        "First launch stuck at 80% of 'Starting up…'",
+        "첫 실행이 'Starting up…' 80%에서 멈춤"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on Zorin OS with Eigent 1.0.1 the first launch hangs at 80% of 'Starting up… First launch may take a minute.'",
+        "GitHub 버그 리포트(감정 기준 2점): Zorin OS에 설치한 Eigent 1.0.1이 첫 실행에서 'Starting up… First launch may take a minute.' 80% 지점에 멈춘다는 신고."
+      ]
+    },
+    {
+      "id": "gh-eigent-1960",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/1960",
+      "rating": 2,
+      "titleI18n": [
+        "New space cannot reach any local folder",
+        "새 스페이스가 어떤 로컬 폴더에도 접근하지 못함"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on Eigent 1.0.4, creating a new space from a local folder always returns 'Eigent can't reach that folder on this device' for any folder.",
+        "GitHub 버그 리포트(감정 기준 2점): Eigent 1.0.4에서 로컬 폴더로 새 스페이스를 만들면 어떤 폴더든 'Eigent can't reach that folder on this device'가 뜬다는 신고."
+      ]
+    },
+    {
+      "id": "gh-eigent-2162",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/2162",
+      "rating": 2,
+      "titleI18n": [
+        "Every local Ollama task stops with 'the task could not continue'",
+        "로컬 Ollama 작업마다 '작업을 계속할 수 없음' 오류"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): sending any instruction with a local Ollama model on Eigent Desktop 1.0.7 returns an error saying the task could not continue and to retry or contact support.",
+        "GitHub 버그 리포트(감정 기준 2점): Eigent Desktop 1.0.7에서 로컬 Ollama 모델로 무슨 지시를 보내든 '작업을 계속할 수 없으니 다시 시도하거나 지원에 문의하라'는 오류가 난다는 신고."
+      ]
+    },
+    {
+      "id": "gh-eigent-2161",
+      "topic": "onboarding",
+      "url": "https://github.com/eigent-ai/eigent/issues/2161",
+      "rating": 2,
+      "titleI18n": [
+        "Sign in with Google returns 403",
+        "Google 로그인이 403으로 실패"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): sign in with Google returns 403 on Eigent Desktop 1.0.7 for Windows, with diagnostics files attached.",
+        "GitHub 버그 리포트(감정 기준 2점): Windows Eigent Desktop 1.0.7에서 Google 로그인 시 403이 반환된다는 신고(진단 파일 첨부)."
+      ]
+    },
+    {
+      "id": "gh-eigent-2081",
+      "topic": "pricing",
+      "url": "https://github.com/eigent-ai/eigent/issues/2081",
+      "rating": 1,
+      "titleI18n": [
+        "Pro plan not recognised, very laggy, Opus will not run",
+        "Pro 요금제 인식 안 되고 매우 느림, Opus 실행 안 됨"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 1): the reporter says nothing was done yet the app claims the coins are gone, the Google subscription page does not show the Pro plan, everything is very laggy and Opus does not work (v1.0.6, Windows).",
+        "GitHub 버그 리포트(감정 기준 1점): 아무것도 안 했는데 코인이 없다고 하고, Google 결제 페이지에 Pro 요금제가 보이지 않으며, 전체적으로 매우 느리고 Opus가 동작하지 않는다는 신고(v1.0.6, Windows)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-23",
+  "source": "https://www.eigent.ai",
+  "sourceRead": "2026-12-23T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 16061,
+  "perkOpens": 50,
+  "registeredUsers": 16061,
+  "livePerks": 31,
+  "monthlyVisitors": 390340,
+  "monthlyOpens": 0,
+  "catalogueCount": 9,
+  "top": [
+    [
+      "rea",
+      723420
+    ],
+    [
+      "claude duet",
+      1040000
+    ],
+    [
+      "rea github",
+      450840
+    ],
+    [
+      "instinct ai",
+      312630
+    ],
+    [
+      "instinct",
+      415620
+    ]
+  ],
+  "issues": [
+    {
+      "id": "jobpage-canonical-home",
+      "severity": "high",
+      "url": "https://www.eigent.ai/careers/agent-product-manager",
+      "title": "Job posting canonicalizes to the homepage and carries the homepage title",
+      "titleKo": "채용공고 페이지의 canonical과 title이 홈페이지로 지정돼 있음",
+      "reproduce": "Open https://www.eigent.ai/careers/agent-product-manager and view page source; search for '<title>' and 'canonical'.",
+      "reproduceKo": "https://www.eigent.ai/careers/agent-product-manager 를 열고 소스 보기 후 '<title>'과 'canonical'을 검색.",
+      "observed": "Source shows <title>Eigent Open Source Cowork Desktop | Eigent AI</title> and <link rel=\"canonical\" href=\"https://www.eigent.ai\"> — identical to the homepage. The role copy is in the body ('Agent Product Manager · London / Bay Area / Remote · Full-time · Department Product') and robots is 'index, follow'.",
+      "observedKo": "<title>이 홈페이지와 똑같은 'Eigent Open Source Cowork Desktop | Eigent AI'이고 canonical도 https://www.eigent.ai 로 홈페이지를 가리킴. 본문에는 직무 정보(Agent Product Manager · London / Bay Area / Remote · Full-time · Product)가 있고 robots는 index, follow.",
+      "impact": "Search engines treat the posting as a duplicate of the homepage, so it cannot rank as its own URL, and sharing the link (LinkedIn, X, Slack) unfurls the generic homepage card instead of the role — directly reducing qualified applicant clicks on the exact page the company is hiring through.",
+      "impactKo": "검색엔진이 이 공고를 홈페이지 중복으로 처리해 자체 URL로 노출되지 않고, 링크를 공유하면 직무가 아닌 홈페이지 카드가 뜬다. 채용을 위해 만든 페이지의 지원 클릭을 떨어뜨림.",
+      "recommendation": "Set a per-role <title> and meta description (e.g. 'Agent Product Manager — Eigent'), self-referencing canonical, role-specific OG image, and JobPosting structured data on each /careers/<role> URL.",
+      "recommendationKo": "역할별 <title>·메타 설명(예: 'Agent Product Manager — Eigent'), 자기 참조 canonical, 직무별 OG 이미지, JobPosting 구조화 데이터를 각 /careers/<role> URL에 붙일 것.",
+      "screenshot": null
+    },
+    {
+      "id": "stars-claim-conflict",
+      "severity": "medium",
+      "url": "https://www.eigent.ai/enterprise",
+      "title": "Enterprise page claims 35,000+ GitHub stars; the repo has 16.1K",
+      "titleKo": "엔터프라이즈 페이지 'GitHub Stars 35,000+' vs 실제 저장소 16.1K",
+      "reproduce": "Open https://www.eigent.ai/enterprise and scroll to the social-proof block ('Eigent is leading the multi-agent workforce revolution'). Compare with https://www.eigent.ai/about ('16.1K GitHub stars'), the header badge ('15.0K') and https://api.github.com/repos/eigent-ai/eigent.",
+      "reproduceKo": "https://www.eigent.ai/enterprise 의 'Eigent is leading the multi-agent workforce revolution' 블록을 보고, 같은 사이트 About 페이지('16.1K GitHub stars'), 헤더 배지('15.0K'), GitHub API(16,061 stars)와 비교.",
+      "observed": "Enterprise block reads 'GitHub Stars 35,000+ · Enterprise and AI vendor partners 50+ · Open source community members, developers and researchers 25,000'. About page reads '16.1K GitHub stars', header badge '15.0K', GitHub API returns 16,061 stars / 1,893 forks on 2026-12-23.",
+      "observedKo": "엔터프라이즈 블록은 'GitHub Stars 35,000+ · 파트너 50+ · 커뮤니티 25,000명', About은 '16.1K GitHub stars', 헤더 배지는 '15.0K', GitHub API는 2026-12-23 기준 16,061 stars / 1,893 forks.",
+      "impact": "A technical buyer who clicks through to GitHub sees a 2.2x gap on the first proof point, which also discredits the 50+ partner and 25,000 community numbers sitting beside it.",
+      "impactKo": "기술 구매자가 GitHub를 열어보면 첫 번째 신뢰 지표부터 2.2배 차이가 나고, 옆에 붙은 파트너 50+·커뮤니티 25,000 수치까지 신뢰가 떨어진다.",
+      "recommendation": "Use one live number everywhere (e.g. '16.1K GitHub stars'), or label the metric explicitly ('45K+ stars across the CAMEL-AI community') with its source.",
+      "recommendationKo": "숫자를 한 곳에서 가져와 통일(예: '16.1K GitHub stars')하거나, 'CAMEL-AI 커뮤니티 전체 45K+ 스타'처럼 지표 범위와 출처를 명시.",
+      "screenshot": null
+    },
+    {
+      "id": "trial-credits-in-feature-list",
+      "severity": "medium",
+      "url": "https://www.eigent.ai/pricing",
+      "title": "Trial cap printed as a plan feature, and a Pro trial can use only 10% of the plan's credits",
+      "titleKo": "체험 한도가 요금제 기능처럼 표기되고, Pro 체험은 월 크레딧의 10%만 쓸 수 있음",
+      "reproduce": "Open https://www.eigent.ai/pricing with Monthly selected and read the Plus and Pro cards' 'Everything in …, plus' lists.",
+      "reproduceKo": "https://www.eigent.ai/pricing 에서 Monthly를 켜고 Plus·Pro 카드의 'Everything in …, plus' 목록을 읽기.",
+      "observed": "Both paid cards list 'Free trial usage limit: 300 credits / day, 1,000 credits total' as a feature under 'Everything in Free, plus' / 'Everything in Plus, plus', next to 'Task credits: 2,000 / month' (Plus) and '10,000 / month' (Pro). No text on the page says what one task credit buys.",
+      "observedKo": "Plus·Pro 카드 모두 'Everything in …, plus' 기능 목록 안에 'Free trial usage limit: 300 credits / day, 1,000 credits total'을 넣어 두었고 옆에 'Task credits: 2,000 / month'(Plus), '10,000 / month'(Pro)가 있음. 태스크 크레딧 1개가 무엇을 뜻하는지 설명은 페이지에 없음.",
+      "impact": "300/day x 7 days = 2,100 exceeds the 1,000 total cap, so the trial runs out before day 7, and a Pro trialist can spend at most 1,000 of the 10,000 monthly credits (10%). Belonging to the feature list makes the cap read as a plan limitation, and with no credit-to-task rate the buyer cannot forecast spend.",
+      "impactKo": "300/일 x 7일 = 2,100이 총 한도 1,000을 넘어 체험이 7일을 못 채우고, Pro 체험자는 월 10,000 크레딧 중 최대 1,000(10%)만 쓸 수 있음. 체험 한도가 기능 목록에 있으면 요금제 제약처럼 읽히고, 크레딧-태스크 환산이 없어 비용 예측이 불가능.",
+      "recommendation": "Move the trial cap into the trial disclosure, scale the trial allowance to the plan, and publish a small credit-cost table (credits per typical task/step) on the pricing page.",
+      "recommendationKo": "체험 한도는 체험 안내 문구로 옮기고, 플랜에 맞게 체험 한도를 올리며, 요금 페이지에 태스크·단계별 크레딧 소모표를 공개.",
+      "screenshot": null
+    },
+    {
+      "id": "teams-plan-unbuyable",
+      "severity": "medium",
+      "url": "https://www.eigent.ai/pricing",
+      "title": "The only team plan is 'Coming Soon' while Enterprise is sold as 'Everything in Teams, plus'",
+      "titleKo": "팀 요금제는 'Coming Soon'뿐인데 Enterprise는 'Everything in Teams, plus'로 판매",
+      "reproduce": "Open https://www.eigent.ai/pricing and read the 'Business Plans' section and the Enterprise card.",
+      "reproduceKo": "https://www.eigent.ai/pricing 의 'Business Plans' 섹션과 Enterprise 카드를 확인.",
+      "observed": "Business Plans contains one card: 'Teams — Coming Soon — Coming Soon', with shared library and centralized billing + seat management but no price, seat count or date. The Enterprise card then reads 'Everything in Teams, plus: Local deployment…'. Plus ($19.99) and Pro ($99.99) are per-user credit plans.",
+      "observedKo": "Business Plans에는 'Teams — Coming Soon' 카드 하나뿐이고 공유 라이브러리·좌석 과금은 적혀 있으나 가격·좌석 수·출시일이 없음. Enterprise 카드는 'Everything in Teams, plus: 로컬 배포…'로 시작. Plus·Pro는 개인 크레딧 요금제.",
+      "impact": "A 5–20 seat team that wants shared library and seat billing has nothing to buy, and the Enterprise tier references a capability set that is not shipped, so the mid-market buyer is either pushed into a sales call or leaves.",
+      "impactKo": "공유 라이브러리와 좌석 과금을 원하는 5~20인 팀은 살 수 있는 상품이 없고, Enterprise는 아직 출시되지 않은 기능을 전제로 소개되어 중견 팀은 영업 문의로 밀리거나 이탈.",
+      "recommendation": "Publish Teams seat pricing (or at least a notify-me waitlist with a date) and limit the Enterprise 'Everything in Teams' line to shipped capabilities.",
+      "recommendationKo": "Teams 좌석 가격(또는 출시 시점이 있는 알림 신청)을 공개하고, Enterprise의 'Everything in Teams' 문구는 실제 출시된 기능만으로 한정.",
+      "screenshot": null
+    },
+    {
+      "id": "environment-count-mismatch",
+      "severity": "low",
+      "url": "https://www.eigent.ai/about",
+      "title": "Environment catalog count differs between the nav (30) and the About page (31)",
+      "titleKo": "환경 카탈로그 개수가 내비(30)와 About 페이지(31)에서 다름",
+      "reproduce": "Compare the nav/footer line 'Environment catalog — Browse 30 categories of environments' on any page with the About page block 'Cowork +22 more · 31 environment categories'.",
+      "reproduceKo": "아무 페이지의 내비·푸터 문구 'Browse 30 categories of environments'와 About 페이지의 'Cowork +22 more · 31 environment categories'를 비교.",
+      "observed": "Nav: 'Browse 30 categories of environments'. About: 'ML engineering, Terminal, Software engineering, MCP tool calling, Computer use, Browser, Frontend, CAD, Cowork +22 more · 31 environment categories' (8 named + 22 more ≠ 31 shown, but the number itself is 31).",
+      "observedKo": "내비는 '30 categories', About은 '31 environment categories'(8개 나열 + 22개 더 = 30개로도 읽힘).",
+      "impact": "Small credibility ding on a data-heavy claim, and the same block's arithmetic (8 + 22) does not add to 31.",
+      "impactKo": "데이터로 신뢰를 주장하는 숫자에서 작은 신뢰 손상. 게다가 8 + 22 = 30이라 31과 맞지 않음.",
+      "recommendation": "Generate both strings from one constant and make the named + 'more' counts add up.",
+      "recommendationKo": "두 문구를 하나의 상수에서 생성하고, 나열 개수 + 'more' 개수의 합이 총계와 맞도록 수정.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "github_stars",
+      "labelKo": "GitHub 스타",
+      "display": "16.1K",
+      "value": 16061,
+      "sourceUrl": "https://github.com/eigent-ai/eigent",
+      "quote": "Eigent: The Open Source and Free Alternative to Claude Cowork — 16,061 stargazers, 1,893 forks (GitHub API, 2026-12-23). Site header badge shows 15.0K; About page shows 16.1K."
+    },
+    {
+      "label": "partners",
+      "labelKo": "파트너 수",
+      "display": "50+",
+      "value": 50,
+      "sourceUrl": "https://www.eigent.ai/enterprise",
+      "quote": "Trusted by enterprises and open source community · GitHub Stars 35,000+ · Enterprise and AI vendor partners 50+ · Open source community members, developers and researchers 25,000"
+    },
+    {
+      "label": "environment_categories",
+      "labelKo": "환경 카테고리",
+      "display": "31 environment categories",
+      "value": 31,
+      "sourceUrl": "https://www.eigent.ai/about",
+      "quote": "ML engineering, Terminal, Software engineering, MCP tool calling, Computer use, Browser, Frontend, CAD, Cowork +22 more · 31 environment categories"
+    },
+    {
+      "label": "supported_models",
+      "labelKo": "지원 모델 수",
+      "display": "17 supported models",
+      "value": 17,
+      "sourceUrl": "https://www.eigent.ai/pricing",
+      "quote": "17 supported models (including Eigent, GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Neon, Gemini Helium, Gemini 4 Hydrogen, Muse Spark 1.3, DeepSeek V4 Pro, DeepSeek V4.1 Flash, MiniMax M4, Hy4, GLM 5.4, GLM 5.3 Flash, Ling 2.6 1T, Qwen4 Max, Kimi K3.1 Pro)"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "github_stars",
+    "registeredUsersKo": "GitHub 스타",
+    "perkOpensEn": "partners",
+    "perkOpensKo": "파트너 수",
+    "livePerksEn": "environment_categories",
+    "livePerksKo": "환경 카테고리",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

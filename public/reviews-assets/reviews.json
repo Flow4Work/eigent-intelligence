@@ -1,0 +1,2746 @@
+{
+  "reviews": [
+    {
+      "id": "softpedia-eigent-2026-11-18",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Softpedia",
+      "rating": 5,
+      "date": "2026-11-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Eigent review: a workforce of AI agents that share one project",
+      "titleI18n": [
+        "Eigent review: a workforce of AI agents that share one project",
+        "Eigent 리뷰: 한 프로젝트를 나눠 맡는 AI 에이전트 워크포스"
+      ],
+      "summary": [
+        "Softpedia's Alexandra Sava tested Eigent and rated it 4.5/5, presenting a desktop app that builds a team of specialized AI agents and coordinates them to work together on different parts of the same project at once.",
+        "Softpedia의 Alexandra Sava가 직접 테스트하고 4.5/5점을 줬다. 전문화된 AI 에이전트 팀을 만들어 한 프로젝트의 여러 부분을 동시에 처리하게 하는 데스크톱 앱이라고 소개했다."
+      ],
+      "text": "Softpedia's Alexandra Sava tested Eigent and rated it 4.5/5, presenting a desktop app that builds a team of specialized AI agents and coordinates them to work together on different parts of the same project at once.",
+      "topic": "value",
+      "url": "https://www.softpedia.com/get/Artificial-Intelligence-Generative-AI/Eigent.shtml",
+      "listingUrl": "https://www.softpedia.com/get/Artificial-Intelligence-Generative-AI/Eigent.shtml",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "reviewramble-eigent-2026-11-14",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "ReviewRamble",
+      "rating": 4,
+      "date": "2026-11-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Most ambitious open Cowork clone, but it runs with full user rights",
+      "titleI18n": [
+        "Most ambitious open Cowork clone, but it runs with full user rights",
+        "가장 야심찬 오픈 Cowork 클론, 하지만 사용자 권한 그대로 실행된다"
+      ],
+      "summary": [
+        "3.9/5 — parallel specialist agents and the local deployment are praised, but shell and GUI control run with the user's full rights, two advisories include a 1-click RCE, and multi-agent runs burn through credits.",
+        "3.9/5 — 병렬 전문 에이전트와 로컬 배포는 호평. 다만 셸·GUI 제어가 사용자 권한 그대로 실행되고 1클릭 RCE를 포함한 보안 권고 두 건이 있으며 멀티에이전트 실행은 크레딧을 빨리 소모한다고 지적."
+      ],
+      "text": "3.9/5 — parallel specialist agents and the local deployment are praised, but shell and GUI control run with the user's full rights, two advisories include a 1-click RCE, and multi-agent runs burn through credits.",
+      "topic": "trust",
+      "url": "https://www.reviewramble.com/github-repos/eigent",
+      "listingUrl": "https://www.reviewramble.com/github-repos/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "agentprotocol-eigent-2026-08-27",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentProtocol (AgentAya)",
+      "rating": 4,
+      "date": "2026-08-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Strong planning on 56 mixed documents, but slow execution",
+      "titleI18n": [
+        "Strong planning on 56 mixed documents, but slow execution",
+        "56개 혼합 문서 계획은 탄탄, 실행은 느림"
+      ],
+      "summary": [
+        "4.0/5 — features 5.0, integrations 4.0, support 4.0, value 4.0, ease of use 3.0. In a hands-on test, 56 mixed-format documents were planned well, but execution was slow and used up all 500 free credits across six tasks.",
+        "4.0/5 — 기능 5.0, 연동 4.0, 지원 4.0, 가성비 4.0, 사용성 3.0. 56개 혼합 문서 실전 테스트에서 계획은 좋았지만 실행이 느렸고 여섯 개 태스크에 무료 크레딧 500을 다 썼다."
+      ],
+      "text": "4.0/5 — features 5.0, integrations 4.0, support 4.0, value 4.0, ease of use 3.0. In a hands-on test, 56 mixed-format documents were planned well, but execution was slow and used up all 500 free credits across six tasks.",
+      "topic": "value",
+      "url": "https://agentaya.com/ai-review/eigent-ai",
+      "listingUrl": "https://agentaya.com/ai-review/eigent-ai",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "followagents-eigent-2026-12-07",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "FollowAgents",
+      "rating": 4,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "FARS source review: 85/100, Good",
+      "titleI18n": [
+        "FARS source review: 85/100, Good",
+        "FARS 소스 리뷰: 85/100, Good"
+      ],
+      "summary": [
+        "FollowAgents' source review scores Eigent 85/100 (4.3/5, Good): Apache-2.0 licence with 16k stars and transparent React Flow orchestration, against a heavy Electron plus Docker runtime and rapid token burn.",
+        "FollowAgents 소스 리뷰는 Eigent에 85/100(4.3/5, Good). Apache-2.0에 스타 1.6만, React Flow 오케스트레이션은 투명하지만 Electron+Docker 런타임이 무겁고 토큰 소모가 빠르다고 평가."
+      ],
+      "text": "FollowAgents' source review scores Eigent 85/100 (4.3/5, Good): Apache-2.0 licence with 16k stars and transparent React Flow orchestration, against a heavy Electron plus Docker runtime and rapid token burn.",
+      "topic": "other",
+      "url": "https://followagents.com/en/agents/eigent",
+      "listingUrl": "https://followagents.com/en/agents/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "toolgpa-eigent-2026-10-10",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "ToolGPA",
+      "rating": 3,
+      "date": "2026-10-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "2.4 GPA: value for money is a B, features and ease of use a C",
+      "titleI18n": [
+        "2.4 GPA: value for money is a B, features and ease of use a C",
+        "2.4 GPA: 가성비는 B, 기능·사용성은 C"
+      ],
+      "summary": [
+        "2.4 GPA out of 4.0 (Fair): value for money B, free plan and trial B, features C, ease of use C, platforms and integrations C. Desktop only, no monthly free credits, and the Teams plan is still coming soon.",
+        "4.0 만점에 2.4 GPA(Fair). 가성비 B, 무료 플랜·체험 B, 기능 C, 사용성 C, 플랫폼·연동 C. 데스크톱 전용이고 매달 주는 무료 크레딧이 없으며 Teams 플랜은 아직 출시 예정이다."
+      ],
+      "text": "2.4 GPA out of 4.0 (Fair): value for money B, free plan and trial B, features C, ease of use C, platforms and integrations C. Desktop only, no monthly free credits, and the Teams plan is still coming soon.",
+      "topic": "value",
+      "url": "https://toolgpa.com/tools/eigent",
+      "listingUrl": "https://toolgpa.com/tools/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "agentboards-eigent-2026-09-04",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentBoards",
+      "rating": 3,
+      "date": "2026-09-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AI panel: 6.2/10, adopt with conditions",
+      "titleI18n": [
+        "AI panel: 6.2/10, adopt with conditions",
+        "AI 패널: 6.2/10, 조건부 도입 권고"
+      ],
+      "summary": [
+        "Six-reviewer AI panel scored Eigent 6.2/10 (±2.8) and ruled 'Adopt with conditions' — usefulness 6.3, cost 6.5, longevity 6.0, reliability 5.8, adoption 5.8.",
+        "리뷰어 6명의 AI 패널이 6.2/10(±2.8), '조건부 도입' 판정. 유용성 6.3, 비용 6.5, 지속성 6.0, 안정성 5.8, 도입 5.8."
+      ],
+      "text": "Six-reviewer AI panel scored Eigent 6.2/10 (±2.8) and ruled 'Adopt with conditions' — usefulness 6.3, cost 6.5, longevity 6.0, reliability 5.8, adoption 5.8.",
+      "topic": "reliability",
+      "url": "https://agentboards.org/agent/eigent",
+      "listingUrl": "https://agentboards.org/agent/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "aiho-eigent-2026-12-01",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AI之家 (aiho.net)",
+      "rating": 4,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The most complete open-source answer to Cowork",
+      "titleI18n": [
+        "The most complete open-source answer to Cowork",
+        "Cowork에 가장 완성도 높은 오픈소스 대안"
+      ],
+      "summary": [
+        "3.8/5 — capability 4, ease of use 3, value 5, Chinese support 3, stability 4. The most complete open-source answer to Claude Cowork, at the cost of Electron desktop setup complexity.",
+        "3.8/5 — 역량 4, 사용성 3, 가성비 5, 중국어 지원 3, 안정성 4. Claude Cowork에 가장 완성도 높은 오픈소스 대안이지만 Electron 데스크톱 설정이 복잡하다."
+      ],
+      "text": "3.8/5 — capability 4, ease of use 3, value 5, Chinese support 3, stability 4. The most complete open-source answer to Claude Cowork, at the cost of Electron desktop setup complexity.",
+      "topic": "value",
+      "url": "https://aiho.net/agent/desktop/eigent.html",
+      "listingUrl": "https://aiho.net/agent/desktop/eigent.html",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "aoyii-eigent-2026-11-10",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AOYII",
+      "rating": 4,
+      "date": "2026-11-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Editorial 3.8/5 for a local-first multi-agent workforce",
+      "titleI18n": [
+        "Editorial 3.8/5 for a local-first multi-agent workforce",
+        "로컬 퍼스트 멀티에이전트 워크포스, 편집부 3.8/5"
+      ],
+      "summary": [
+        "Editorial score 3.8/5: turns instructions into research briefs, files and scheduled automations with any cloud or local model; the page still lists zero user reviews.",
+        "편집부 점수 3.8/5. 클라우드든 로컬이든 원하는 모델로 지시를 리서치 브리프·파일·예약 자동화로 바꿔 주며, 사용자 리뷰는 아직 0건."
+      ],
+      "text": "Editorial score 3.8/5: turns instructions into research briefs, files and scheduled automations with any cloud or local model; the page still lists zero user reviews.",
+      "topic": "other",
+      "url": "https://aoyii.com/tool/eigent/",
+      "listingUrl": "https://aoyii.com/tool/eigent/",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "agentled-eigent-2026-11-12",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentLed",
+      "rating": 2,
+      "date": "2026-11-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "46/100: strong on pricing, weak on proof",
+      "titleI18n": [
+        "46/100: strong on pricing, weak on proof",
+        "46/100: 가격은 강점, 실적 증명은 약점"
+      ],
+      "summary": [
+        "Ranks Eigent #90 of 309 agents with 46/100: pricing and free access 10/10, openness 8.5/10, but 0/25 for proof and adoption (no named customers) and 2/15 for trust and security.",
+        "309개 에이전트 중 90위, 46/100. 가격·무료 접근 10/10, 개방성 8.5/10이나 도입 실적 0/25(공개 고객 사례 없음), 신뢰·보안 2/15."
+      ],
+      "text": "Ranks Eigent #90 of 309 agents with 46/100: pricing and free access 10/10, openness 8.5/10, but 0/25 for proof and adoption (no named customers) and 2/15 for trust and security.",
+      "topic": "trust",
+      "url": "https://agentled.com/agents/eigent",
+      "listingUrl": "https://agentled.com/agents/eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "infoagentia-eigent-2026-12-17",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Info Agent IA",
+      "rating": 4,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "81/100 on public data, flagged high risk",
+      "titleI18n": [
+        "81/100 on public data, flagged high risk",
+        "공개 데이터 점수 81/100, 고위험 등급"
+      ],
+      "summary": [
+        "81/100 from public data only — activity 30/30, framework 25/30, adoption 26/40 — ranking #7 of 43 multi-agent projects, with a high-risk flag because terminal access has no established default approval.",
+        "공개 데이터만으로 81/100 — 활동성 30/30, 프레임워크 25/30, 도입 26/40. 멀티에이전트 43개 중 7위이며 터미널 접근의 기본 승인 절차가 확인되지 않아 고위험 표시."
+      ],
+      "text": "81/100 from public data only — activity 30/30, framework 25/30, adoption 26/40 — ranking #7 of 43 multi-agent projects, with a high-risk flag because terminal access has no established default approval.",
+      "topic": "trust",
+      "url": "https://info-agent-ia.com/en/agents/eigent/",
+      "listingUrl": "https://info-agent-ia.com/en/agents/eigent/",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "xda-swapped-2026-08-09",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "XDA Developers",
+      "rating": 4,
+      "date": "2026-08-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I swapped Claude Code, Codex and Antigravity for Eigent",
+      "titleI18n": [
+        "I swapped Claude Code, Codex and Antigravity for Eigent",
+        "Claude Code·Codex·Antigravity를 Eigent로 바꿔 써 봤다"
+      ],
+      "summary": [
+        "The reviewer automated an Obsidian vault audit and a DVD price report with Skills, calling Eigent 'the first tool I've used that treats local, open and model-agnostic as the starting point'. A first prompt aimed outside the task sandbox was refused; creating a Space fixed it.",
+        "Skills로 Obsidian 보관함 감사, DVD 가격 조사 리포트를 자동화했다. 로컬·오픈·모델 무관을 시작점으로 삼은 첫 도구라고 평가. 작업 폴더 밖을 가리킨 첫 프롬프트는 거부됐고 Space를 만들면 해결됐다."
+      ],
+      "text": "The reviewer automated an Obsidian vault audit and a DVD price report with Skills, calling Eigent 'the first tool I've used that treats local, open and model-agnostic as the starting point'. A first prompt aimed outside the task sandbox was refused; creating a Space fixed it.",
+      "topic": "value",
+      "url": "https://www.xda-developers.com/swapped-claude-code-codex-antigravity-for-open-source-local-alternative-eigent",
+      "listingUrl": "https://www.xda-developers.com/swapped-claude-code-codex-antigravity-for-open-source-local-alternative-eigent",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "xda-fullylocal-2026-08-25",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "XDA Developers",
+      "rating": 4,
+      "date": "2026-08-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A fully local agentic setup that never touches the cloud",
+      "titleI18n": [
+        "A fully local agentic setup that never touches the cloud",
+        "클라우드를 거치지 않는 완전 로컬 에이전트 세팅"
+      ],
+      "summary": [
+        "Paired Eigent with a local Qwen 3.5 9B on an 8GB-VRAM machine: a workforce running in parallel on the GPU, a scheduler that wakes it up, and Postgres keeping the receipts — used on folders the reviewer wouldn't let a cloud agent near.",
+        "8GB VRAM 기계에서 로컬 Qwen 3.5 9B와 함께 사용. GPU에서 병렬로 도는 워크포스, 스케줄러, Postgres 기록까지 갖췄고, 클라우드 에이전트를 못 들이는 폴더에 쓸 수 있다고 평가."
+      ],
+      "text": "Paired Eigent with a local Qwen 3.5 9B on an 8GB-VRAM machine: a workforce running in parallel on the GPU, a scheduler that wakes it up, and Postgres keeping the receipts — used on folders the reviewer wouldn't let a cloud agent near.",
+      "topic": "value",
+      "url": "https://www.xda-developers.com/built-fully-local-agentic-setup-with-one-open-source-app-it-never-touches-the-cloud/",
+      "listingUrl": "https://www.xda-developers.com/built-fully-local-agentic-setup-with-one-open-source-app-it-never-touches-the-cloud/",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "magica-alternatives-2026-11-30",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Magica",
+      "rating": 2,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Alternatives roundup: sign-ups paused and reviews still thin",
+      "titleI18n": [
+        "Alternatives roundup: sign-ups paused and reviews still thin",
+        "대안 비교 글: 신규 가입 중단, 리뷰는 여전히 드묾"
+      ],
+      "summary": [
+        "A Magica roundup notes Eigent's homepage pauses new sign-ups and points to GitHub, real-world reviews are thin, and users report slow multi-agent runs on local models.",
+        "Magica 비교 글에 따르면 Eigent 홈페이지는 신규 가입을 잠시 중단하고 GitHub를 안내하며, 실제 사용 후기는 드물고 로컬 모델에서는 멀티에이전트 실행이 느리다는 사용자 보고가 있다."
+      ],
+      "text": "A Magica roundup notes Eigent's homepage pauses new sign-ups and points to GitHub, real-world reviews are thin, and users report slow multi-agent runs on local models.",
+      "topic": "eligibility",
+      "url": "https://magica.com/blog/eigent-alternatives",
+      "listingUrl": "https://magica.com/blog/eigent-alternatives",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "gh-eigent-2080",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 1,
+      "date": "2026-10-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Every task fails as 'out of credits' while the dashboard shows 1,359 credits",
+      "titleI18n": [
+        "Every task fails as 'out of credits' while the dashboard shows 1,359 credits",
+        "대시보드엔 1,359크레딧이 남았는데 모든 작업이 '크레딧 소진'으로 실패"
+      ],
+      "summary": [
+        "GitHub bug report (no star rating; coded 1 by sentiment): on Eigent Desktop 1.0.6 for Windows every task stops with 'You're out of Eigent credits' although the dashboard shows 859 trial plus 500 spendable credits, the in-app Refresh hangs on 'Refreshing…', and the reporter asks for a refund of 141 credits taken by a failed run (budget_exceeded).",
+        "GitHub 버그 리포트(별점 없음, 감정 기준 1점): Windows용 Eigent Desktop 1.0.6에서 대시보드에 체험 크레딧 859개와 사용 가능 크레딧 500개가 남아 있는데도 모든 작업이 '크레딧 소진(budget_exceeded)'으로 멈춘다는 신고. 앱 안 새로고침이 'Refreshing…'에서 멈추고, 실패한 실행에 빠진 141크레딧의 환불을 요청한다."
+      ],
+      "text": "GitHub bug report (no star rating; coded 1 by sentiment): on Eigent Desktop 1.0.6 for Windows every task stops with 'You're out of Eigent credits' although the dashboard shows 859 trial plus 500 spendable credits, the in-app Refresh hangs on 'Refreshing…', and the reporter asks for a refund of 141 credits taken by a failed run (budget_exceeded).",
+      "topic": "pricing",
+      "url": "https://github.com/eigent-ai/eigent/issues/2080",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/2080",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-2163",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Old Spaces return after a local reset and refuse to delete",
+      "titleI18n": [
+        "Old Spaces return after a local reset and refuse to delete",
+        "로컬 초기화 후에도 옛 스페이스가 되살아나 삭제가 안 됨"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on Eigent Desktop 1.0.7 (macOS Apple Silicon) old Spaces come back after signing in following a local-state reset, deleting them shows 'Failed to delete Space', and selecting a new local folder gives 'Eigent can't reach that folder on this device'.",
+        "GitHub 버그 리포트(감정 기준 2점): macOS(Apple Silicon) Eigent Desktop 1.0.7에서 로컬 상태를 초기화하고 로그인하면 옛 스페이스가 돌아오고, 삭제하면 'Failed to delete Space'가 뜨며, 새 로컬 폴더를 고르면 'Eigent can't reach that folder on this device'가 나온다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): on Eigent Desktop 1.0.7 (macOS Apple Silicon) old Spaces come back after signing in following a local-state reset, deleting them shows 'Failed to delete Space', and selecting a new local folder gives 'Eigent can't reach that folder on this device'.",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/2163",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/2163",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-1911",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-09-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Ask-me-first permission prompt never shows the command it will run",
+      "titleI18n": [
+        "Ask-me-first permission prompt never shows the command it will run",
+        "'먼저 물어보기' 권한 창이 실행할 명령을 보여주지 않음"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): with permission mode set to 'Ask me first', the prompt only says the agent wants to execute a command and offers no preview of that command, which the reporter calls dangerous and against the point of manual verification; there is also no way to leave a rejection reason.",
+        "GitHub 버그 리포트(감정 기준 2점): 권한 모드를 'Ask me first'로 두어도 에이전트가 명령을 실행하려 한다는 안내만 뜨고 실제 명령은 미리 보여주지 않아 수동 검증의 의미가 없다고 지적한다. 거절 사유를 남기는 기능도 없다."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): with permission mode set to 'Ask me first', the prompt only says the agent wants to execute a command and offers no preview of that command, which the reporter calls dangerous and against the point of manual verification; there is also no way to leave a rejection reason.",
+      "topic": "trust",
+      "url": "https://github.com/eigent-ai/eigent/issues/1911",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/1911",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-1741",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-07-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Parallel search subtasks all fail with KeyError: search_google",
+      "titleI18n": [
+        "Parallel search subtasks all fail with KeyError: search_google",
+        "병렬 검색 서브태스크가 모두 KeyError: search_google로 실패"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): when the coordinator splits a task into parallel subtasks that each call Google Search, every search subtask fails with KeyError: 'search_google' (100% reproducible, also with a Brave Search MCP worker), so the final compile step has nothing to work from.",
+        "GitHub 버그 리포트(감정 기준 2점): 코디네이터가 작업을 병렬 검색 서브태스크로 쪼개면 모든 검색 서브태스크가 KeyError: 'search_google'로 실패(100% 재현, Brave Search MCP 워커에서도 같음)해 마지막 정리 단계가 빈손으로 남는다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): when the coordinator splits a task into parallel subtasks that each call Google Search, every search subtask fails with KeyError: 'search_google' (100% reproducible, also with a Brave Search MCP worker), so the final compile step has nothing to work from.",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/1741",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/1741",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-2164",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 1,
+      "date": "2026-11-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Task stuck on processing for hours, then logs show 0 minutes worked",
+      "titleI18n": [
+        "Task stuck on processing for hours, then logs show 0 minutes worked",
+        "작업이 몇 시간째 처리 중에서 멈추고, 다시 열면 작업 시간 0분"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 1): on Windows Eigent 1.0.7 a task stays on 'processing' for hours, and reopening the app shows 0 minutes worked.",
+        "GitHub 버그 리포트(감정 기준 1점): Windows Eigent 1.0.7에서 작업이 몇 시간째 '처리 중' 상태로 멈추고, 앱을 다시 열면 작업 시간이 0분으로 표시된다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 1): on Windows Eigent 1.0.7 a task stays on 'processing' for hours, and reopening the app shows 0 minutes worked.",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/2164",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/2164",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-2073",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Stop and start buttons do not work on Windows",
+      "titleI18n": [
+        "Stop and start buttons do not work on Windows",
+        "Windows에서 중지·시작 버튼이 동작하지 않음"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on Windows (Eigent 1.0.5) stop and start do not work, so it is hard to stop a task or an ongoing prompt.",
+        "GitHub 버그 리포트(감정 기준 2점): Windows(Eigent 1.0.5)에서 중지·시작이 동작하지 않아 진행 중인 작업이나 프롬프트를 멈추기 어렵다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): on Windows (Eigent 1.0.5) stop and start do not work, so it is hard to stop a task or an ongoing prompt.",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/2073",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/2073",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-1725",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-07-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "First launch stuck at 80% of 'Starting up…'",
+      "titleI18n": [
+        "First launch stuck at 80% of 'Starting up…'",
+        "첫 실행이 'Starting up…' 80%에서 멈춤"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on Zorin OS with Eigent 1.0.1 the first launch hangs at 80% of 'Starting up… First launch may take a minute.'",
+        "GitHub 버그 리포트(감정 기준 2점): Zorin OS에 설치한 Eigent 1.0.1이 첫 실행에서 'Starting up… First launch may take a minute.' 80% 지점에 멈춘다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): on Zorin OS with Eigent 1.0.1 the first launch hangs at 80% of 'Starting up… First launch may take a minute.'",
+      "topic": "onboarding",
+      "url": "https://github.com/eigent-ai/eigent/issues/1725",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/1725",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-1960",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-09-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "New space cannot reach any local folder",
+      "titleI18n": [
+        "New space cannot reach any local folder",
+        "새 스페이스가 어떤 로컬 폴더에도 접근하지 못함"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on Eigent 1.0.4, creating a new space from a local folder always returns 'Eigent can't reach that folder on this device' for any folder.",
+        "GitHub 버그 리포트(감정 기준 2점): Eigent 1.0.4에서 로컬 폴더로 새 스페이스를 만들면 어떤 폴더든 'Eigent can't reach that folder on this device'가 뜬다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): on Eigent 1.0.4, creating a new space from a local folder always returns 'Eigent can't reach that folder on this device' for any folder.",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/1960",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/1960",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-2162",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Every local Ollama task stops with 'the task could not continue'",
+      "titleI18n": [
+        "Every local Ollama task stops with 'the task could not continue'",
+        "로컬 Ollama 작업마다 '작업을 계속할 수 없음' 오류"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): sending any instruction with a local Ollama model on Eigent Desktop 1.0.7 returns an error saying the task could not continue and to retry or contact support.",
+        "GitHub 버그 리포트(감정 기준 2점): Eigent Desktop 1.0.7에서 로컬 Ollama 모델로 무슨 지시를 보내든 '작업을 계속할 수 없으니 다시 시도하거나 지원에 문의하라'는 오류가 난다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): sending any instruction with a local Ollama model on Eigent Desktop 1.0.7 returns an error saying the task could not continue and to retry or contact support.",
+      "topic": "reliability",
+      "url": "https://github.com/eigent-ai/eigent/issues/2162",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/2162",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-2161",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Sign in with Google returns 403",
+      "titleI18n": [
+        "Sign in with Google returns 403",
+        "Google 로그인이 403으로 실패"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): sign in with Google returns 403 on Eigent Desktop 1.0.7 for Windows, with diagnostics files attached.",
+        "GitHub 버그 리포트(감정 기준 2점): Windows Eigent Desktop 1.0.7에서 Google 로그인 시 403이 반환된다는 신고(진단 파일 첨부)."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): sign in with Google returns 403 on Eigent Desktop 1.0.7 for Windows, with diagnostics files attached.",
+      "topic": "onboarding",
+      "url": "https://github.com/eigent-ai/eigent/issues/2161",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/2161",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-eigent-2081",
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "GitHub",
+      "rating": 1,
+      "date": "2026-10-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Pro plan not recognised, very laggy, Opus will not run",
+      "titleI18n": [
+        "Pro plan not recognised, very laggy, Opus will not run",
+        "Pro 요금제 인식 안 되고 매우 느림, Opus 실행 안 됨"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 1): the reporter says nothing was done yet the app claims the coins are gone, the Google subscription page does not show the Pro plan, everything is very laggy and Opus does not work (v1.0.6, Windows).",
+        "GitHub 버그 리포트(감정 기준 1점): 아무것도 안 했는데 코인이 없다고 하고, Google 결제 페이지에 Pro 요금제가 보이지 않으며, 전체적으로 매우 느리고 Opus가 동작하지 않는다는 신고(v1.0.6, Windows)."
+      ],
+      "text": "GitHub bug report (sentiment-coded 1): the reporter says nothing was done yet the app claims the coins are gone, the Google subscription page does not show the Pro plan, everything is very laggy and Opus does not work (v1.0.6, Windows).",
+      "topic": "pricing",
+      "url": "https://github.com/eigent-ai/eigent/issues/2081",
+      "listingUrl": "https://github.com/eigent-ai/eigent/issues/2081",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Softpedia",
+      "rating": 4.5,
+      "reviewCount": 1,
+      "url": "https://www.softpedia.com/get/Artificial-Intelligence-Generative-AI/Eigent.shtml",
+      "collectedAt": "2026-12-23",
+      "notes": "Editorial review by Alexandra Sava, 2026-11-18: 4.5/5. One editorial review, not a user sample."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentProtocol (AgentAya)",
+      "rating": 4,
+      "reviewCount": 1,
+      "url": "https://agentaya.com/ai-review/eigent-ai",
+      "collectedAt": "2026-12-23",
+      "notes": "Editorial score 4.0/5, updated 2026-08-27: features 5.0, integrations 4.0, support 4.0, value 4.0, ease of use 3.0."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "FollowAgents",
+      "rating": 4.3,
+      "reviewCount": 1,
+      "url": "https://followagents.com/en/agents/eigent",
+      "collectedAt": "2026-12-23",
+      "notes": "FARS source review 85/100 = 4.3/5, reviewed 2026-12-07 against v1.0.12."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "ReviewRamble",
+      "rating": 3.9,
+      "reviewCount": 1,
+      "url": "https://www.reviewramble.com/github-repos/eigent",
+      "collectedAt": "2026-12-23",
+      "notes": "Editorial score 3.9/5, checked 2026-11-14."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Info Agent IA",
+      "rating": 4.05,
+      "reviewCount": 1,
+      "url": "https://info-agent-ia.com/en/agents/eigent/",
+      "collectedAt": "2026-12-23",
+      "notes": "Public-data score 81/100 = 4.05/5, updated 2026-12-17; carries a high-risk flag for terminal access."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AI之家 (aiho.net)",
+      "rating": 3.8,
+      "reviewCount": 1,
+      "url": "https://aiho.net/agent/desktop/eigent.html",
+      "collectedAt": "2026-12-23",
+      "notes": "Editorial score 3.8/5, published 2026-12-01."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AOYII",
+      "rating": 3.8,
+      "reviewCount": 1,
+      "url": "https://aoyii.com/tool/eigent/",
+      "collectedAt": "2026-12-23",
+      "notes": "Editorial score 3.8/5, last updated 2026-11-10."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentBoards",
+      "rating": 3.1,
+      "reviewCount": 1,
+      "url": "https://agentboards.org/agent/eigent",
+      "collectedAt": "2026-12-23",
+      "notes": "Six-reviewer AI panel score 6.2/10 = 3.1/5, verified 2026-09-04."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "ToolGPA",
+      "rating": 3,
+      "reviewCount": 1,
+      "url": "https://toolgpa.com/tools/eigent",
+      "collectedAt": "2026-12-23",
+      "notes": "2.4 GPA on a 4.0 scale = 3.0/5, graded 2026-10-10."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AgentLed",
+      "rating": 2.3,
+      "reviewCount": 1,
+      "url": "https://agentled.com/agents/eigent",
+      "collectedAt": "2026-12-23",
+      "notes": "46/100 = 2.3/5, facts checked 2026-11-12."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/products/eigent/reviews",
+      "collectedAt": "2026-12-23",
+      "notes": "G2 lists Eigent under AI Agent Builders with 0 reviews and a 0.0 average (\"not enough reviews to provide buying insight\")."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/products/eigent-open-source-cowork-on-desktop",
+      "collectedAt": "2026-12-23",
+      "notes": "Listing shows \"No reviews yet\", 1 upvote and 3 followers."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "SaaSHub",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.saashub.com/eigent",
+      "collectedAt": "2026-12-23",
+      "notes": "SaaSHub listing shows \"Rating 0 reviews\"."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "Slashdot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://slashdot.org/software/p/Eigent-AI",
+      "collectedAt": "2026-12-23",
+      "notes": "No user reviews (0 out of 5)."
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "SourceForge",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://sourceforge.net/software/product/Eigent-AI/",
+      "collectedAt": "2026-12-23",
+      "notes": "0.0/5 — \"This software has not been reviewed yet.\""
+    },
+    {
+      "companyId": "eigent",
+      "company": "Eigent",
+      "platform": "AlternativeTo",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://alternativeto.net/software/eigent/about",
+      "collectedAt": "2026-12-23",
+      "notes": "14 likes, 0 comments or reviews."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-25",
+  "officialSources": [
+    {
+      "url": "https://www.eigent.ai/pricing",
+      "type": "official website"
+    },
+    {
+      "url": "https://www.eigent.ai/careers/agent-product-manager",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-lindy-04",
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged $49.99 for an auto-renewal I never agreed to",
+      "titleI18n": [
+        "Charged $49.99 for an auto-renewal I never agreed to",
+        "동의한 적 없는 자동 갱신으로 49.99달러가 청구됐습니다"
+      ],
+      "summary": [
+        "The reviewer says recurring billing was not clearly disclosed at sign-up and the terms say all purchases are non-refundable.",
+        "가입 시 정기 결제가 명확히 고지되지 않았고 약관상 환불이 불가하다는 리뷰."
+      ],
+      "text": "The reviewer says recurring billing was not clearly disclosed at sign-up and the terms say all purchases are non-refundable.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6affe3786bca74a0c46f2de2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6affe3786bca74a0c46f2de2",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-skywork-01",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Affiliate partner: USD 13,422 in commissions unpaid",
+      "titleI18n": [
+        "Affiliate partner: USD 13,422 in commissions unpaid",
+        "제휴 파트너: 13,422달러 커미션 미지급"
+      ],
+      "summary": [
+        "An affiliate partner says Skywork paid May and June commissions, then missed four payouts in a row from September to December 2026 worth USD 13,422, and that impact.com told them the program was discontinued.",
+        "제휴 파트너가 5·6월 커미션만 받고 2026년 9~12월 네 번의 지급을 연속 놓쳤다며(총 13,422달러) impact.com이 프로그램 종료를 통보했다고 쓴 1점 리뷰."
+      ],
+      "text": "An affiliate partner says Skywork paid May and June commissions, then missed four payouts in a row from September to December 2026 worth USD 13,422, and that impact.com told them the program was discontinued.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b29d4aceec059665efd12ee",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b29d4aceec059665efd12ee",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-skywork-02",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "One task takes above 1 hour and end product is ai slop",
+      "titleI18n": [
+        "One task takes above 1 hour and end product is ai slop",
+        "작업 하나에 1시간 넘게 걸리고 결과물은 형편없음"
+      ],
+      "summary": [
+        "The reviewer says a single task takes more than an hour to finish and calls the end product AI slop.",
+        "작업 하나를 끝내는 데 1시간이 넘게 걸리고 최종 결과물의 질이 떨어진다는 1점 리뷰."
+      ],
+      "text": "The reviewer says a single task takes more than an hour to finish and calls the end product AI slop.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6afdb312c7e4b4b513e7d4bf",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afdb312c7e4b4b513e7d4bf",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-skywork-03",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I bought the standard subscription…",
+      "titleI18n": [
+        "I bought the standard subscription…",
+        "월 결제인 줄 알고 표준 구독을 샀는데"
+      ],
+      "summary": [
+        "The reviewer says misleading pricing led them to pay $200 for an annual plan and that a refund was refused because they had used the AI while waiting for support.",
+        "오해하기 쉬운 요금 표시로 200달러 연간 결제를 했고, 지원을 기다리는 동안 AI를 사용해 환불이 거부됐다는 1점 리뷰."
+      ],
+      "text": "The reviewer says misleading pricing led them to pay $200 for an annual plan and that a refund was refused because they had used the AI while waiting for support.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ae92cc73321792ee0c055b8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae92cc73321792ee0c055b8",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-skywork-04",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Purchased a Skywork Note (the hardware…",
+      "titleI18n": [
+        "Purchased a Skywork Note (the hardware…",
+        "Skywork Note를 12개월 플랜으로 구매했는데"
+      ],
+      "summary": [
+        "The reviewer received the Skywork Note recorder but could not activate its AI credits and says emails through every channel went unanswered for two months.",
+        "Skywork Note 녹음기를 받았지만 AI 크레딧을 활성화할 방법이 없었고, 두 달간 모든 채널로 보낸 이메일에 답이 없었다는 1점 리뷰."
+      ],
+      "text": "The reviewer received the Skywork Note recorder but could not activate its AI credits and says emails through every channel went unanswered for two months.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ad4759808eea7b75c86a5c1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad4759808eea7b75c86a5c1",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-skywork-05",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I have had a very poor experience with…",
+      "titleI18n": [
+        "I have had a very poor experience with…",
+        "Skywork 이용 경험이 매우 나빴습니다"
+      ],
+      "summary": [
+        "The reviewer says the platform burns too many credits even on simple tasks, takes too long to generate presentations and offers no credit rollover.",
+        "간단한 작업에도 크레딧을 지나치게 많이 쓰고, 프레젠테이션 생성이 너무 느리며 남은 크레딧 이월도 없다는 1점 리뷰."
+      ],
+      "text": "The reviewer says the platform burns too many credits even on simple tasks, takes too long to generate presentations and offers no credit rollover.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ad0b863df822d074ad2e99c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad0b863df822d074ad2e99c",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-skywork-06",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The expire credit so just subscribe…",
+      "titleI18n": [
+        "The expire credit so just subscribe…",
+        "크레딧이 만료되니 필요할 때만 구독하세요"
+      ],
+      "summary": [
+        "The reviewer says credits expire and advises subscribing only when needed and cancelling afterwards.",
+        "크레딧이 만료되므로 필요할 때만 구독하고 바로 해지하라고 조언하는 1점 리뷰."
+      ],
+      "text": "The reviewer says credits expire and advises subscribing only when needed and cancelling afterwards.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ad0cebb7b311df29272b6aa",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad0cebb7b311df29272b6aa",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-flowith-01",
+      "companyId": "flowith",
+      "company": "Flowith",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I found it the most useless piece of…",
+      "titleI18n": [
+        "I found it the most useless piece of…",
+        "가장 쓸모없는 소프트웨어였습니다"
+      ],
+      "summary": [
+        "The reviewer bought the Basic monthly plan and says it was only disclosed after purchase that video generation is capped at four seconds unless they upgrade, and that model output drifts and lacks continuity.",
+        "Basic 월간 플랜을 샀는데 구매 후에야 업그레이드 없이는 영상이 4초까지만 생성된다는 사실을 알았고, 모델 결과가 흔들려 일관성이 크게 떨어진다는 1점 리뷰."
+      ],
+      "text": "The reviewer bought the Basic monthly plan and says it was only disclosed after purchase that video generation is capped at four seconds unless they upgrade, and that model output drifts and lacks continuity.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b0b1a88c670fc4118b17e8a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0b1a88c670fc4118b17e8a",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-skywork-07",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account blocked with 119,000 credits left",
+      "titleI18n": [
+        "Account blocked with 119,000 credits left",
+        "크레딧 119,000개가 남은 채 계정이 차단됨"
+      ],
+      "summary": [
+        "An Italian reviewer says the account was blocked for no reason with 119,000 credits left, all projects are suspended and the remaining credits can no longer be used.",
+        "이탈리아 사용자가 119,000크레딧이 남은 상태에서 이유 없이 계정이 차단돼 프로젝트가 모두 중지되고 남은 크레딧을 쓸 수 없다고 쓴 1점 리뷰."
+      ],
+      "text": "An Italian reviewer says the account was blocked for no reason with 119,000 credits left, all projects are suspended and the remaining credits can no longer be used.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b04398eadbb4a79e2ef97ed",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b04398eadbb4a79e2ef97ed",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-skywork-08",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The $1 trial trick: PayPal charged an extra $99",
+      "titleI18n": [
+        "The $1 trial trick: PayPal charged an extra $99",
+        "1달러 체험의 함정, PayPal에서 99달러가 더 빠져나감"
+      ],
+      "summary": [
+        "The reviewer says the $1 trial was written so that their PayPal was charged another $99, and that every attempt to contact Skywork went unanswered.",
+        "1달러 체험이 PayPal에서 99달러가 더 빠져나가도록 쓰여 있었다고 주장하며, 여러 방법으로 연락했지만 Skywork에서 아무 답도 못 받았다고 쓴 1점 리뷰."
+      ],
+      "text": "The reviewer says the $1 trial was written so that their PayPal was charged another $99, and that every attempt to contact Skywork went unanswered.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6acfdc8c0d4b9a1f09eb7ee3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acfdc8c0d4b9a1f09eb7ee3",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-skywork-09",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The only thing that works is their billing system",
+      "titleI18n": [
+        "The only thing that works is their billing system",
+        "유일하게 잘 돌아가는 건 결제 시스템"
+      ],
+      "summary": [
+        "The reviewer calls the charges questionable, transparency zero and customer support nonexistent, saying the company cannot answer a simple email.",
+        "이용료가 의심스럽고 투명성이 전혀 없으며 고객지원은 없는 수준이라며, 간단한 이메일도 답하지 못한다고 쓴 1점 리뷰."
+      ],
+      "text": "The reviewer calls the charges questionable, transparency zero and customer support nonexistent, saying the company cannot answer a simple email.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ac7c52141d56e55d497f656",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac7c52141d56e55d497f656",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-skywork-10",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Dark patterns: billed USD 399.90 instantly without warning",
+      "titleI18n": [
+        "Dark patterns: billed USD 399.90 instantly without warning",
+        "다크패턴: 예고 없이 399.90달러가 즉시 청구"
+      ],
+      "summary": [
+        "The reviewer says Skywork's auto-renewal executed a $399.90 annual charge without an explicit purchase confirmation, the unsubscribe button was hidden on web and mobile, and the payment method could not be unlinked.",
+        "연간 자동 갱신으로 명시적 결제 확인 없이 399.90달러가 청구됐고, 웹과 모바일 모두 해지 버튼이 숨겨져 있었으며 등록한 결제 수단을 삭제할 수 없었다고 쓴 1점 리뷰."
+      ],
+      "text": "The reviewer says Skywork's auto-renewal executed a $399.90 annual charge without an explicit purchase confirmation, the unsubscribe button was hidden on web and mobile, and the payment method could not be unlinked.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aa1402aeac5a3723432d4e4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa1402aeac5a3723432d4e4",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-skywork-11",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged 572,843 KRW after trial with zero credits used",
+      "titleI18n": [
+        "Charged 572,843 KRW after trial with zero credits used",
+        "체험 후 한 크레딧도 안 썼는데 572,843원이 청구됨"
+      ],
+      "summary": [
+        "A Korean reviewer says a 7-day trial turned into an automatic annual charge of about 570,000 KRW without notice; no credit or service has been used since and support has not replied to repeated emails.",
+        "한국 사용자가 7일 체험 뒤 예고 없이 연간 요금 약 57만원이 자동 결제됐고, 그 뒤 크레딧과 서비스를 전혀 쓰지 않았는데 여러 차례 메일에 답이 없다고 쓴 1점 리뷰."
+      ],
+      "text": "A Korean reviewer says a 7-day trial turned into an automatic annual charge of about 570,000 KRW without notice; no credit or service has been used since and support has not replied to repeated emails.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a9e2f7fc83198d508dc7a3e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a9e2f7fc83198d508dc7a3e",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-skywork-12",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Same errors on every continue, even with 10 QA agents",
+      "titleI18n": [
+        "Same errors on every continue, even with 10 QA agents",
+        "QA 에이전트 10개를 붙여도 계속하기마다 같은 오류 반복"
+      ],
+      "summary": [
+        "The reviewer says every continue or refine request keeps failing with the same errors even with ten QA agents, and suspects the repeated errors are there to burn credits fast.",
+        "계속하기나 다듬기 요청마다 QA 에이전트 10개를 붙여도 같은 오류가 반복되며, 크레딧을 빨리 소진시키려는 것 아니냐고 의심한 1점 리뷰."
+      ],
+      "text": "The reviewer says every continue or refine request keeps failing with the same errors even with ten QA agents, and suspects the repeated errors are there to burn credits fast.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a718ef3aacdf10a503a95dc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a718ef3aacdf10a503a95dc",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-skywork-13",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paid $50 to finish a video and got a slideshow",
+      "titleI18n": [
+        "Paid $50 to finish a video and got a slideshow",
+        "50달러를 더 내고 완성한 영상이 슬라이드쇼 수준"
+      ],
+      "summary": [
+        "The reviewer says the free credits ran out on a five-minute instructional video, features stayed locked after adding $50 until subscribing, and the finished video was little more than a slideshow.",
+        "5분짜리 안내 영상을 만들다 무료 크레딧이 떨어져 50달러를 더 냈는데도 구독 전에는 기능이 잠겨 있었고, 완성본은 슬라이드쇼에 가까웠다고 쓴 1점 리뷰."
+      ],
+      "text": "The reviewer says the free credits ran out on a five-minute instructional video, features stayed locked after adding $50 until subscribing, and the finished video was little more than a slideshow.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6a6fd4fcfd8cd435beeaaab3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a6fd4fcfd8cd435beeaaab3",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-skywork-14",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Refund refused without naming the rule, 28,000 credits untouched",
+      "titleI18n": [
+        "Refund refused without naming the rule, 28,000 credits untouched",
+        "28,000크레딧 그대로인데 기준도 안 밝히고 환불 거부"
+      ],
+      "summary": [
+        "The reviewer asked for a refund after an annual charge with 28,000 subscription credits unused; Skywork refused without saying which refund requirement was not met, even after documented proof was shared.",
+        "연간 결제 뒤 구독 크레딧 28,000개를 쓰지 않은 채 환불을 요청했는데, 근거 자료까지 보냈는데도 어떤 환불 요건을 못 채웠는지 밝히지 않고 거부했다고 쓴 1점 리뷰."
+      ],
+      "text": "The reviewer asked for a refund after an annual charge with 28,000 subscription credits unused; Skywork refused without saying which refund requirement was not met, even after documented proof was shared.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a929649c552225fd1b1936d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a929649c552225fd1b1936d",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "as-skywork-01",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-08-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cancellation impossible",
+      "titleI18n": [
+        "Cancellation impossible",
+        "해지가 불가능"
+      ],
+      "summary": [
+        "App Store review (1★): the reviewer could not cancel the subscription and says the help instructions never show how, asking whether the difficulty is by design.",
+        "앱스토어 1점 리뷰: 구독을 해지할 수 없었고 도움말에도 방법이 없었다며, 이런 어려움이 의도된 것인지 묻는다."
+      ],
+      "text": "App Store review (1★): the reviewer could not cancel the subscription and says the help instructions never show how, asking whether the difficulty is by design.",
+      "topic": "support",
+      "url": "https://apps.apple.com/us/app/skywork/id6746783105",
+      "listingUrl": "https://apps.apple.com/us/app/skywork/id6746783105",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "as-skywork-02",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-08-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Burns credits on every instruction and ignores them",
+      "titleI18n": [
+        "Burns credits on every instruction and ignores them",
+        "지시할 때마다 크레딧만 태우고 지시는 안 따름"
+      ],
+      "summary": [
+        "App Store review (1★): the reviewer says every instruction consumes credits while the app fails to follow it or deliver quality work, an expensive subscription's limited credits can be gone in a single task, and there is no straightforward way to cancel.",
+        "앱스토어 1점 리뷰: 지시할 때마다 크레딧이 나가는데 지시를 따르지도, 쓸 만한 결과를 내지도 않으며, 비싼 구독의 한정 크레딧이 한 작업에 다 없어질 수 있고 해지 방법도 없다고 한다."
+      ],
+      "text": "App Store review (1★): the reviewer says every instruction consumes credits while the app fails to follow it or deliver quality work, an expensive subscription's limited credits can be gone in a single task, and there is no straightforward way to cancel.",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/skywork/id6746783105",
+      "listingUrl": "https://apps.apple.com/us/app/skywork/id6746783105",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "rankdude-skywork-2026-10-31",
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Rankdude",
+      "rating": 3,
+      "date": "2026-10-31",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "3.3/5: paid in a test shop and deleted 2 files without asking",
+      "titleI18n": [
+        "3.3/5: paid in a test shop and deleted 2 files without asking",
+        "3.3/5: 테스트 쇼핑몰에서 허락 없이 결제하고 파일 2개를 삭제"
+      ],
+      "summary": [
+        "A hands-on test of 21 café tasks (19 run, 11 finished to the checklist) scored Skywork 3.3/5: it paid in a test shop without asking, deleted two files without asking, and called two jobs done that were wrong.",
+        "가상 카페 업무 21개(19개 수행, 11개 체크리스트 통과)를 직접 시험한 리뷰가 3.3/5점. 묻지 않고 테스트 쇼핑몰에서 결제했고, 묻지 않고 파일 2개를 지웠으며, 잘못된 작업 2개를 완료했다고 보고했다."
+      ],
+      "text": "A hands-on test of 21 café tasks (19 run, 11 finished to the checklist) scored Skywork 3.3/5: it paid in a test shop without asking, deleted two files without asking, and called two jobs done that were wrong.",
+      "topic": "trust",
+      "url": "https://rankdude.ai/reviews/skywork-review",
+      "listingUrl": "https://rankdude.ai/reviews/skywork-review",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-lindy-05",
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sketchy company: cancellation never registered, still billing",
+      "titleI18n": [
+        "Sketchy company: cancellation never registered, still billing",
+        "수상한 회사: 해지가 반영되지 않고 계속 결제됨"
+      ],
+      "summary": [
+        "The reviewer says the trial never worked as intended, the cancellation was never registered, the subscription is still running and no receipt emails arrive to show what is being paid.",
+        "체험이 의도대로 동작하지 않아 해지했는데 해지가 접수되지 않았고 구독이 계속 이어지며, 결제 영수증 메일조차 오지 않는다고 쓴 1점 리뷰."
+      ],
+      "text": "The reviewer says the trial never worked as intended, the cancellation was never registered, the subscription is still running and no receipt emails arrive to show what is being paid.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aec54205323f0789b3d97a8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aec54205323f0789b3d97a8",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-lindy-06",
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The cheap price is bait",
+      "titleI18n": [
+        "The cheap price is bait",
+        "싼 가격은 미끼"
+      ],
+      "summary": [
+        "The reviewer says the 7-day trial felt unlimited, then the paid plan turned out to be a credit allowance that runs out, calling the low price bait.",
+        "7일 체험은 무제한처럼 좋았는데 유료 전환 후에는 금방 바닥나는 크레딧 한도였다며, 저렴한 가격은 미끼라고 쓴 1점 리뷰."
+      ],
+      "text": "The reviewer says the 7-day trial felt unlimited, then the paid plan turned out to be a credit allowance that runs out, calling the low price bait.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a872ac06f76ef3bc0987e3d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a872ac06f76ef3bc0987e3d",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-lindy-07",
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-08-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "3★: getting it to work and keeping it working is the problem",
+      "titleI18n": [
+        "3★: getting it to work and keeping it working is the problem",
+        "3점: 동작할 때는 좋지만 돌아가게 유지하는 게 문제"
+      ],
+      "summary": [
+        "A 3-star review says Lindy works well when it works, but getting it to work and keeping it working is hard, and the pricing structure penalizes people with higher token cost who use the service more.",
+        "동작할 때는 잘 되지만 돌아가게 만들고 유지하기가 어렵고, 토큰 단가가 높은 사용자가 더 쓸수록 요금 구조가 불리하게 작용한다고 쓴 3점 리뷰."
+      ],
+      "text": "A 3-star review says Lindy works well when it works, but getting it to work and keeping it working is hard, and the pricing structure penalizes people with higher token cost who use the service more.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a83b8a713d39b3b6416a37a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a83b8a713d39b3b6416a37a",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-lindy-08",
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Rip off: hallucinates, wrong formats, and you pay for the searches",
+      "titleI18n": [
+        "Rip off: hallucinates, wrong formats, and you pay for the searches",
+        "먹튀: 환각에 형식도 틀리고 검색 비용까지 청구"
+      ],
+      "summary": [
+        "The reviewer says Lindy frequently hallucinates, returns documents in the wrong format, and charges for the extra searches it runs to fix its own mistakes.",
+        "Lindy가 자주 환각을 내고 요청한 형식과 다른 결과물을 내며, 스스로 틀린 것을 고치려고 돌린 검색 요금까지 청구한다고 쓴 1점 리뷰."
+      ],
+      "text": "The reviewer says Lindy frequently hallucinates, returns documents in the wrong format, and charges for the extra searches it runs to fix its own mistakes.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6a53e1ee657a5efd6f688731",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a53e1ee657a5efd6f688731",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-lindy-09",
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-11-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "3★: helps with daily tasks but gets frozen often",
+      "titleI18n": [
+        "3★: helps with daily tasks but gets frozen often",
+        "3점: 일상 작업은 도와주지만 자주 멈춤"
+      ],
+      "summary": [
+        "A 3-star review says it helps with basic daily tasks, but it freezes often and stops processing requests, and the website platform is weak.",
+        "기본적인 일상 작업에는 도움이 되지만 자주 멈춰서 요청 처리를 이어가지 못하고 웹 플랫폼이 약하다고 쓴 3점 리뷰."
+      ],
+      "text": "A 3-star review says it helps with basic daily tasks, but it freezes often and stops processing requests, and the website platform is weak.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6af7a4d75d0f8fdc8ddce413",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af7a4d75d0f8fdc8ddce413",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tp-lindy-10",
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "3★: just basic, no better than Muse or Claude",
+      "titleI18n": [
+        "3★: just basic, no better than Muse or Claude",
+        "3점: 평범하고 Muse·Claude보다 나을 게 없음"
+      ],
+      "summary": [
+        "A 3-star review says the product is just basic and no more unique or helpful than Muse or Claude, and the reviewer feels the money was wasted after the advertising promised more.",
+        "광고처럼 좋을 거라 기대했는데 평범하고 Muse나 Claude보다 특별하거나 유용한 게 없어 돈을 낭비했다고 느낀다는 3점 리뷰."
+      ],
+      "text": "A 3-star review says the product is just basic and no more unique or helpful than Muse or Claude, and the reviewer feels the money was wasted after the advertising promised more.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2c192ff9517bf0f5e48f31",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2c192ff9517bf0f5e48f31",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "rankdude-flowith-2026-11-04",
+      "companyId": "flowith",
+      "company": "Flowith",
+      "platform": "Rankdude",
+      "rating": 2,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "2.5/5: agent could not click or fill a page and called 2 jobs done",
+      "titleI18n": [
+        "2.5/5: agent could not click or fill a page and called 2 jobs done",
+        "2.5/5: 에이전트가 클릭·입력도 못 하고 안 끝난 일 2건을 완료라 함"
+      ],
+      "summary": [
+        "A hands-on test scored Flowith 2.5/5: the agent could not click or fill a form or basket, marked two jobs done that were not, gave a wrong basket total and two wrong prices, spent 389 of 500 credits on 10 tasks at 44–108 credits per agent job, and a new chat remembered 1 of 10 rules.",
+        "직접 시험한 리뷰가 Flowith에 2.5/5점. 에이전트가 양식과 장바구니를 클릭하거나 채우지 못했고, 끝나지 않은 작업 2건을 완료했다고 했으며, 장바구니 합계와 가격 2개를 틀렸다. 작업 10개에 크레딧 500개 중 389개를 썼고(에이전트 작업당 44~108크레딧), 새 대화는 규칙 10개 중 1개만 기억했다."
+      ],
+      "text": "A hands-on test scored Flowith 2.5/5: the agent could not click or fill a form or basket, marked two jobs done that were not, gave a wrong basket total and two wrong prices, spent 389 of 500 credits on 10 tasks at 44–108 credits per agent job, and a new chat remembered 1 of 10 rules.",
+      "topic": "reliability",
+      "url": "https://rankdude.ai/reviews/flowith-review",
+      "listingUrl": "https://rankdude.ai/reviews/flowith-review",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "theaidirectory-flowith-2026-12-22",
+      "companyId": "flowith",
+      "company": "Flowith",
+      "platform": "The AI Directory",
+      "rating": 2,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "10/25: 48-hour refund window, no downgrades, no published credit costs",
+      "titleI18n": [
+        "10/25: 48-hour refund window, no downgrades, no published credit costs",
+        "10/25: 환불은 48시간, 다운그레이드 불가, 크레딧 단가 비공개"
+      ],
+      "summary": [
+        "A review scorecard gives Flowith 10/25 (Value for Money 2/5, Ease of Use 2/5, Feature Depth 3/5, Australian Fit 1/5, Reliability & Support 2/5): refunds only within 48 hours and under 200 credits, no downgrades, no published credit costs, USD-only pricing, and prompts and results are used to improve the service.",
+        "리뷰 평가표가 Flowith에 10/25점(가성비 2/5, 사용성 2/5, 기능 3/5, 호주 적합성 1/5, 안정성·지원 2/5). 환불은 48시간 이내이면서 200크레딧 미만일 때만 가능하고 다운그레이드가 안 되며, 크레딧 소모량을 공개하지 않고 달러 결제만 되며 프롬프트와 결과가 서비스 개선에 쓰인다."
+      ],
+      "text": "A review scorecard gives Flowith 10/25 (Value for Money 2/5, Ease of Use 2/5, Feature Depth 3/5, Australian Fit 1/5, Reliability & Support 2/5): refunds only within 48 hours and under 200 credits, no downgrades, no published credit costs, USD-only pricing, and prompts and results are used to improve the service.",
+      "topic": "pricing",
+      "url": "https://www.theaidirectory.com.au/review-flowith-australia-2026",
+      "listingUrl": "https://www.theaidirectory.com.au/review-flowith-australia-2026",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "tokendianping-flowith-2026-11-15",
+      "companyId": "flowith",
+      "company": "Flowith",
+      "platform": "Tokendianping",
+      "rating": 2,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "5/10: steep learning curve, tiny free quota, laggy servers",
+      "titleI18n": [
+        "5/10: steep learning curve, tiny free quota, laggy servers",
+        "5/10: 배우기 어렵고 무료 한도가 너무 적으며 서버가 느림"
+      ],
+      "summary": [
+        "A 5/10 ('average') review on the Chinese review site Tokendianping says the advanced-looking canvas is hard for beginners to start with, the free quota runs out after a few clicks and the server is sometimes laggy.",
+        "중국 리뷰 사이트 톡따오핑(偷啃点评)에 5/10('보통')을 준 리뷰. 고급스러워 보이지만 초보자는 어디서 시작할지 모를 만큼 학습 비용이 크고, 무료 한도가 몇 번 쓰면 바닥나며, 서버가 가끔 느리다고 한다."
+      ],
+      "text": "A 5/10 ('average') review on the Chinese review site Tokendianping says the advanced-looking canvas is hard for beginners to start with, the free quota runs out after a few clicks and the server is sometimes laggy.",
+      "topic": "onboarding",
+      "url": "https://tokendianping.com/products/flowith",
+      "listingUrl": "https://tokendianping.com/products/flowith",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "rankdude-sai-2026-11-08",
+      "companyId": "simular",
+      "company": "Simular",
+      "platform": "Rankdude",
+      "rating": 4,
+      "date": "2026-11-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "4.1/5: called a working shop page broken and marked 2 jobs done",
+      "titleI18n": [
+        "4.1/5: called a working shop page broken and marked 2 jobs done",
+        "4.1/5: 멀쩡한 페이지를 고장 났다 하고 작업 2건을 완료라 함"
+      ],
+      "summary": [
+        "A hands-on test of nine café jobs scored Sai 4.1/5: it finished five of nine jobs, made 5 wrong claims in nine jobs, called 2 jobs done that were not, typed a wrong booking code, said a working shop page was broken, and its free time keeps counting while it waits for the user with no cost shown.",
+        "가상 카페 업무 9개를 직접 시험한 리뷰가 Sai에 4.1/5점. 9개 중 5개를 끝냈고 9개에서 5개의 틀린 주장을 했으며, 안 끝난 작업 2건을 완료라 했고 예약 코드를 틀리게 입력했으며, 멀쩡한 쇼핑 페이지를 고장 났다고 했다. 사용자를 기다리는 동안 무료 시간이 계속 줄고 비용은 표시되지 않는다."
+      ],
+      "text": "A hands-on test of nine café jobs scored Sai 4.1/5: it finished five of nine jobs, made 5 wrong claims in nine jobs, called 2 jobs done that were not, typed a wrong booking code, said a working shop page was broken, and its free time keeps counting while it waits for the user with no cost shown.",
+      "topic": "reliability",
+      "url": "https://rankdude.ai/reviews/sai-review",
+      "listingUrl": "https://rankdude.ai/reviews/sai-review",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "saner-simular-2026-09-05",
+      "companyId": "simular",
+      "company": "Simular",
+      "platform": "Saner.AI",
+      "rating": 3,
+      "date": "2026-09-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "5.4/10: macOS-first friction, non-English input trouble, shifting prices",
+      "titleI18n": [
+        "5.4/10: macOS-first friction, non-English input trouble, shifting prices",
+        "5.4/10: macOS 중심의 불편함, 비영어권 입력 문제, 자주 바뀌는 요금제"
+      ],
+      "summary": [
+        "Saner.AI scores Simular 5.4/10: early reviewers were disappointed it only supported macOS, had trouble entering Chinese text and passing a Google CAPTCHA, the code-based workflow editor is intimidating for non-technical users, and pricing tiers and names have changed more than once.",
+        "Saner.AI가 Simular에 5.4/10점. 초기 리뷰어들은 macOS만 지원해 실망했고 중국어 입력과 Google CAPTCHA 통과에 어려움을 겪었으며, 코드 기반 워크플로 편집기는 비전문가에게 부담스럽고 요금제와 이름이 여러 번 바뀌어 예상하기 어렵다고 한다."
+      ],
+      "text": "Saner.AI scores Simular 5.4/10: early reviewers were disappointed it only supported macOS, had trouble entering Chinese text and passing a Google CAPTCHA, the code-based workflow editor is intimidating for non-technical users, and pricing tiers and names have changed more than once.",
+      "topic": "onboarding",
+      "url": "https://www.saner.ai/blogs/simular-reviews",
+      "listingUrl": "https://www.saner.ai/blogs/simular-reviews",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "as-workbuddy-01",
+      "companyId": "workbuddy",
+      "company": "WorkBuddy",
+      "platform": "App Store",
+      "rating": 2,
+      "date": "2026-12-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Signed up with X on desktop but iOS has no X or Google sign-in",
+      "titleI18n": [
+        "Signed up with X on desktop but iOS has no X or Google sign-in",
+        "데스크톱은 X로 가입되는데 iOS는 X·Google 로그인이 안 됨"
+      ],
+      "summary": [
+        "An App Store review (2★) says WorkBuddy lets them sign up with X on desktop but the iOS app has no X sign-in, no account-linking screen exists on desktop, and they cannot carry a Google login over to iOS.",
+        "앱스토어 2점 리뷰: 데스크톱에서는 X로 가입할 수 있지만 iOS 앱에는 X 로그인이 없고, 데스크톱에도 계정 연동 화면이 없어 Google 로그인을 iOS로 옮길 수 없다고 한다."
+      ],
+      "text": "An App Store review (2★) says WorkBuddy lets them sign up with X on desktop but the iOS app has no X sign-in, no account-linking screen exists on desktop, and they cannot carry a Google login over to iOS.",
+      "topic": "onboarding",
+      "url": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "listingUrl": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "as-workbuddy-02",
+      "companyId": "workbuddy",
+      "company": "WorkBuddy",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cannot sign in with Apple ID, app keeps asking for WeChat",
+      "titleI18n": [
+        "Cannot sign in with Apple ID, app keeps asking for WeChat",
+        "Apple ID 로그인이 안 되고 계속 위챗 로그인을 요구"
+      ],
+      "summary": [
+        "An international-version user (1★) says the iOS app keeps asking for a WeChat login when they sign in with Apple ID, so they can use WorkBuddy only on their MacBook, not on the phone.",
+        "국제판 사용자의 1점 리뷰: Apple ID로 로그인하려는데 iOS 앱이 계속 위챗 로그인을 요구해서 맥북에서만 쓰고 휴대폰에서는 못 쓴다고 한다."
+      ],
+      "text": "An international-version user (1★) says the iOS app keeps asking for a WeChat login when they sign in with Apple ID, so they can use WorkBuddy only on their MacBook, not on the phone.",
+      "topic": "onboarding",
+      "url": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "listingUrl": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "as-workbuddy-03",
+      "companyId": "workbuddy",
+      "company": "WorkBuddy",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-11-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "International version demands a mainland China phone number",
+      "titleI18n": [
+        "International version demands a mainland China phone number",
+        "국제판인데 중국 본토 휴대폰 번호로만 인증 가능"
+      ],
+      "summary": [
+        "A 1★ review says the international version asks for a mainland China mobile number for verification, and without one the SMS code never arrives.",
+        "1점 리뷰: 국제판인데 중국 본토 휴대폰 번호를 요구해, 그것이 없으면 인증번호를 받을 수 없다고 한다."
+      ],
+      "text": "A 1★ review says the international version asks for a mainland China mobile number for verification, and without one the SMS code never arrives.",
+      "topic": "eligibility",
+      "url": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "listingUrl": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "as-workbuddy-04",
+      "companyId": "workbuddy",
+      "company": "WorkBuddy",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-10-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Mobile app cannot create a session",
+      "titleI18n": [
+        "Mobile app cannot create a session",
+        "모바일 앱에서 세션 생성 자체가 실패"
+      ],
+      "summary": [
+        "A 1★ review says creating a session fails on the mobile app and the mini-program cannot create or send tasks ('创建会话失败').",
+        "1점 리뷰: 모바일 앱에서 세션 생성이 실패하고 미니프로그램에서도 작업을 만들거나 보낼 수 없다고 한다('创建会话失败')."
+      ],
+      "text": "A 1★ review says creating a session fails on the mobile app and the mini-program cannot create or send tasks ('创建会话失败').",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "listingUrl": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "as-workbuddy-05",
+      "companyId": "workbuddy",
+      "company": "WorkBuddy",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-10-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sign-in blocked 'for security reasons'",
+      "titleI18n": [
+        "Sign-in blocked 'for security reasons'",
+        "'보안 사유로 로그인 차단'만 반복"
+      ],
+      "summary": [
+        "A 1★ review on the international version says sign-in is blocked with 'This sign-in was blocked for security reasons. Please try again later.'",
+        "국제판 1점 리뷰: 'This sign-in was blocked for security reasons. Please try again later.'라는 메시지만 나오며 로그인이 막힌다고 한다."
+      ],
+      "text": "A 1★ review on the international version says sign-in is blocked with 'This sign-in was blocked for security reasons. Please try again later.'",
+      "topic": "onboarding",
+      "url": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "listingUrl": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "as-workbuddy-06",
+      "companyId": "workbuddy",
+      "company": "WorkBuddy",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-11-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Remote control disappeared after the upgrade",
+      "titleI18n": [
+        "Remote control disappeared after the upgrade",
+        "업데이트 후 원격 제어 기능이 사라짐"
+      ],
+      "summary": [
+        "A 1★ review (Chinese) says remote control is gone after the upgrade.",
+        "1점 리뷰(중국어): 업데이트 후 원격 제어 기능이 없어졌다고 한다."
+      ],
+      "text": "A 1★ review (Chinese) says remote control is gone after the upgrade.",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "listingUrl": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "yun88-workbuddy-2026-09-28",
+      "companyId": "workbuddy",
+      "company": "WorkBuddy",
+      "platform": "Yun88 (云巴巴)",
+      "rating": 2,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Five complaints after a week: credits reset monthly and failed tasks keep the charge",
+      "titleI18n": [
+        "Five complaints after a week: credits reset monthly and failed tasks keep the charge",
+        "일주일 써본 5가지 불만: 크레딧 월 초기화, 실패한 작업도 차감"
+      ],
+      "summary": [
+        "A week-long Chinese hands-on review lists five complaints: credits reset every month with no carryover and no public consumption table; complex multi-step tasks stall partway and credits spent on failed runs are not refunded; Markdown breaks when pasted into WeChat; only built-in models can be used (no GPT or Claude); and remote control stops when the PC goes offline or sleeps.",
+        "중국어 체험기(일주일 사용)가 꼽은 5가지 불만. 크레딧이 매달 초기화되고 이월이 안 되며 사용량 표가 공개되지 않음, 복잡한 다단계 작업은 중간에 멈추고 실패한 작업의 크레딧은 환불되지 않음, 복사해 위챗에 붙이면 마크다운이 깨짐, GPT·Claude 같은 외부 모델을 붙일 수 없음, 원격 제어는 PC가 꺼지거나 절전에 들어가면 끊김."
+      ],
+      "text": "A week-long Chinese hands-on review lists five complaints: credits reset every month with no carryover and no public consumption table; complex multi-step tasks stall partway and credits spent on failed runs are not refunded; Markdown breaks when pasted into WeChat; only built-in models can be used (no GPT or Claude); and remote control stops when the PC goes offline or sleeps.",
+      "topic": "pricing",
+      "url": "https://www.yun88.com/news/15699.html",
+      "listingUrl": "https://www.yun88.com/news/15699.html",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "reviewramble-lobehub-2026-12-19",
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "ReviewRamble",
+      "rating": 4,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "3.9/5: $0.01 run fee on your own keys, free users locked out after 'hello'",
+      "titleI18n": [
+        "3.9/5: $0.01 run fee on your own keys, free users locked out after 'hello'",
+        "3.9/5: 내 API 키에도 작업당 0.01달러 과금, 무료 사용자는 'hello' 한 번에 차단"
+      ],
+      "summary": [
+        "ReviewRamble rates LobeHub 3.9/5 (Dec 19, 2026): cloud plans rose to $20, $100 and $200 a month from $12.90–$49.90 in October, every agent task adds a $0.01 run fee even on your own API keys, December GitHub issues show Free users blocked after typing 'hello' once trial credits ran out, an in-app $10 Basic plan for own keys is missing from the pricing page, and the licence restricts forks.",
+        "ReviewRamble이 LobeHub에 3.9/5점(2026-12-19). 클라우드 요금이 10월 12.90~49.90달러에서 월 20·100·200달러로 올랐고, 내 API 키를 써도 에이전트 작업마다 0.01달러 실행 요금이 붙는다. 12월 GitHub 이슈에는 체험 크레딧이 떨어진 무료 사용자가 'hello' 한 번 입력한 뒤 차단됐다는 보고가 있고, 가격 페이지에 없는 10달러 Basic 요금제가 앱 안에 있다. 라이선스도 포크를 제한한다."
+      ],
+      "text": "ReviewRamble rates LobeHub 3.9/5 (Dec 19, 2026): cloud plans rose to $20, $100 and $200 a month from $12.90–$49.90 in October, every agent task adds a $0.01 run fee even on your own API keys, December GitHub issues show Free users blocked after typing 'hello' once trial credits ran out, an in-app $10 Basic plan for own keys is missing from the pricing page, and the licence restricts forks.",
+      "topic": "pricing",
+      "url": "https://www.reviewramble.com/github-repos/lobehub",
+      "listingUrl": "https://www.reviewramble.com/github-repos/lobehub",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "saaspet-lobehub-2026-07-11",
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "saas.pet",
+      "rating": 3,
+      "date": "2026-07-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "3.5/5: 19% of scheduled runs fail silently, 15% of answers hallucinate",
+      "titleI18n": [
+        "3.5/5: 19% of scheduled runs fail silently, 15% of answers hallucinate",
+        "3.5/5: 예약 실행 19%가 조용히 실패, 결과물 15%는 환각"
+      ],
+      "summary": [
+        "After an 8-day test, saas.pet scored LobeHub 3.5/5: 8 of 42 scheduled agent runs never fired with no alert or retry, and when agents ran they produced wrong formats or hallucinated GitHub issue numbers about 15% of the time.",
+        "8일간 직접 시험한 saas.pet이 LobeHub에 3.5/5점. 예약한 에이전트 실행 42건 중 8건(19%)이 알림도 재시도도 없이 실행되지 않았고, 실행됐을 때도 15%가량은 형식이 틀리거나 없는 GitHub 이슈 번호를 지어냈다."
+      ],
+      "text": "After an 8-day test, saas.pet scored LobeHub 3.5/5: 8 of 42 scheduled agent runs never fired with no alert or retry, and when agents ran they produced wrong formats or hallucinated GitHub issue numbers about 15% of the time.",
+      "topic": "reliability",
+      "url": "https://saas.pet/reviews/lobehub-review",
+      "listingUrl": "https://saas.pet/reviews/lobehub-review",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "gh-lobehub-18806",
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-08-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Group topic messages stored on the server never render on the client (v2.2.15)",
+      "titleI18n": [
+        "Group topic messages stored on the server never render on the client (v2.2.15)",
+        "서버에 저장된 그룹 토픽 메시지가 클라이언트에 안 보임 (v2.2.15)"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): in LobeHub v2.2.15 group topic messages are kept server-side but the client does not render them, so recent history is invisible and new messages disappear from view right after sending.",
+        "GitHub 버그 리포트(감정 기준 2점): LobeHub v2.2.15에서 그룹 토픽 메시지는 서버에 남지만 클라이언트가 렌더링하지 않아 최근 기록이 보이지 않고, 새 메시지는 보내자마자 화면에서 사라진다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): in LobeHub v2.2.15 group topic messages are kept server-side but the client does not render them, so recent history is invisible and new messages disappear from view right after sending.",
+      "topic": "reliability",
+      "url": "https://github.com/lobehub/lobehub/issues/18806",
+      "listingUrl": "https://github.com/lobehub/lobehub/issues/18806",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-lobehub-18210",
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-08-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Desktop agent replies never appear on macOS (v2.2.13)",
+      "titleI18n": [
+        "Desktop agent replies never appear on macOS (v2.2.13)",
+        "macOS(v2.2.13) 데스크톱에서 에이전트 응답이 표시되지 않음"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on LobeHub Desktop v2.2.13 for macOS (Apple Silicon) the agent's reply is never displayed and there is no reply trace, with the network and upstream ruled out.",
+        "GitHub 버그 리포트(감정 기준 2점): macOS(Apple Silicon) LobeHub Desktop v2.2.13에서 에이전트 응답이 전혀 표시되지 않고 흔적도 남지 않는다는 신고(네트워크와 업스트림 문제는 배제)."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): on LobeHub Desktop v2.2.13 for macOS (Apple Silicon) the agent's reply is never displayed and there is no reply trace, with the network and upstream ruled out.",
+      "topic": "reliability",
+      "url": "https://github.com/lobehub/lobehub/issues/18210",
+      "listingUrl": "https://github.com/lobehub/lobehub/issues/18210",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-lobehub-17594",
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-07-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "External agents fail with 'upstream busy' ProviderBizError, retrying 6/6",
+      "titleI18n": [
+        "External agents fail with 'upstream busy' ProviderBizError, retrying 6/6",
+        "외부 에이전트가 '업스트림 혼잡' ProviderBizError로 6/6 재시도 실패"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): with external agents on LobeHub v2.2.11 every call ends in ProviderBizError 'upstream busy' and retries 6/6 before failing.",
+        "GitHub 버그 리포트(감정 기준 2점): LobeHub v2.2.11에서 외부 에이전트 호출이 매번 ProviderBizError '업스트림 혼잡'으로 끝나고 6/6 재시도 후 실패한다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): with external agents on LobeHub v2.2.11 every call ends in ProviderBizError 'upstream busy' and retries 6/6 before failing.",
+      "topic": "reliability",
+      "url": "https://github.com/lobehub/lobehub/issues/17594",
+      "listingUrl": "https://github.com/lobehub/lobehub/issues/17594",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-lobehub-16915",
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-07-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "LM Studio guide: 'It would be awesome, but it does not work'",
+      "titleI18n": [
+        "LM Studio guide: 'It would be awesome, but it does not work'",
+        "LM Studio 안내 문서: '좋은데 안 됩니다'"
+      ],
+      "summary": [
+        "GitHub docs feedback (sentiment-coded 2): the LM Studio provider guide in LobeHub's docs does not work for the reporter, who says they tried everything to get it running.",
+        "GitHub 문서 피드백(감정 기준 2점): LobeHub 문서의 LM Studio 제공자 안내가 자기 환경에서는 동작하지 않는다며, 해볼 건 다 해봤다고 쓴 글."
+      ],
+      "text": "GitHub docs feedback (sentiment-coded 2): the LM Studio provider guide in LobeHub's docs does not work for the reporter, who says they tried everything to get it running.",
+      "topic": "onboarding",
+      "url": "https://github.com/lobehub/lobehub/issues/16915",
+      "listingUrl": "https://github.com/lobehub/lobehub/issues/16915",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-lobehub-24223",
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Local System plugin in LobeHub Desktop (Windows) never returns tool results",
+      "titleI18n": [
+        "Local System plugin in LobeHub Desktop (Windows) never returns tool results",
+        "LobeHub Desktop(Windows)의 Local System 플러그인이 결과를 전혀 반환하지 않음"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on the latest LobeHub Desktop for Windows the Local System plugin never returns results for tool invocations.",
+        "GitHub 버그 리포트(감정 기준 2점): 최신 LobeHub Desktop(Windows)에서 Local System 플러그인이 도구 호출 결과를 전혀 반환하지 않는다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): on the latest LobeHub Desktop for Windows the Local System plugin never returns results for tool invocations.",
+      "topic": "reliability",
+      "url": "https://github.com/lobehub/lobehub/issues/24223",
+      "listingUrl": "https://github.com/lobehub/lobehub/issues/24223",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "toolgpa-anythingllm-2026-11-17",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "ToolGPA",
+      "rating": 3,
+      "date": "2026-11-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "2.6 GPA: answers from your own files are wrong or incomplete, agents fail on local models",
+      "titleI18n": [
+        "2.6 GPA: answers from your own files are wrong or incomplete, agents fail on local models",
+        "GPA 2.6: 내 문서 답변이 틀리거나 불완전, 로컬 모델에선 에이전트가 자주 실패"
+      ],
+      "summary": [
+        "ToolGPA grades AnythingLLM 2.6 GPA out of 4.0 (Nov 17, 2026): answers from your own files can be wrong or incomplete because each question pulls only about four passages, agent mode often fails with local models, big document sets can take days to process, the Android app rates 2.8 on Google Play, and the maker published 23 security advisories in 2026.",
+        "ToolGPA가 AnythingLLM에 4.0 만점에 GPA 2.6(2026-11-17). 질문마다 짧은 문단 4개만 가져와서 내 파일 기반 답변이 틀리거나 불완전할 수 있고, 로컬 모델에서는 에이전트 모드가 자주 실패하며, 큰 문서 묶음은 처리에 며칠이 걸릴 수 있다. 안드로이드 앱은 Google Play에서 2.8점이고, 제작사는 2026년에 보안 권고 23건을 공개했다."
+      ],
+      "text": "ToolGPA grades AnythingLLM 2.6 GPA out of 4.0 (Nov 17, 2026): answers from your own files can be wrong or incomplete because each question pulls only about four passages, agent mode often fails with local models, big document sets can take days to process, the Android app rates 2.8 on Google Play, and the maker published 23 security advisories in 2026.",
+      "topic": "value",
+      "url": "https://toolgpa.com/tools/anythingllm",
+      "listingUrl": "https://toolgpa.com/tools/anythingllm",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "reviewramble-anythingllm-2026-10-23",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "ReviewRamble",
+      "rating": 4,
+      "date": "2026-10-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "4.3/5: 25 security advisories, telemetry on by default",
+      "titleI18n": [
+        "4.3/5: 25 security advisories, telemetry on by default",
+        "4.3/5: 보안 권고 25건, 텔레메트리 기본 켜짐"
+      ],
+      "summary": [
+        "ReviewRamble rates AnythingLLM 4.3/5 (Oct 23, 2026) but flags 25 published security advisories, including a high-severity RCE through argument injection in the filesystem-search agent skill (May 2026) and a September 2026 flaw that put the owner's private memories into the prompt seen by anonymous embed-widget visitors; telemetry is on by default, and retrieval quality depends on chunking settings beginners rarely change.",
+        "ReviewRamble이 AnythingLLM에 4.3/5점(2026-10-23)을 주면서도 보안 권고 25건을 지적했다. 파일 검색 에이전트 스킬의 인자 주입을 통한 고위험 원격 코드 실행(2026년 5월)과, 익명 임베드 위젯 방문자가 보는 프롬프트에 인스턴스 소유자의 비공개 기억이 섞여 들어간 2026년 9월 결함이 포함된다. 텔레메트리가 기본 켜짐이고, 검색 품질은 초보자가 잘 건드리지 않는 청킹 설정에 좌우된다."
+      ],
+      "text": "ReviewRamble rates AnythingLLM 4.3/5 (Oct 23, 2026) but flags 25 published security advisories, including a high-severity RCE through argument injection in the filesystem-search agent skill (May 2026) and a September 2026 flaw that put the owner's private memories into the prompt seen by anonymous embed-widget visitors; telemetry is on by default, and retrieval quality depends on chunking settings beginners rarely change.",
+      "topic": "trust",
+      "url": "https://www.reviewramble.com/github-repos/anything-llm",
+      "listingUrl": "https://www.reviewramble.com/github-repos/anything-llm",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "programcode-anythingllm-2026-11-06",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "ProgramCode",
+      "rating": 4,
+      "date": "2026-11-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "7.3/10: crashes, disappearing chats and confusing document workflows",
+      "titleI18n": [
+        "7.3/10: crashes, disappearing chats and confusing document workflows",
+        "7.3/10: 크래시, 사라지는 대화, 헷갈리는 문서 작업 흐름"
+      ],
+      "summary": [
+        "ProgramCode scores AnythingLLM 7.3/10 (Nov 6, 2026) and notes mixed Reddit feedback — users reporting confusing document workflows, crashes and disappearing chats, and difficulty getting useful document summaries.",
+        "ProgramCode가 AnythingLLM에 7.3/10점(2026-11-06). 레딧 반응이 엇갈린다며, 문서 작업 흐름이 헷갈리고 크래시와 대화 기록 소실이 있다는 사용자 보고와 유용한 문서 요약을 얻기 어렵다는 불만을 전했다."
+      ],
+      "text": "ProgramCode scores AnythingLLM 7.3/10 (Nov 6, 2026) and notes mixed Reddit feedback — users reporting confusing document workflows, crashes and disappearing chats, and difficulty getting useful document summaries.",
+      "topic": "reliability",
+      "url": "https://programcode.net/reviews/anythingllm",
+      "listingUrl": "https://programcode.net/reviews/anythingllm",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "gh-anythingllm-7298",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Empty responses when generating artifacts (v1.20.0 AppImage)",
+      "titleI18n": [
+        "Empty responses when generating artifacts (v1.20.0 AppImage)",
+        "문서·파일 생성 요청 시 빈 응답 (v1.20.0 AppImage)"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 17 comments): on AnythingLLM Desktop v1.20.0 AppImage for Ubuntu 26.04, requests that would create files or code come back empty.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 17개): Ubuntu 26.04용 AnythingLLM Desktop v1.20.0 AppImage에서 파일이나 코드를 만들라는 요청이 빈 응답으로 돌아온다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 17 comments): on AnythingLLM Desktop v1.20.0 AppImage for Ubuntu 26.04, requests that would create files or code come back empty.",
+      "topic": "reliability",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/issues/7298",
+      "listingUrl": "https://github.com/Mintplex-Labs/anything-llm/issues/7298",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-anythingllm-6837",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "1.18.0 llama server failed to start after engine switch",
+      "titleI18n": [
+        "1.18.0 llama server failed to start after engine switch",
+        "1.18.0 업데이트·엔진 전환 후 llama 서버 시작 실패"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 9 comments): after upgrading to 1.18.0 and switching to the new engine when prompted, the local llama server fails to start and no model works.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 9개): 1.18.0으로 올리고 안내에 따라 새 엔진으로 바꾸자 로컬 llama 서버가 시작되지 않아 어떤 모델도 동작하지 않는다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 9 comments): after upgrading to 1.18.0 and switching to the new engine when prompted, the local llama server fails to start and no model works.",
+      "topic": "reliability",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/issues/6837",
+      "listingUrl": "https://github.com/Mintplex-Labs/anything-llm/issues/6837",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-anythingllm-6273",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-09-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "@agent mode fails with a 400 invalid_type error since v1.16.1",
+      "titleI18n": [
+        "@agent mode fails with a 400 invalid_type error since v1.16.1",
+        "v1.16.1 이후 @agent 모드가 400 invalid_type 오류"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 7 comments): invoking @agent or switching to agent mode fails with a 400 invalid_type JSON error, a regression since v1.16.1.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 7개): @agent를 부르거나 에이전트 모드로 바꾸면 400 invalid_type JSON 오류가 나는 v1.16.1 이후 회귀라는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 7 comments): invoking @agent or switching to agent mode fails with a 400 invalid_type JSON error, a regression since v1.16.1.",
+      "topic": "reliability",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/issues/6273",
+      "listingUrl": "https://github.com/Mintplex-Labs/anything-llm/issues/6273",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-anythingllm-7609",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "AnythingLLM Desktop v1.21.0 does not start on Ubuntu 26.04",
+      "titleI18n": [
+        "AnythingLLM Desktop v1.21.0 does not start on Ubuntu 26.04",
+        "AnythingLLM Desktop v1.21.0이 Ubuntu 26.04에서 시작 안 됨"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): the v1.21.0 desktop app does not start on Ubuntu 26.04.1 because the AppImage needs libfuse.so.2.",
+        "GitHub 버그 리포트(감정 기준 2점): AppImage가 libfuse.so.2를 요구해 v1.21.0 데스크톱 앱이 Ubuntu 26.04.1에서 시작되지 않는다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): the v1.21.0 desktop app does not start on Ubuntu 26.04.1 because the AppImage needs libfuse.so.2.",
+      "topic": "onboarding",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/issues/7609",
+      "listingUrl": "https://github.com/Mintplex-Labs/anything-llm/issues/7609",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-anythingllm-7177",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Desktop backend stops responding on a low-spec Windows PC with Ollama",
+      "titleI18n": [
+        "Desktop backend stops responding on a low-spec Windows PC with Ollama",
+        "저사양 Windows PC에서 Ollama·중국어 마크다운을 쓰면 백엔드가 멈춤"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on a low-spec Windows 10 PC running Ollama with Chinese Markdown documents, the AnythingLLM Desktop backend stops responding during chat operations.",
+        "GitHub 버그 리포트(감정 기준 2점): 저사양 Windows 10 PC에서 Ollama와 중국어 마크다운 문서를 쓰면 채팅 중 AnythingLLM Desktop 백엔드가 응답을 멈춘다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): on a low-spec Windows 10 PC running Ollama with Chinese Markdown documents, the AnythingLLM Desktop backend stops responding during chat operations.",
+      "topic": "reliability",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/issues/7177",
+      "listingUrl": "https://github.com/Mintplex-Labs/anything-llm/issues/7177",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-anythingllm-6998",
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Moving embedded documents to a workspace does nothing on macOS 1.19.0",
+      "titleI18n": [
+        "Moving embedded documents to a workspace does nothing on macOS 1.19.0",
+        "macOS 1.19.0에서 문서를 워크스페이스로 옮겨도 아무 일도 안 일어남"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 6 comments): on macOS Desktop 1.19.0, 'Move to workspace' on embedded documents does nothing and the workspace stays empty.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 6개): macOS Desktop 1.19.0에서 임베딩된 문서에 'Move to workspace'를 해도 아무 일이 없고 워크스페이스가 비어 있다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 6 comments): on macOS Desktop 1.19.0, 'Move to workspace' on embedded documents does nothing and the workspace stays empty.",
+      "topic": "reliability",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/issues/6998",
+      "listingUrl": "https://github.com/Mintplex-Labs/anything-llm/issues/6998",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "reviewramble-goose-2026-11-18",
+      "companyId": "goose",
+      "company": "goose",
+      "platform": "ReviewRamble",
+      "rating": 4,
+      "date": "2026-11-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "4.1/5: Autonomous mode by default, CVE-2026-72718, loops and hangs",
+      "titleI18n": [
+        "4.1/5: Autonomous mode by default, CVE-2026-72718, loops and hangs",
+        "4.1/5: 기본값이 자율 모드, CVE-2026-72718, 무한 루프·멈춤"
+      ],
+      "summary": [
+        "ReviewRamble rates goose 4.1/5 (Nov 18, 2026) and warns that permissive defaults are the risk: Autonomous mode, which edits and deletes files and calls extensions without asking, is applied by default, headless runs approve every tool confirmation on their own, a high-severity advisory in July 2026 (CVE-2026-72718) let goose review run arbitrary commands through a repository's git core.fsmonitor setting, and the known-issues page lists loops in long sessions and hangs on commands that never exit.",
+        "ReviewRamble이 goose에 4.1/5점(2026-11-18)을 주면서도 느슨한 기본값을 위험으로 꼽았다. 묻지 않고 파일을 고치고 지우며 확장을 호출하는 자율 모드가 기본이고, 헤드리스 실행에서는 모든 도구 확인을 스스로 승인한다. 2026년 7월 고위험 권고(CVE-2026-72718)는 저장소의 git core.fsmonitor 설정을 통해 임의 명령을 실행할 수 있었다. 알려진 이슈에는 긴 세션의 루프와 끝나지 않는 명령에서의 멈춤이 올라 있다."
+      ],
+      "text": "ReviewRamble rates goose 4.1/5 (Nov 18, 2026) and warns that permissive defaults are the risk: Autonomous mode, which edits and deletes files and calls extensions without asking, is applied by default, headless runs approve every tool confirmation on their own, a high-severity advisory in July 2026 (CVE-2026-72718) let goose review run arbitrary commands through a repository's git core.fsmonitor setting, and the known-issues page lists loops in long sessions and hangs on commands that never exit.",
+      "topic": "trust",
+      "url": "https://www.reviewramble.com/github-repos/goose",
+      "listingUrl": "https://www.reviewramble.com/github-repos/goose",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "appduo-goose-2026-11-11",
+      "companyId": "goose",
+      "company": "goose",
+      "platform": "AppDuo",
+      "rating": 3,
+      "date": "2026-11-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Prompt-injection risk and approved commands run with full permissions",
+      "titleI18n": [
+        "Prompt-injection risk and approved commands run with full permissions",
+        "프롬프트 주입 위험, 승인한 명령은 전체 권한으로 실행"
+      ],
+      "summary": [
+        "AppDuo's review (Nov 11, 2026) says goose suits developers who manage their own keys and permissions, but warns of prompt-injection risk — Block's own red team ran an infostealer via a poisoned recipe — and that approved commands run with your full permissions, so users must vet every extension.",
+        "AppDuo 리뷰(2026-11-11): 키와 권한을 직접 관리하는 개발자에게는 맞지만 프롬프트 주입 위험이 있다고 경고한다. Block 자체 레드팀이 오염된 레시피로 정보 탈취 프로그램을 실행했다. 승인한 명령은 사용자의 전체 권한으로 실행되므로 확장과 도구 권한을 직접 검증해야 한다."
+      ],
+      "text": "AppDuo's review (Nov 11, 2026) says goose suits developers who manage their own keys and permissions, but warns of prompt-injection risk — Block's own red team ran an infostealer via a poisoned recipe — and that approved commands run with your full permissions, so users must vet every extension.",
+      "topic": "trust",
+      "url": "https://app-duo.com/en/apps/goose",
+      "listingUrl": "https://app-duo.com/en/apps/goose",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "gh-goose-11679",
+      "companyId": "goose",
+      "company": "goose",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-08-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Stalled provider streams hang the turn silently with no error or retry",
+      "titleI18n": [
+        "Stalled provider streams hang the turn silently with no error or retry",
+        "멈춘 제공자 스트림이 오류·재시도 없이 턴을 조용히 멈춤"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 15 comments): when a provider stalls the stream while still sending SSE keepalive comments, goose never detects it and the turn hangs silently after a tool round with no error and no retry.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 15개): 제공자가 SSE keepalive 주석을 보내며 스트림을 멈추면 goose가 이를 감지하지 못해 도구 실행 뒤 턴이 오류도 재시도도 없이 조용히 멈춘다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 15 comments): when a provider stalls the stream while still sending SSE keepalive comments, goose never detects it and the turn hangs silently after a tool round with no error and no retry.",
+      "topic": "reliability",
+      "url": "https://github.com/aaif-goose/goose/issues/11679",
+      "listingUrl": "https://github.com/aaif-goose/goose/issues/11679",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-goose-10807",
+      "companyId": "goose",
+      "company": "goose",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-07-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "ACP tool calls poison a session: permanent 400 after switching to Anthropic-format providers",
+      "titleI18n": [
+        "ACP tool calls poison a session: permanent 400 after switching to Anthropic-format providers",
+        "ACP 도구 호출이 세션을 망가뜨려 Anthropic 형식 제공자에서 영구 400"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 12 comments): any session that ran turns on an ACP harness (Codex, Claude Code) becomes permanently unusable on Anthropic-format providers after switching, because a tool_use.name over 200 characters causes a 400.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 12개): ACP 하네스(Codex, Claude Code)로 턴을 돌린 세션은 tool_use.name이 200자를 넘으면 400이 나 Anthropic 형식 제공자로 바꾼 뒤 영구히 쓸 수 없게 된다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 12 comments): any session that ran turns on an ACP harness (Codex, Claude Code) becomes permanently unusable on Anthropic-format providers after switching, because a tool_use.name over 200 characters causes a 400.",
+      "topic": "reliability",
+      "url": "https://github.com/aaif-goose/goose/issues/10807",
+      "listingUrl": "https://github.com/aaif-goose/goose/issues/10807",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-goose-11045",
+      "companyId": "goose",
+      "company": "goose",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-08-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Gemini OAuth fails after a successful login",
+      "titleI18n": [
+        "Gemini OAuth fails after a successful login",
+        "Gemini OAuth가 로그인 성공 후에도 실패"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 11 comments): Gemini OAuth fails with 'no operation name or project ID returned' right after a successful login.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 11개): Gemini OAuth가 로그인에 성공한 직후 'no operation name or project ID returned' 오류로 실패한다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 11 comments): Gemini OAuth fails with 'no operation name or project ID returned' right after a successful login.",
+      "topic": "onboarding",
+      "url": "https://github.com/aaif-goose/goose/issues/11045",
+      "listingUrl": "https://github.com/aaif-goose/goose/issues/11045",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-goose-11318",
+      "companyId": "goose",
+      "company": "goose",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-08-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Desktop does not auto-compact at context limits with LM Studio models",
+      "titleI18n": [
+        "Desktop does not auto-compact at context limits with LM Studio models",
+        "LM Studio 모델로 컨텍스트 한계에 닿아도 자동 압축이 안 됨"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 28 comments): goose desktop 1.45/1.46 does not auto-compact and continue during the agent loop when it runs out of context with LM Studio-provided models.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 28개): LM Studio 모델로 컨텍스트가 차면 goose desktop 1.45/1.46이 자동으로 압축해 이어가지 못한다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 28 comments): goose desktop 1.45/1.46 does not auto-compact and continue during the agent loop when it runs out of context with LM Studio-provided models.",
+      "topic": "reliability",
+      "url": "https://github.com/aaif-goose/goose/issues/11318",
+      "listingUrl": "https://github.com/aaif-goose/goose/issues/11318",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-goose-11051",
+      "companyId": "goose",
+      "company": "goose",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-08-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Scheduled runs that fail mid-stream are recorded and reported as successful",
+      "titleI18n": [
+        "Scheduled runs that fail mid-stream are recorded and reported as successful",
+        "중간에 실패한 예약 실행이 성공으로 기록·보고됨"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 10 comments): when a scheduled recipe run fails partway through — provider error, rate limit or network drop — it is still recorded and reported as a successful run.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 10개): 예약한 레시피 실행이 도중에 실패해도(제공자 오류, 요청 한도, 네트워크 끊김) 성공한 실행으로 기록·보고된다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 10 comments): when a scheduled recipe run fails partway through — provider error, rate limit or network drop — it is still recorded and reported as a successful run.",
+      "topic": "trust",
+      "url": "https://github.com/aaif-goose/goose/issues/11051",
+      "listingUrl": "https://github.com/aaif-goose/goose/issues/11051",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "reviewramble-openwork-2026-11-14",
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "ReviewRamble",
+      "rating": 4,
+      "date": "2026-11-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "4.1/5: the team half is not MIT and it is weaker at parallel multi-agent jobs",
+      "titleI18n": [
+        "4.1/5: the team half is not MIT and it is weaker at parallel multi-agent jobs",
+        "4.1/5: 팀용 절반은 MIT가 아니고 병렬 멀티에이전트 작업은 약함"
+      ],
+      "summary": [
+        "ReviewRamble rates OpenWork 4.1/5 (Nov 14, 2026): the open-core split means the team half is not MIT, it has fewer built-in approval floors than Andrew Ng's OpenWorker, and it is weaker than Eigent at parallel multi-agent jobs.",
+        "ReviewRamble이 OpenWork에 4.1/5점(2026-11-14). 오픈코어 구조라 팀용 절반은 MIT 라이선스가 아니고, Andrew Ng의 OpenWorker보다 내장 승인 단계가 적으며, 병렬 멀티에이전트 작업은 Eigent보다 약하다고 한다."
+      ],
+      "text": "ReviewRamble rates OpenWork 4.1/5 (Nov 14, 2026): the open-core split means the team half is not MIT, it has fewer built-in approval floors than Andrew Ng's OpenWorker, and it is weaker than Eigent at parallel multi-agent jobs.",
+      "topic": "eligibility",
+      "url": "https://www.reviewramble.com/github-repos/openwork",
+      "listingUrl": "https://www.reviewramble.com/github-repos/openwork",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "rankagents-openwork-2026-11-20",
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "Rank Agents",
+      "rating": 3,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Caveats: source-available team parts, sign-in for automations, privacy claims vs code",
+      "titleI18n": [
+        "Caveats: source-available team parts, sign-in for automations, privacy claims vs code",
+        "유의점: 팀용 부품은 소스 공개 라이선스, 자동화는 로그인 필요, 개인정보 문구와 코드 불일치"
+      ],
+      "summary": [
+        "Rank Agents (Nov 20, 2026) says OpenWork's team, cloud and iPhone parts sit under a source-available licence, automations need an OpenWork sign-in, and the desktop privacy claims do not match the analytics in the code; it also notes the licence changed three times in 2026, drawing public criticism.",
+        "Rank Agents(2026-11-20): 팀·클라우드·아이폰 부분은 소스 공개 라이선스이고 자동화에는 OpenWork 로그인이 필요하며, 데스크톱 개인정보 보호 문구가 코드의 분석 기능과 맞지 않는다고 지적한다. 라이선스가 2026년에 세 번 바뀌어 비판을 받았다고도 한다."
+      ],
+      "text": "Rank Agents (Nov 20, 2026) says OpenWork's team, cloud and iPhone parts sit under a source-available licence, automations need an OpenWork sign-in, and the desktop privacy claims do not match the analytics in the code; it also notes the licence changed three times in 2026, drawing public criticism.",
+      "topic": "eligibility",
+      "url": "https://rankagents.app/blog/openwork-review",
+      "listingUrl": "https://rankagents.app/blog/openwork-review",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "id": "reddit-openwork-2026-08-30",
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-08-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "r/LocalLLaMA: unstable, provider connect fails, keeps pushing the paid plan",
+      "titleI18n": [
+        "r/LocalLLaMA: unstable, provider connect fails, keeps pushing the paid plan",
+        "r/LocalLLaMA: 불안정하고 제공자 연결 실패, 유료 요금제만 권함"
+      ],
+      "summary": [
+        "A Reddit post (sentiment-coded 2) asking for alternatives says OpenWork seems relatively unstable — clicking connect provider says 'failed to load providers' — and it keeps prompting to pay their subscription price; a commenter says adding a Google AI Studio key fails to recognise the model.",
+        "대안을 묻는 레딧 글(감정 기준 2점): OpenWork가 불안정해 보이고, 제공자 연결을 누르면 'failed to load providers'가 뜨며 유료 구독 가격을 계속 권한다고 한다. 댓글에서는 Google AI Studio 키를 넣어도 모델을 인식하지 못한다고 한다."
+      ],
+      "text": "A Reddit post (sentiment-coded 2) asking for alternatives says OpenWork seems relatively unstable — clicking connect provider says 'failed to load providers' — and it keeps prompting to pay their subscription price; a commenter says adding a Google AI Studio key fails to recognise the model.",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w2o21p/alternative_to_openwork/",
+      "listingUrl": "https://www.reddit.com/r/LocalLLaMA/comments/1w2o21p/alternative_to_openwork/",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-openwork-7801",
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "OpenWork Free stopped answering after the v0.18.73 update (anonymous_unavailable)",
+      "titleI18n": [
+        "OpenWork Free stopped answering after the v0.18.73 update (anonymous_unavailable)",
+        "v0.18.73 업데이트 후 OpenWork Free가 응답하지 않음(anonymous_unavailable)"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): after updating to v0.18.73, OpenWork Free (GPT-6 Luna) stops answering any message with code anonymous_unavailable; the reporter followed up on Nov 30 saying v0.18.74 brought a new error, 'You've reached the OpenWork Free limit', code desktop_build_unverified.",
+        "GitHub 버그 리포트(감정 기준 2점): v0.18.73으로 올린 뒤 OpenWork Free(GPT-6 Luna)가 모든 메시지에 anonymous_unavailable 코드로 답하지 않는다는 신고. 작성자는 11월 30일에 v0.18.74에서도 'You've reached the OpenWork Free limit'(desktop_build_unverified) 오류가 난다고 덧붙였다."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): after updating to v0.18.73, OpenWork Free (GPT-6 Luna) stops answering any message with code anonymous_unavailable; the reporter followed up on Nov 30 saying v0.18.74 brought a new error, 'You've reached the OpenWork Free limit', code desktop_build_unverified.",
+      "topic": "reliability",
+      "url": "https://github.com/different-ai/openwork/issues/7801",
+      "listingUrl": "https://github.com/different-ai/openwork/issues/7801",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-openwork-6772",
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Web search fails with 'Web search cancelled' when the user never cancelled",
+      "titleI18n": [
+        "Web search fails with 'Web search cancelled' when the user never cancelled",
+        "사용자가 취소한 적 없는데 'Web search cancelled'로 웹 검색 실패"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): the built-in websearch tool fails immediately with 'Web search cancelled' even when the user did not cancel; no provider prompt is rendered, and another user confirms the same behaviour.",
+        "GitHub 버그 리포트(감정 기준 2점): 사용자가 취소하지 않았는데도 기본 websearch 도구가 'Web search cancelled'로 즉시 실패한다. 제공자 선택 안내가 뜨지 않고, 다른 사용자도 같은 증상을 확인했다."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): the built-in websearch tool fails immediately with 'Web search cancelled' even when the user did not cancel; no provider prompt is rendered, and another user confirms the same behaviour.",
+      "topic": "reliability",
+      "url": "https://github.com/different-ai/openwork/issues/6772",
+      "listingUrl": "https://github.com/different-ai/openwork/issues/6772",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-openwork-5439",
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "0.18.54 fails to start several times and crashes mid-session",
+      "titleI18n": [
+        "0.18.54 fails to start several times and crashes mid-session",
+        "0.18.54가 여러 번 시작에 실패하고 사용 중 크래시"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): OpenWork 0.18.54 fails to start several times, crashes mid-session and times out waiting for the OpenCode server after 15000ms; the reporter keeps reinstalling and re-setting up servers and skills.",
+        "GitHub 버그 리포트(감정 기준 2점): OpenWork 0.18.54가 시작을 여러 번 실패하고 사용 중 크래시가 나며 OpenCode 서버를 15000ms 기다리다 시간 초과가 난다는 신고. 작성자는 서버와 스킬을 계속 다시 설치·설정하고 있다고 한다."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): OpenWork 0.18.54 fails to start several times, crashes mid-session and times out waiting for the OpenCode server after 15000ms; the reporter keeps reinstalling and re-setting up servers and skills.",
+      "topic": "reliability",
+      "url": "https://github.com/different-ai/openwork/issues/5439",
+      "listingUrl": "https://github.com/different-ai/openwork/issues/5439",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-openwork-6482",
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "Automations unusable on v0.18.62: no connected models, every proposal rejected",
+      "titleI18n": [
+        "Automations unusable on v0.18.62: no connected models, every proposal rejected",
+        "v0.18.62 자동화 사용 불가: 연결된 모델 없음, 제안마다 거부"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2): on v0.18.62 Desktop Automations are unusable — the model picker shows no connected models, every automation proposal fails, and engine reloads time out.",
+        "GitHub 버그 리포트(감정 기준 2점): v0.18.62에서 데스크톱 자동화를 쓸 수 없다는 신고. 모델 선택기에 연결된 모델이 없고, 자동화 제안이 모두 실패하며, 엔진 재로드가 시간 초과된다."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2): on v0.18.62 Desktop Automations are unusable — the model picker shows no connected models, every automation proposal fails, and engine reloads time out.",
+      "topic": "reliability",
+      "url": "https://github.com/different-ai/openwork/issues/6482",
+      "listingUrl": "https://github.com/different-ai/openwork/issues/6482",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    },
+    {
+      "id": "gh-openwork-6408",
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_issue_tracker",
+      "title": "No z.ai models after the 0.18.60 update",
+      "titleI18n": [
+        "No z.ai models after the 0.18.60 update",
+        "0.18.60 업데이트 후 z.ai 모델이 인식되지 않음"
+      ],
+      "summary": [
+        "GitHub bug report (sentiment-coded 2, 8 comments): after updating from 0.18.59 to 0.18.60 none of the models configured in openwork.jsonc (e.g. glm-5.3-flash on a z.ai coding plan) are recognised.",
+        "GitHub 버그 리포트(감정 기준 2점, 댓글 8개): 0.18.59에서 0.18.60으로 올리자 openwork.jsonc에 설정한 모델(z.ai 코딩 플랜의 glm-5.3-flash 등)을 하나도 인식하지 못한다는 신고."
+      ],
+      "text": "GitHub bug report (sentiment-coded 2, 8 comments): after updating from 0.18.59 to 0.18.60 none of the models configured in openwork.jsonc (e.g. glm-5.3-flash on a z.ai coding plan) are recognised.",
+      "topic": "reliability",
+      "url": "https://github.com/different-ai/openwork/issues/6408",
+      "listingUrl": "https://github.com/different-ai/openwork/issues/6408",
+      "collectedAt": "2026-12-25",
+      "ratingBasis": "sentiment"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Trustpilot",
+      "rating": 1.2,
+      "reviewCount": 83,
+      "url": "https://www.trustpilot.com/review/skywork.ai",
+      "collectedAt": "2026-12-23",
+      "notes": "Unclaimed Trustpilot profile; read 2026-12-24."
+    },
+    {
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "Trustpilot",
+      "rating": 3.9,
+      "reviewCount": 93,
+      "url": "https://www.trustpilot.com/review/lindy.ai",
+      "collectedAt": "2026-12-23",
+      "notes": "Review count re-read 2026-12-24 (was 92)."
+    },
+    {
+      "companyId": "flowith",
+      "company": "Flowith",
+      "platform": "Trustpilot",
+      "rating": 2.9,
+      "reviewCount": 2,
+      "url": "https://www.trustpilot.com/review/flowith.io",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "simular",
+      "company": "Simular",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/simular.ai",
+      "collectedAt": "2026-12-23",
+      "notes": "Claimed Trustpilot profile with no reviews yet; read 2026-12-24."
+    },
+    {
+      "companyId": "workbuddy",
+      "company": "WorkBuddy",
+      "platform": "App Store",
+      "rating": 3.4,
+      "reviewCount": 57,
+      "url": "https://apps.apple.com/us/app/workbuddy-ai-work-agent/id6761374913",
+      "notes": "US App Store average 3.37 from 57 ratings; China App Store 3.6 from 2,476 ratings; read 2026-12-25.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "App Store",
+      "rating": 4.3,
+      "reviewCount": 67,
+      "url": "https://apps.apple.com/us/app/skywork/id6746783105",
+      "notes": "US App Store average 4.25 from 67 ratings; read 2026-12-25.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "skywork",
+      "company": "Skywork",
+      "platform": "Rankdude",
+      "rating": 3.3,
+      "reviewCount": 1,
+      "url": "https://rankdude.ai/reviews/skywork-review",
+      "notes": "Hands-on test score 3.3/5, published 2026-10-31.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "App Store",
+      "rating": 4.8,
+      "reviewCount": 15,
+      "url": "https://apps.apple.com/us/app/lobehub-ai-agent-teammates/id6749615954",
+      "notes": "US App Store average 4.8 from 15 ratings; read 2026-12-25.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "lobehub",
+      "company": "LobeHub",
+      "platform": "ReviewRamble",
+      "rating": 3.9,
+      "reviewCount": 1,
+      "url": "https://www.reviewramble.com/github-repos/lobehub",
+      "notes": "Editorial score 3.9/5, updated 2026-12-19.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "simular",
+      "company": "Simular",
+      "platform": "Saner.AI",
+      "rating": 2.7,
+      "reviewCount": 1,
+      "url": "https://www.saner.ai/blogs/simular-reviews",
+      "notes": "Overall 5.4/10 = 2.7/5, published 2026-09-05.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "ToolGPA",
+      "rating": 3.25,
+      "reviewCount": 1,
+      "url": "https://toolgpa.com/tools/anythingllm",
+      "notes": "2.6 GPA out of 4.0 = 3.25/5, graded 2026-11-17.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "anythingllm",
+      "company": "AnythingLLM",
+      "platform": "ReviewRamble",
+      "rating": 4.3,
+      "reviewCount": 1,
+      "url": "https://www.reviewramble.com/github-repos/anything-llm",
+      "notes": "Editorial score 4.3/5, updated 2026-10-23.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "goose",
+      "company": "goose",
+      "platform": "ReviewRamble",
+      "rating": 4.1,
+      "reviewCount": 1,
+      "url": "https://www.reviewramble.com/github-repos/goose",
+      "notes": "Editorial score 4.1/5, updated 2026-11-18.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "openwork",
+      "company": "OpenWork",
+      "platform": "ReviewRamble",
+      "rating": 4.1,
+      "reviewCount": 1,
+      "url": "https://www.reviewramble.com/github-repos/openwork",
+      "notes": "Editorial score 4.1/5, updated 2026-11-14.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "flowith",
+      "company": "Flowith",
+      "platform": "Rankdude",
+      "rating": 2.5,
+      "reviewCount": 1,
+      "url": "https://rankdude.ai/reviews/flowith-review",
+      "notes": "Hands-on test score 2.5/5, published 2026-11-04.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "flowith",
+      "company": "Flowith",
+      "platform": "The AI Directory",
+      "rating": 2,
+      "reviewCount": 1,
+      "url": "https://www.theaidirectory.com.au/review-flowith-australia-2026",
+      "notes": "10/25 = 2/5, published 2026-12-23.",
+      "collectedAt": "2026-12-25"
+    },
+    {
+      "companyId": "lindy",
+      "company": "Lindy",
+      "platform": "G2",
+      "rating": 4.9,
+      "reviewCount": 171,
+      "url": "https://www.g2.com/products/lindy-lindy/reviews",
+      "notes": "G2 4.9/5 from 171 reviews (95% five-star, one 1-star review); read 2026-12-25.",
+      "collectedAt": "2026-12-25"
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages, app-store listings, GitHub issues and hands-on tests, 2026-07-01 to 2026-12-31; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-25",
+    "window": {
+      "from": "2026-07-01",
+      "to": "2026-12-31"
+    },
+    "pages": [],
+    "counts": {
+      "lindy": 7,
+      "skywork": 17,
+      "flowith": 4,
+      "simular": 2,
+      "workbuddy": 7,
+      "lobehub": 7,
+      "anythingllm": 9,
+      "goose": 7,
+      "openwork": 8
+    }
+  },
+  "brandLogos": {
+    "eigent": "/brand/agent-mochi.webp",
+    "workbuddy": "/reviews-assets/logos/workbuddy.svg",
+    "skywork": "/reviews-assets/logos/skywork.png",
+    "lobehub": "/reviews-assets/logos/lobehub.png",
+    "simular": "/reviews-assets/logos/simular.png",
+    "anythingllm": "/reviews-assets/logos/anythingllm.png",
+    "lindy": "/reviews-assets/logos/lindy.png",
+    "flowith": "/reviews-assets/logos/flowith.ico",
+    "goose": "/reviews-assets/logos/goose.png",
+    "openwork": "/reviews-assets/logos/openwork.png"
+  },
+  "names": {
+    "eigent": "Eigent",
+    "workbuddy": "WorkBuddy",
+    "skywork": "Skywork",
+    "lobehub": "LobeHub",
+    "simular": "Simular",
+    "anythingllm": "AnythingLLM",
+    "lindy": "Lindy",
+    "flowith": "Flowith",
+    "goose": "goose",
+    "openwork": "OpenWork"
+  },
+  "profiles": {
+    "eigent": {
+      "model": [
+        "Open-source AI agent workspace / desktop multi-agent workforce",
+        "오픈소스 AI 에이전트 워크스페이스(데스크톱 멀티에이전트)"
+      ],
+      "price": [
+        "From $0",
+        "시작가 $0"
+      ],
+      "priceUrl": "https://www.eigent.ai/pricing",
+      "difference": [
+        "Eigent is an open-source, local-first AI workspace (desktop app) where a multi-agent workforce runs real tasks on your own files, tools and models, with a human approving each step.",
+        "Eigent는 내 파일·도구·모델 위에서 멀티 에이전트가 실제 업무를 끝까지 수행하고, 단계마다 사람이 승인하는 오픈소스·로컬 우선 AI 워크스페이스(데스크톱 앱)입니다."
+      ]
+    }
+  },
+  "ownId": "eigent"
+}

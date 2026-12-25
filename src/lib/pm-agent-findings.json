@@ -1,0 +1,237 @@
+{
+  "intro": {
+    "en": "Competitor reviews and bug reports show two problems our product opportunities do not cover yet.",
+    "ko": "경쟁 제품 리뷰와 버그 제보를 보면, 제품 기회가 아직 다루지 않은 문제가 두 가지 있습니다."
+  },
+  "question": {
+    "en": "What problems are users still hitting that our product opportunities miss?",
+    "ko": "제품 기회가 아직 다루지 못한 문제가 더 있을까요?"
+  },
+  "approachQuestion": {
+    "en": "How should we solve it? Pick a way below and I will draft the solution and blueprint.",
+    "ko": "이 문제, 어떤 방법으로 풀어볼까요? 아래에서 고르면 해결안과 설계안을 만듭니다."
+  },
+  "sourceLabel": {
+    "en": "Original",
+    "ko": "원문"
+  },
+  "resultLead": {
+    "en": "Drafted the solution and the design in this direction. It is added to Product opportunities on the left and opened in the Execution blueprint.",
+    "ko": "이 방향으로 해결안과 설계안을 만들었습니다. 왼쪽 제품 기회에 추가했고, 가운데 실행 설계에 열어 두었습니다."
+  },
+  "another": {
+    "en": "Design for another problem",
+    "ko": "다른 문제점으로 설계해보기"
+  },
+  "findings": [
+    {
+      "id": "false-done",
+      "letter": "A",
+      "title": {
+        "en": "Jobs marked done that were never done",
+        "ko": "끝났다고 하는데 실제로는 안 된 작업"
+      },
+      "summary": {
+        "en": "An unfinished job reported as done becomes the base for the next job.",
+        "ko": "안 끝난 일을 완료라고 보고하면, 그 위에 다음 일을 쌓게 됩니다."
+      },
+      "quote": {
+        "en": "Called two jobs done that were not, and said a working shop page was broken.",
+        "ko": "안 끝난 작업 2건을 완료했다고 보고했고, 멀쩡한 쇼핑 페이지를 고장 났다고 했습니다."
+      },
+      "source": {
+        "name": "Simular",
+        "where": "Rankdude",
+        "date": "2026-11-08",
+        "url": "https://rankdude.ai/reviews/sai-review",
+        "logo": "/brands/pm/logo-simular-ai.png",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        }
+      },
+      "why": {
+        "en": "A run ends as done because the agent says so. Users have to check every result by hand, and the next task gets built on a completion that never happened.",
+        "ko": "에이전트가 완료라고 보고하면 실행이 그대로 끝납니다. 사용자는 결과를 하나하나 직접 확인해야 하고, 일어나지 않은 완료 위에 다음 작업이 쌓입니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "done-evidence",
+          "title": {
+            "en": "No done without proof for every item",
+            "ko": "항목마다 증거가 있어야 완료"
+          },
+          "rationale": {
+            "en": "Each run starts with a finish checklist, and it can end as done only when every item carries proof: a screenshot, a file or the output of a check. Without proof the agent cannot say done.",
+            "ko": "실행을 시작할 때 무엇이 되면 끝인지 체크리스트로 먼저 정하고, 끝나면 항목마다 통과·실패·확인 못 함과 증거(스크린샷·파일·검사 출력)를 붙여야만 완료로 끝납니다. 증거가 없으면 에이전트는 완료라고 말할 수 없습니다."
+          },
+          "hint": {
+            "ko": "끝날 때 항목마다 증거를 붙여야만 완료로 쳐요.",
+            "en": "Done only counts when every item shows proof."
+          },
+          "benchmark": [
+            {
+              "name": "Ref",
+              "text": {
+                "en": "Writes the completion checks before work starts, then marks each passed, failed or not run with evidence such as a screenshot or command output.",
+                "ko": "작업 전에 완료 체크리스트를 먼저 적고, 항목마다 통과·실패·못 함과 스크린샷·명령 출력 증거를 붙여 보여줍니다."
+              }
+            },
+            {
+              "name": "Devin",
+              "text": {
+                "en": "After opening a pull request, runs the app itself and attaches a test report with labeled screenshots and a video recording.",
+                "ko": "PR을 만든 뒤 앱을 직접 실행해 보고, 라벨이 붙은 스크린샷 리포트와 영상 기록을 증거로 붙입니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "done-signoff",
+          "title": {
+            "en": "A person accepts the finished work",
+            "ko": "완료는 사람이 수락"
+          },
+          "rationale": {
+            "en": "The agent only proposes a result. A person accepts or returns each item, a returned item becomes the instruction for the next run, and only accepted items count as done.",
+            "ko": "에이전트는 완료 후보로만 넘기고, 사람이 항목별로 수락하거나 반려합니다. 반려한 항목은 사유와 함께 바로 다음 실행의 지시가 되고, 수락한 항목만 완료로 셉니다."
+          },
+          "hint": {
+            "ko": "에이전트는 넘기고, 완료 여부는 사람이 정해요.",
+            "en": "The agent hands over the result; a person accepts it."
+          },
+          "benchmark": [
+            {
+              "name": "GitHub Copilot",
+              "text": {
+                "en": "Its coding agent cannot mark a pull request ready for review, approve or merge it. A person has to review and merge before the work counts.",
+                "ko": "코딩 에이전트가 만든 PR은 스스로 검토 가능으로 바꾸거나 머지할 수 없고, 사람이 리뷰하고 머지해야 완료가 됩니다."
+              }
+            },
+            {
+              "name": "Oxagen",
+              "text": {
+                "en": "The agent only claims each item with evidence, and a person has to accept that commit before it is recorded as done.",
+                "ko": "에이전트는 항목마다 근거를 대어 주장만 하고, 사람이 그 커밋을 수락해야 완료로 기록합니다."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "update-break",
+      "letter": "B",
+      "title": {
+        "en": "An update can stop something that worked",
+        "ko": "업데이트 하나로 되던 기능이 멈추는 문제"
+      },
+      "summary": {
+        "en": "When a new version stops the app, there is no way back to the one that worked.",
+        "ko": "새 버전을 올린 뒤 앱이 멈추면, 되던 버전으로 돌아갈 방법이 없습니다."
+      },
+      "quote": {
+        "en": "After updating to v0.18.73, OpenWork Free stops answering any message.",
+        "ko": "v0.18.73으로 업데이트한 뒤로 OpenWork Free가 모든 메시지에 답하지 않습니다."
+      },
+      "source": {
+        "name": "OpenWork",
+        "where": "GitHub",
+        "date": "2026-11-27",
+        "url": "https://github.com/different-ai/openwork/issues/7801",
+        "logo": "/brands/pm/logo-openworklabs-com.png",
+        "kind": {
+          "en": "Issue",
+          "ko": "이슈"
+        }
+      },
+      "why": {
+        "en": "A desktop release reaches every user on the same day. When it stops the app from starting or breaks a model connection, users wait days for a fix with no way back.",
+        "ko": "데스크톱 앱은 새 버전이 출시 당일 모든 사용자에게 갑니다. 업데이트 뒤 앱이 안 켜지거나 모델 연결이 끊기면, 되돌릴 방법 없이 고쳐질 때까지 며칠을 기다려야 합니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "update-rollback",
+          "title": {
+            "en": "One click back to the last working version",
+            "ko": "업데이트 전으로 한 번에 되돌리기"
+          },
+          "rationale": {
+            "en": "Right before an update, the app saves a snapshot of spaces, settings, model connections and its own version. If the new version fails, one click restores the previous version and state.",
+            "ko": "업데이트 직전에 스페이스·설정·모델 연결과 앱 버전을 스냅샷으로 저장합니다. 새 버전이 안 되면 되돌리기 한 번으로 이전 버전과 상태로 돌아갑니다."
+          },
+          "hint": {
+            "ko": "안 되면 버튼 한 번으로 이전 버전과 상태로 돌아가요.",
+            "en": "One click brings back the last working version and state."
+          },
+          "benchmark": [
+            {
+              "name": "Google Chrome",
+              "text": {
+                "en": "Admins can roll devices back to a chosen earlier version, and can apply an update only after its rollout has finished.",
+                "ko": "관리자는 기기를 정한 이전 버전으로 되돌릴 수 있고(Rollback to target version), 배포가 끝난 뒤에만 업데이트하게 설정할 수 있습니다."
+              }
+            },
+            {
+              "name": "VS Code",
+              "text": {
+                "en": "Keeps version-specific download links so a previous release can be reinstalled when an update misbehaves.",
+                "ko": "문제가 생기면 이전 릴리스 버전을 받아 다시 설치할 수 있도록 버전별 다운로드 링크를 제공합니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "update-staged",
+          "title": {
+            "en": "Offer a version only after checking my setup",
+            "ko": "내 환경에서 확인된 버전만 제안"
+          },
+          "rationale": {
+            "en": "A new version goes to a small group first. Before offering it, the app checks the user’s OS, models and tools and holds the update when a known issue matches. The default is the last verified version; the newest is opt-in.",
+            "ko": "새 버전은 소수에게 먼저 나가고, 사용자 PC의 OS·모델·도구를 미리 점검해 알려진 문제에 걸리면 아직 보류로 안내합니다. 기본은 검증된 안정 버전이고, 원할 때만 최신 버전을 받습니다."
+          },
+          "hint": {
+            "ko": "내 PC 환경에 맞는 검증된 버전만 먼저 제안해요.",
+            "en": "Only a version checked for my setup is offered first."
+          },
+          "benchmark": [
+            {
+              "name": "Google Chrome",
+              "text": {
+                "en": "Ships each release to 1–5% of users first and pauses the rollout when a serious bug appears.",
+                "ko": "새 버전을 1~5%부터 단계적으로 배포하고, 큰 문제가 나오면 배포를 멈추고 고친 뒤 다시 내보냅니다."
+              }
+            },
+            {
+              "name": "Docker Desktop",
+              "text": {
+                "en": "Releases are gradually rolled out, so a new version typically reaches a user within a week of release.",
+                "ko": "새 버전을 한 번에 배포하지 않고, 출시 후 일주일에 걸쳐 천천히 배포합니다."
+              }
+            },
+            {
+              "name": "Firefox ESR",
+              "text": {
+                "en": "Runs a separate channel with a major update about once a year, overlapping the old and new version by at least 12 weeks.",
+                "ko": "연 1회만 큰 업데이트를 주는 ESR 채널을 따로 운영하고, 새 버전과 이전 버전을 12주 넘게 함께 지원합니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pickProblem": {
+    "en": "Pick the problem to solve first, and I will draft the solution and blueprint.",
+    "ko": "먼저 풀 문제를 고르면, 해결안과 실행 설계를 만들어 드립니다."
+  },
+  "otherApproach": {
+    "en": "Design with another approach",
+    "ko": "다른 해결 방법으로 설계해보기"
+  }
+}

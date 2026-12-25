@@ -1,0 +1,81 @@
+{
+  "collectedAt": "2026-12-26",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "window": {
+    "last": [
+      "2026-11-25",
+      "2026-12-24"
+    ],
+    "prev": [
+      "2026-10-26",
+      "2026-11-24"
+    ]
+  },
+  "metric": "Google Trends search interest index (each query's 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(키워드별 최근 60일 최고치=100), 30일 평균",
+  "tested": 94,
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "enterprise ai agents",
+      "en": "Enterprise AI agents",
+      "ko": "기업용 AI 에이전트",
+      "shortEn": "Enterprise agents",
+      "shortKo": "기업용 에이전트",
+      "prev": 20.4,
+      "last": 39.8,
+      "growth": 95.1,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "computer use agent",
+      "en": "Computer-use agents",
+      "ko": "컴퓨터 조작 에이전트",
+      "shortEn": "Computer use",
+      "shortKo": "컴퓨터 조작",
+      "prev": 27.5,
+      "last": 41.7,
+      "growth": 51.6,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "ai agent for teams",
+      "en": "AI agents for teams",
+      "ko": "팀용 AI 에이전트",
+      "shortEn": "Team agents",
+      "shortKo": "팀 에이전트",
+      "prev": 41.9,
+      "last": 60.2,
+      "growth": 43.7,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "ai coworker",
+      "en": "AI coworker",
+      "ko": "AI 코워커",
+      "shortEn": "AI coworker",
+      "shortKo": "AI 코워커",
+      "prev": 27.8,
+      "last": 31.5,
+      "growth": 13.3,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "ai agents",
+      "en": "AI agents",
+      "ko": "AI 에이전트",
+      "shortEn": "AI agents",
+      "shortKo": "AI 에이전트",
+      "prev": 57.3,
+      "last": 64.2,
+      "growth": 12,
+      "breakout": false
+    }
+  ]
+}

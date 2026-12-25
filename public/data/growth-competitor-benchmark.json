@@ -1,0 +1,127 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Eigent",
+      "domain": "eigent.ai",
+      "visits": 390340,
+      "mom": -32.2,
+      "search": 70,
+      "direct": 17.9,
+      "source": "https://vaneform.com/e/eigent-ai",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "WorkBuddy",
+      "domain": "workbuddy.ai",
+      "visits": 1700000,
+      "mom": -27.21,
+      "search": 27.7,
+      "direct": 54,
+      "source": "https://vaneform.com/e/workbuddy-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Desktop and web AI agent for everyday office work from China: describe a task and it plans, uses tools and delivers research, files, slides or a website; free 100 credits a month with paid tiers from about $8 a month (annual billing)."
+    },
+    {
+      "name": "Skywork",
+      "domain": "skywork.ai",
+      "visits": 953240,
+      "mom": -6.64,
+      "search": 46.8,
+      "direct": 32.5,
+      "source": "https://vaneform.com/e/skywork-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Kunlun Tech's desktop AI agent for macOS and Windows (runs locally): give it a goal and a lead agent spawns parallel subagents that plan and finish office, coding and design work, returning editable PPT, XLS, DOC, web, image and code files; web and mobile apps and an always-on SkyClaw cloud agent."
+    },
+    {
+      "name": "LobeHub",
+      "domain": "lobehub.com",
+      "visits": 665990,
+      "mom": 1.75,
+      "search": 51.7,
+      "direct": 32.6,
+      "source": "https://vaneform.com/e/lobehub-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Agent workspace whose 'super-agents' join Slack, Discord and Telegram team chats, take on work by themselves and run tasks in parallel; web and Windows desktop apps, cloud machines or your own computer, any model with your own keys, public source repo with 86.9K GitHub stars under its own community license."
+    },
+    {
+      "name": "Simular",
+      "domain": "simular.ai",
+      "visits": 634870,
+      "mom": 179.24,
+      "search": 31.6,
+      "direct": 38.6,
+      "source": "https://vaneform.com/e/simular-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Simular's Sai is a computer-use agent that operates desktop apps, browsers, files and terminals by clicking and typing like a person, on your own Mac or Windows machine or on a cloud computer; the Agent S framework behind it is open source (Apache-2.0)."
+    },
+    {
+      "name": "AnythingLLM",
+      "domain": "anythingllm.com",
+      "visits": 408580,
+      "mom": -20.24,
+      "search": 46.6,
+      "direct": 38.1,
+      "source": "https://vaneform.com/e/anythingllm-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "MIT-licensed desktop AI app from Mintplex Labs that runs entirely on your computer with local models and no API key: document chat, built-in agents with tools (web browsing, file system, SQL, Gmail/Calendar/Outlook), scheduled jobs and a local meeting assistant, plus a self-hosted multi-user workspace for teams."
+    },
+    {
+      "name": "Lindy",
+      "domain": "lindy.ai",
+      "visits": 334460,
+      "mom": 3.44,
+      "search": 42.8,
+      "direct": 38.1,
+      "source": "https://vaneform.com/e/lindy-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI employee that works inside email, calendar, meetings and Slack/Teams: 3,000+ integrations, model choice per task, approvals before outside actions, computer use on higher plans."
+    },
+    {
+      "name": "Flowith",
+      "domain": "flowith.io",
+      "visits": 269470,
+      "mom": -17,
+      "search": 17.7,
+      "direct": 54.1,
+      "source": "https://vaneform.com/e/flowith-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Agentic workspace on an infinite canvas: multi-threaded AI agents plan and execute research, writing, slides and media tasks, and cards can hand work to Claude Code or Codex on a cloud Mac."
+    },
+    {
+      "name": "goose",
+      "domain": "goose-docs.ai",
+      "visits": 205120,
+      "mom": 0.21,
+      "search": 41.4,
+      "direct": 42.7,
+      "source": "https://vaneform.com/e/goose-docs-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Open-source (Apache-2.0) local AI agent from Block, now under the Linux Foundation's Agentic AI Foundation: desktop app, CLI and API, 85+ model providers, 70+ MCP extensions, local models built in."
+    },
+    {
+      "name": "OpenWork",
+      "domain": "openworklabs.com",
+      "visits": 64620,
+      "mom": -24.51,
+      "search": 35.3,
+      "direct": 52.3,
+      "source": "https://vaneform.com/e/openworklabs-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "MIT-licensed desktop app built on OpenCode and the closest like-for-like swap for Eigent: own keys, local files, 50+ model providers, MCP, plus a paid team plan that already exists."
+    }
+  ]
+}

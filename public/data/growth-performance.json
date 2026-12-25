@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-23",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/eigent-ai",
+  "crosscheck": "https://www.similarweb.com/website/eigent.ai/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 575723,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 390340,
+      "mom": -32.2
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      70
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      17.9
+    ],
+    [
+      "Referrals",
+      "추천 방문",
+      7.5
+    ],
+    [
+      "Social",
+      "소셜",
+      3.4
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      1
+    ],
+    [
+      "Email",
+      "이메일",
+      0.2
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0.1
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      11.3
+    ],
+    [
+      "China",
+      "중국",
+      5.5
+    ],
+    [
+      "India",
+      "인도",
+      5.3
+    ],
+    [
+      "South Korea",
+      "한국",
+      5.1
+    ],
+    [
+      "Hong Kong SAR China",
+      "홍콩",
+      3.2
+    ],
+    [
+      "Others",
+      "기타",
+      69.6
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 38,
+    "pagesPerVisit": 1.8,
+    "bounceRate": 47.74
+  },
+  "funnelSource": "https://www.eigent.ai/careers/agent-product-manager",
+  "terms": "https://www.eigent.ai/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/eigent.ai/overview/"
+  },
+  "targets": {
+    "visits": 470000,
+    "bounceRate": 38,
+    "referralAI": 16
+  },
+  "baselineVisits": 390340
+}

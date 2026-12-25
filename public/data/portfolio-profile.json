@@ -1,0 +1,21 @@
+{
+  "brand": "Eigent",
+  "domain": "eigent.ai",
+  "markets": [
+    "KR",
+    "US"
+  ],
+  "jobRole": "Agent Product Manager",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-24T06:45:54.513Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "brand": "Eigent",
+    "role": "Agent Product Manager",
+    "roleKo": "에이전트 프로덕트 매니저",
+    "updatedAt": "2026-12-23",
+    "roleFocus": [
+      {
+        "en": "High-value agent use cases and task success criteria",
+        "ko": "고가치 에이전트 사용 사례와 작업 성공 기준"
+      },
+      {
+        "en": "Failure cases, human corrections and evaluation data",
+        "ko": "실패 사례·사람의 수정·평가 데이터"
+      },
+      {
+        "en": "PRD, prototype and experiment validation",
+        "ko": "PRD·프로토타입·실험 검증"
+      },
+      {
+        "en": "Product usage and model performance",
+        "ko": "제품 사용과 모델 성과"
+      }
+    ],
+    "facts": [
+      {
+        "en": "Eigent is an open-source (Apache-2.0), local-first desktop AI workspace; GitHub repo has 16.1K stars.",
+        "ko": "Eigent는 오픈소스(Apache-2.0) 로컬 우선 데스크톱 AI 워크스페이스이고 GitHub 스타는 1.61만입니다."
+      },
+      {
+        "en": "Pricing: Free with own keys or local models; Plus $19.99/mo (2,000 credits); Pro $99.99/mo (10,000 credits); Teams is coming soon.",
+        "ko": "요금제: 자기 키·로컬 모델은 무료, Plus 월 $19.99(2,000크레딧), Pro 월 $99.99(1만크레딧), Teams는 출시 예정."
+      },
+      {
+        "en": "7-day trial allows 300 credits a day, 1,000 total, one trial per card.",
+        "ko": "7일 체험은 하루 300크레딧, 총 1,000크레딧, 카드당 1회입니다."
+      },
+      {
+        "en": "Official claim: every run is logged and gated by human approval. Env-Lab turns real tasks into RL environments.",
+        "ko": "공식 설명: 모든 실행은 기록되고 사람 승인을 거치며, Env-Lab은 실제 작업을 RL 환경으로 바꿉니다."
+      },
+      {
+        "en": "Monthly visits were 390.3K in Nov 2026, down 32.2% month over month (external estimate).",
+        "ko": "2026년 11월 월 방문은 39.03만으로 전월 대비 32.2% 감소했습니다(외부 추정)."
+      }
+    ]
+  },
+  "proposals": {
+    "failure-loop": {
+      "reviews": [
+        {
+          "quote": {
+            "en": "Reliability 5.8 is the lowest score — adopt with conditions.",
+            "ko": "신뢰성 5.8점으로 가장 낮습니다. 조건부 도입."
+          },
+          "source": "AgentBoards · 6.2/10",
+          "url": "https://agentboards.org/agent/eigent",
+          "domain": "agentboards.org",
+          "logo": "/brands/pm/logo-agentboards-org.png"
+        },
+        {
+          "quote": {
+            "en": "A 1,000-word task burned about 800K tokens.",
+            "ko": "1,000단어 작업에 80만 토큰이 들었습니다."
+          },
+          "source": "Reddit · r/AI_Agents",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1qesmff/we_built_an_opensource_alternative_of_cowork_and/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "Multi-agent runs burn through credits quickly.",
+            "ko": "멀티에이전트 실행은 크레딧을 빨리 씁니다."
+          },
+          "source": "ReviewRamble · 3.9/5",
+          "url": "https://www.reviewramble.com/github-repos/eigent",
+          "domain": "reviewramble.com",
+          "logo": "/brands/pm/logo-reviewramble-com.png"
+        },
+        {
+          "quote": {
+            "en": "Heavy Electron + Docker runtime and rapid token burn.",
+            "ko": "Electron·Docker가 무겁고 토큰 소모가 빠릅니다."
+          },
+          "source": "FollowAgents · 85/100",
+          "url": "https://followagents.com/en/agents/eigent",
+          "domain": "followagents.com",
+          "logo": "/brands/pm/logo-followagents-com.png"
+        }
+      ],
+      "roleFit": {
+        "en": "Role fit · Failure & correction data",
+        "ko": "공고 연결 · 실패·수정 데이터"
+      }
+    },
+    "trust-guardrails": {
+      "reviews": [
+        {
+          "quote": {
+            "en": "Full user rights in shell/GUI; two advisories include 1-click RCE.",
+            "ko": "셸·GUI 전체 권한 실행, 1클릭 RCE 권고 2건."
+          },
+          "source": "ReviewRamble · 3.9/5",
+          "url": "https://www.reviewramble.com/github-repos/eigent",
+          "domain": "reviewramble.com",
+          "logo": "/brands/pm/logo-reviewramble-com.png"
+        },
+        {
+          "quote": {
+            "en": "High-risk flag: no default approval for terminal access.",
+            "ko": "터미널 기본 승인이 없어 고위험으로 표시됩니다."
+          },
+          "source": "Info Agent IA · 81/100",
+          "url": "https://info-agent-ia.com/en/agents/eigent/",
+          "domain": "info-agent-ia.com",
+          "logo": "/brands/pm/logo-info-agent-ia-com.png"
+        },
+        {
+          "quote": {
+            "en": "Trust and security score: 2 out of 15.",
+            "ko": "신뢰·보안 점수가 15점 만점에 2점입니다."
+          },
+          "source": "AgentLed · 46/100",
+          "url": "https://agentled.com/agents/eigent",
+          "domain": "agentled.com",
+          "logo": "/brands/pm/logo-agentled-com.png"
+        }
+      ],
+      "roleFit": {
+        "en": "Role fit · Structured requirements",
+        "ko": "공고 연결 · 요구사항 구조화"
+      }
+    },
+    "cost-clarity": {
+      "reviews": [
+        {
+          "quote": {
+            "en": "All 500 free credits were used across six tasks.",
+            "ko": "무료 크레딧 500이 여섯 작업에 다 소진됩니다."
+          },
+          "source": "AgentProtocol · 4.0/5",
+          "url": "https://agentaya.com/ai-review/eigent-ai",
+          "domain": "agentaya.com",
+          "logo": "/brands/pm/logo-agentaya-com.png"
+        },
+        {
+          "quote": {
+            "en": "About 800K tokens for one 1,000-word task.",
+            "ko": "문서 작업 하나에 약 80만 토큰이 들었습니다."
+          },
+          "source": "Reddit · r/AI_Agents",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1qesmff/we_built_an_opensource_alternative_of_cowork_and/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "No monthly free credits; Teams plan is coming soon.",
+            "ko": "매월 무료 크레딧이 없고 Teams는 출시 예정입니다."
+          },
+          "source": "ToolGPA · 2.4/4",
+          "url": "https://toolgpa.com/tools/eigent",
+          "domain": "toolgpa.com",
+          "logo": "/brands/pm/logo-toolgpa-com.png"
+        }
+      ],
+      "roleFit": {
+        "en": "Role fit · Usage data → pricing",
+        "ko": "공고 연결 · 사용 데이터로 요금 판단"
+      }
+    }
+  }
+}
